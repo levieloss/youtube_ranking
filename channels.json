@@ -1,0 +1,44 @@
+{
+  "genres": [
+    {
+      "id": "game",
+      "name": "ゲーム実況",
+      "channels": [
+        { "name": "はじめしゃちょー", "note": "", "path": "channel/UCgMPP6RRjktV7krOfyUewqw" },
+        { "name": "Fischer's", "note": "", "path": "@Fischers" },
+        { "name": "HikakinGames", "note": "", "path": "@HikakinGames" },
+        { "name": "キヨ。", "note": "", "path": "@KIYOisGOD" },
+        { "name": "ポッキー", "note": "", "path": "channel/UCzXjPL7zo0bxhOYDxLJ9YEg" },
+        { "name": "まいぜんシスターズ", "note": "", "path": "channel/UCM3yhFc0-fBFuvqx1Vg2YNQ" },
+        { "name": "ウォーターチャレンジ", "note": "", "path": "@Water_Challenge" },
+        { "name": "兄者弟者", "note": "", "path": "@norunine" },
+        { "name": "狩野英孝", "note": "EIKO!GO!!", "path": "channel/UCDn8Lqf-x0zD8hmFUg08f6w" },
+        { "name": "はじめしゃちょー2", "note": "", "path": "@hajimesyacho2" },
+        { "name": "ドズル社", "note": "", "path": "@dozle" },
+        { "name": "おるたなChannel", "note": "", "path": "channel/UCT0x6RQTeoZByaYt_k1Ranw" },
+        { "name": "レトルト", "note": "", "path": "channel/UCPVr7clenPjpD7WNsSI3UBQ" },
+        { "name": "日常組", "note": "", "path": "@Nichijo_Gumi" },
+        { "name": "カラフルピーチ", "note": "", "path": "@colorful_peach" }
+      ]
+    },
+    {
+      "id": "fight",
+      "name": "格闘技",
+      "channels": [
+        { "name": "朝倉未来", "note": "朝倉未来 Mikuru Asakura", "path": "channel/UCJZVj2iBrdvbNc416i0V-UA" },
+        { "name": "kuro-obi world", "note": "空手・武道", "path": "@kuroobiworld" },
+        { "name": "朝倉海", "note": "KAI Channel", "path": "@KAIChannelMain" },
+        { "name": "RIZIN FIGHTING FEDERATION", "note": "公式", "path": "@RIZIN_FF" },
+        { "name": "シバター", "note": "PROWRESTLING SHIBATAR ZZ", "path": "@PROWRESTLINGSHIBATAR" },
+        { "name": "那須川天心", "note": "那須川天心チャンネル", "path": "channel/UCjANqq_LsXC-OHugv8yAUtg" },
+        { "name": "安保瑠輝也", "note": "", "path": "channel/UCyck8jJ1yQzy82rLJ5nv8Gg" },
+        { "name": "ふわっとmikuruチャンネル", "note": "朝倉未来のサブ", "path": "channel/UCOF2nUSKF2Mz_vZHlxjxRTg" },
+        { "name": "ABEMA 格闘", "note": "公式", "path": "@Fight_ABEMA" },
+        { "name": "ぶっちゃけチャンネル", "note": "渡嘉敷勝男・竹原慎二・畑山隆則", "path": "channel/UCKKK9zISB9DSgHyEKCoCAAQ" },
+        { "name": "川端龍", "note": "ドンマイ川端", "path": "@donmai_kawabata" },
+        { "name": "前田日明チャンネル", "note": "", "path": "channel/UCdr9GSa8Mm_2W039apA_1sw" },
+        { "name": "皇治チャンネル", "note": "", "path": "@kouzi_youtube" }
+      ]
+    }
+  ]
+}

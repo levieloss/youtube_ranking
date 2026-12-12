@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube登録者数ランキング</title>
+<meta name="description" content="ゲーム実況・格闘技などジャンル別のYouTubeチャンネル登録者数ランキング。1時間ごとに自動更新。">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f0f);--ink:light-dark(#0f0f0f,#f1f1f1);--sub:light-dark(#5f5f5f,#aaaaaa);--line:light-dark(#e5e5e5,#272727);--red:#ff0033;--soft:light-dark(#fff0f2,#2a0a10);--up:light-dark(#0a7f42,#3fd07f);--down:light-dark(#c8102e,#ff6b7d)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "M PLUS 1p",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--red);color:#fff}
+header>div{max-width:860px;margin:0 auto;padding:28px 16px 0}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:0 0 6px;font-weight:900}
+header p{margin:0 0 20px;opacity:.92;font-size:15px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav button{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:0 22px;border:0;border-radius:12px 12px 0 0;background:rgba(0,0,0,.22);color:#fff;cursor:pointer}
+nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid #ffb800;outline-offset:2px}
+main{max-width:860px;margin:0 auto;padding:0 16px 32px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end;padding:22px 0 12px;border-bottom:2px solid var(--ink)}
+.top h2{margin:0;font-size:clamp(22px,4.5vw,30px);line-height:1.1}
+.top small{color:var(--sub);font-size:13px;text-align:end}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.rk{font-size:22px;font-weight:900;text-align:center;color:var(--sub)}
+li:nth-child(-n+3) .rk{color:var(--red)}
+.who{display:flex;align-items:center;gap:10px}
+.av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover}
+.nm{font-weight:700;overflow-wrap:anywhere}
+.nm a{color:inherit;text-decoration:none}
+.nm a:hover{color:var(--red);text-decoration:underline}
+.nt{display:block;font-size:13px;color:var(--sub);font-weight:400}
+.ct{text-align:end;white-space:nowrap}
+.ct b{display:block;font-size:18px;font-weight:900}
+.ct span{display:block;font-size:12px;color:var(--sub)}
+.ct .p{color:var(--up)}.ct .m{color:var(--down)}
+.bar{grid-column:2/4;height:8px;background:var(--soft);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--red);border-radius:4px;transition:width .5s}
+footer{max-width:860px;margin:0 auto;padding:0 16px 40px;font-size:13px;color:var(--sub)}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>YouTube登録者数ランキング</h1>
+<p>ジャンル別のチャンネル登録者数を、1時間ごとに自動で更新しています。</p>
+<nav role="tablist" id="tabs"></nav>
+</div></header>
+
+<main>
+<div class="top"><h2 id="ttl">読み込み中…</h2><small id="asof"></small></div>
+<ol id="list"></ol>
+</main>
+
+<footer>
+<p>データ提供：<a href="https://www.youtube.com/">YouTube</a>（YouTube Data API）。登録者数はYouTubeの公開値に合わせて丸められています。前日比・週間比は、このサイトが記録した数字との差です。</p>
+<p>各チャンネル名をクリックすると、YouTubeのチャンネルページが開きます。</p>
+</footer>
+
+<script>
+{
+const $=s=>document.getElementById(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))%360;return h};
+const man=n=>{const v=n/1e4;return (v>=100?Math.round(v).toLocaleString():(Math.round(v*10)/10).toLocaleString())+'万人'};
+const diff=(d,label)=>d==null?'':d===0?`<span>${label} ±0</span>`:`<span class="${d>0?'p':'m'}">${label} ${d>0?'+':'−'}${Math.abs(d)>=1e4?man(Math.abs(d)):Math.abs(d).toLocaleString()+'人'}</span>`;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+let D=null;
+
+function show(id){
+ const g=D.genres.find(x=>x.id===id)||D.genres[0];
+ store.set('yt-genre',g.id);
+ if(location.hash!=='#'+g.id)history.replaceState(null,'','#'+g.id);
+ for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.id===g.id);
+ const rows=g.rows.filter(r=>r.subs!=null).sort((a,b)=>b.subs-a.subs);
+ const max=rows[0]?.subs||1;
+ $('ttl').textContent=g.name+' トップ'+rows.length;
+ $('list').innerHTML=rows.map((r,i)=>{
+  const av=r.thumb?`<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
+  return `<li><span class="rk">${i+1}</span><span class="who"><span class="av" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</span><span class="nm"><a href="https://www.youtube.com/${esc(r.path)}" target="_blank" rel="noopener">${esc(r.name)}</a>${r.note?`<span class="nt">${esc(r.note)}</span>`:''}</span></span><span class="ct"><b>${man(r.subs)}</b>${diff(r.day,'前日比')}${diff(r.week,'週間')}</span><span class="bar"><i style="width:0" data-w="${r.subs/max*100}"></i></span></li>`;
+ }).join('');
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of $('list').querySelectorAll('i'))i.style.width=i.dataset.w+'%'}));
+}
+
+fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ D=d;
+ $('tabs').innerHTML=D.genres.map(g=>`<button type="button" role="tab" data-id="${esc(g.id)}">${esc(g.name)}</button>`).join('');
+ $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.id)});
+ window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+ $('asof').textContent=D.updated?new Date(D.updated).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 更新':'初回更新待ち';
+ show(location.hash.slice(1)||store.get('yt-genre')||D.genres[0].id);
+}).catch(e=>{$('ttl').textContent='データを読み込めませんでした';$('asof').textContent=String(e.message)});
+}
+</script>
+</body>
+</html>
