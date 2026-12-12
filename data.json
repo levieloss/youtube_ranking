@@ -1,6 +1,8 @@
 {
- "updated": null,
- "missing": [],
+ "updated": "2026-12-12T19:29:10.502Z",
+ "missing": [
+  "皇治チャンネル"
+ ],
  "genres": [
   {
    "id": "game",
@@ -11,8 +13,8 @@
      "note": "",
      "path": "channel/UCgMPP6RRjktV7krOfyUewqw",
      "subs": 16300000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/0KVCl_7XS0e6THDRqygC0hiUXjqDAaDGUVITLREGEnbjscem5gss6WTWgznH_jvXVs_DEAFprA=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -21,8 +23,8 @@
      "note": "",
      "path": "@Fischers",
      "subs": 9290000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/cU2SumNlCGP6N3F3c8F_mN8DoF9Qg_d8BbXW04-3XydU90LpgjfQnte4s8neEeLXIr7VrCaLHw=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -31,8 +33,8 @@
      "note": "",
      "path": "@HikakinGames",
      "subs": 6730000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/k6fQ2omyTvSUwIF6zZJyR_52LqdoFOHzu_WNpL3UGTTzVAV8Ru-Ond8znmdHEatGSpE7ZaU4=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -41,8 +43,8 @@
      "note": "",
      "path": "@KIYOisGOD",
      "subs": 5810000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_lnsD4qhoHrQHhzMCOm9FdGYYR_Uu3U1k86vlUd_UhLCQQ=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -51,8 +53,8 @@
      "note": "",
      "path": "channel/UCzXjPL7zo0bxhOYDxLJ9YEg",
      "subs": 3790000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/QNG6IEUgenKkFqlpZXOlUiQ8dQXk7PVmTUPaYHS-z7HcgUrz9zfVE5Py64SAIkWR2cSEcnutbA=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -61,8 +63,8 @@
      "note": "",
      "path": "channel/UCM3yhFc0-fBFuvqx1Vg2YNQ",
      "subs": 3290000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/Yo1GyvpZs38c05kqY4QYRplsfQn_dTbD_TLrscoxPBqlrTSL_1OOHXLOudPQD1sm5fybbpLS=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -71,8 +73,8 @@
      "note": "",
      "path": "@Water_Challenge",
      "subs": 3250000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/miAxxSWVlYHu34y48zd410c9FX7XFiYLCqhs2JQMF59kj9hqFTsg42i520F7tw2g-2a0TcqONw=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -81,8 +83,8 @@
      "note": "",
      "path": "@norunine",
      "subs": 3160000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_mY01nvMqNK2aQMl6XsYebHf5H4E5R6BQnwUAtsCMpWdy8=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -91,8 +93,8 @@
      "note": "EIKO!GO!!",
      "path": "channel/UCDn8Lqf-x0zD8hmFUg08f6w",
      "subs": 3080000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/jGF5F-gJnf_g2lwzxtPPM1uqxmLzWL8AUmVL2wfa_grKUef5VqjBTCArS4NYaPN9eSGp4Wjs=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -101,8 +103,8 @@
      "note": "",
      "path": "@hajimesyacho2",
      "subs": 3020000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_l1R8YoB0y7Q7-aTbmXn_uR3jALFVe5G6UExKlpaeqHti4=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -111,8 +113,8 @@
      "note": "",
      "path": "@dozle",
      "subs": 2950000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/67GDNUSehWk07qLTsSg9EVCDqD1DieU8JrNBSf0X2j1g0S-Dummyd14WTkC4ex3tcmdd7J_A=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -121,8 +123,8 @@
      "note": "",
      "path": "channel/UCT0x6RQTeoZByaYt_k1Ranw",
      "subs": 2730000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_lUwx5RfACxDZAJlPV5mv1MQUS1z_AVEKYFuGynjv2SWUU=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -131,8 +133,8 @@
      "note": "",
      "path": "channel/UCPVr7clenPjpD7WNsSI3UBQ",
      "subs": 2630000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_lUpx43I4OxejW6WUZBtXOESIjonQiI1B62X4NabGJli2U=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -140,9 +142,9 @@
      "name": "日常組",
      "note": "",
      "path": "@Nichijo_Gumi",
-     "subs": 2600000,
-     "thumb": "",
-     "live": false,
+     "subs": 2610000,
+     "thumb": "https://yt3.ggpht.com/zCNTqIhm2EHItaVTVDptiAjViNZ15HcNRSlHDXWB3cQL2xwATkuEHDFUG4CDo21Hqbp8b5jX=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -151,8 +153,8 @@
      "note": "",
      "path": "@colorful_peach",
      "subs": 2510000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/7WpAvUgp8PC1r1XATLUF_TGMC4VxkNLS87ffnm5UUudeiisEg_BSR21VI-tLLk2aUA9OFyhU=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     }
@@ -167,8 +169,8 @@
      "note": "朝倉未来 Mikuru Asakura",
      "path": "channel/UCJZVj2iBrdvbNc416i0V-UA",
      "subs": 3540000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_nEQJCI5FhTWChIIU34eK_PSDjujIzvnlSq38_dafpxYQ=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -176,9 +178,9 @@
      "name": "kuro-obi world",
      "note": "空手・武道",
      "path": "@kuroobiworld",
-     "subs": 1950000,
-     "thumb": "",
-     "live": false,
+     "subs": 1960000,
+     "thumb": "https://yt3.ggpht.com/D6n8DoYbt6NYw74Qcl3jcjBtFsRrmr3O1FdNDQ7YZiPUoIVa-AYosfmWypE8TYsdhijt_BngSQ=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -187,8 +189,8 @@
      "note": "KAI Channel",
      "path": "@KAIChannelMain",
      "subs": 1390000,
-     "thumb": "",
-     "live": false,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_kbwVYUVr4hQ__quK-fnA2FyKAhIwN6V4DyerZ3FYdBkg=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -196,9 +198,9 @@
      "name": "RIZIN FIGHTING FEDERATION",
      "note": "公式",
      "path": "@RIZIN_FF",
-     "subs": 1350000,
-     "thumb": "",
-     "live": false,
+     "subs": 1470000,
+     "thumb": "https://yt3.ggpht.com/3zG_JI25FEPz7SqascA-44E57Q_pN6e2Hfu9YW2wHSipgrPcl34IOsPkTk_s61DZlN3zq6bd=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -206,9 +208,9 @@
      "name": "シバター",
      "note": "PROWRESTLING SHIBATAR ZZ",
      "path": "@PROWRESTLINGSHIBATAR",
-     "subs": 1150000,
-     "thumb": "",
-     "live": false,
+     "subs": 1130000,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_nrqZKbNy6I66D2XIBx4DXv2u0BCN0on8OQr8VVyZWKHzQ=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -216,9 +218,9 @@
      "name": "那須川天心",
      "note": "那須川天心チャンネル",
      "path": "channel/UCjANqq_LsXC-OHugv8yAUtg",
-     "subs": 872000,
-     "thumb": "",
-     "live": false,
+     "subs": 840000,
+     "thumb": "https://yt3.ggpht.com/XFWDLvlh3pZLINt0wBzNyZ0tXn6EKHGouJL7y8QpwlsFOwV7n55aZewnNpR46jXe29oGZyx2=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -226,9 +228,9 @@
      "name": "安保瑠輝也",
      "note": "",
      "path": "channel/UCyck8jJ1yQzy82rLJ5nv8Gg",
-     "subs": 697000,
-     "thumb": "",
-     "live": false,
+     "subs": 712000,
+     "thumb": "https://yt3.ggpht.com/_4nBw40SP7UcqZDNpKPcdVUGGrysj_4J15W0RboTWUejGRpEyAlr2zqQrjoSTUwCm3GLVM6moOQ=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -236,9 +238,9 @@
      "name": "ふわっとmikuruチャンネル",
      "note": "朝倉未来のサブ",
      "path": "channel/UCOF2nUSKF2Mz_vZHlxjxRTg",
-     "subs": 609000,
-     "thumb": "",
-     "live": false,
+     "subs": 608000,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_m0oqP2jgufJaDyvIkLx-pFhmT4wv_-q8bN3OaLU49w4g=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -246,9 +248,9 @@
      "name": "ABEMA 格闘",
      "note": "公式",
      "path": "@Fight_ABEMA",
-     "subs": 471000,
-     "thumb": "",
-     "live": false,
+     "subs": 493000,
+     "thumb": "https://yt3.ggpht.com/Hx2MC3hSEVA01KE68d8uTsEtARNlviq4PLFHCf19UkbTgrMdPyh2JO20WmIT3fXodYNadyTD=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -256,9 +258,9 @@
      "name": "ぶっちゃけチャンネル",
      "note": "渡嘉敷勝男・竹原慎二・畑山隆則",
      "path": "channel/UCKKK9zISB9DSgHyEKCoCAAQ",
-     "subs": 431000,
-     "thumb": "",
-     "live": false,
+     "subs": 451000,
+     "thumb": "https://yt3.ggpht.com/DDYS5KqRR92uJ0E8wTrwvQIpvV6oAFlHWy4XjS4wd3bAPNHSY76wJQ0t9tYqv0IYD_0d_E_xfjY=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -266,9 +268,9 @@
      "name": "川端龍",
      "note": "ドンマイ川端",
      "path": "@donmai_kawabata",
-     "subs": 407000,
-     "thumb": "",
-     "live": false,
+     "subs": 453000,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_k4rdU7Qf_VkT4CHtldzNVh9cjIj-ODIPOFQwL5QHNHEA=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -276,9 +278,9 @@
      "name": "前田日明チャンネル",
      "note": "",
      "path": "channel/UCdr9GSa8Mm_2W039apA_1sw",
-     "subs": 305000,
-     "thumb": "",
-     "live": false,
+     "subs": 307000,
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_nXO8BBxO6wsc1jPJEzrpWBK7MfMXinjpD0cmdRzN5EqpY=s88-c-k-c0x00ffffff-no-rj",
+     "live": true,
      "day": null,
      "week": null
     },
@@ -295,5 +297,174 @@
    ]
   }
  ],
- "history": {}
+ "history": {
+  "channel/UCgMPP6RRjktV7krOfyUewqw": [
+   [
+    "2026-12-13",
+    16300000
+   ]
+  ],
+  "@Fischers": [
+   [
+    "2026-12-13",
+    9290000
+   ]
+  ],
+  "@HikakinGames": [
+   [
+    "2026-12-13",
+    6730000
+   ]
+  ],
+  "@KIYOisGOD": [
+   [
+    "2026-12-13",
+    5810000
+   ]
+  ],
+  "channel/UCzXjPL7zo0bxhOYDxLJ9YEg": [
+   [
+    "2026-12-13",
+    3790000
+   ]
+  ],
+  "channel/UCM3yhFc0-fBFuvqx1Vg2YNQ": [
+   [
+    "2026-12-13",
+    3290000
+   ]
+  ],
+  "@Water_Challenge": [
+   [
+    "2026-12-13",
+    3250000
+   ]
+  ],
+  "@norunine": [
+   [
+    "2026-12-13",
+    3160000
+   ]
+  ],
+  "channel/UCDn8Lqf-x0zD8hmFUg08f6w": [
+   [
+    "2026-12-13",
+    3080000
+   ]
+  ],
+  "@hajimesyacho2": [
+   [
+    "2026-12-13",
+    3020000
+   ]
+  ],
+  "@dozle": [
+   [
+    "2026-12-13",
+    2950000
+   ]
+  ],
+  "channel/UCT0x6RQTeoZByaYt_k1Ranw": [
+   [
+    "2026-12-13",
+    2730000
+   ]
+  ],
+  "channel/UCPVr7clenPjpD7WNsSI3UBQ": [
+   [
+    "2026-12-13",
+    2630000
+   ]
+  ],
+  "@Nichijo_Gumi": [
+   [
+    "2026-12-13",
+    2610000
+   ]
+  ],
+  "@colorful_peach": [
+   [
+    "2026-12-13",
+    2510000
+   ]
+  ],
+  "channel/UCJZVj2iBrdvbNc416i0V-UA": [
+   [
+    "2026-12-13",
+    3540000
+   ]
+  ],
+  "@kuroobiworld": [
+   [
+    "2026-12-13",
+    1960000
+   ]
+  ],
+  "@KAIChannelMain": [
+   [
+    "2026-12-13",
+    1390000
+   ]
+  ],
+  "@RIZIN_FF": [
+   [
+    "2026-12-13",
+    1470000
+   ]
+  ],
+  "@PROWRESTLINGSHIBATAR": [
+   [
+    "2026-12-13",
+    1130000
+   ]
+  ],
+  "channel/UCjANqq_LsXC-OHugv8yAUtg": [
+   [
+    "2026-12-13",
+    840000
+   ]
+  ],
+  "channel/UCyck8jJ1yQzy82rLJ5nv8Gg": [
+   [
+    "2026-12-13",
+    712000
+   ]
+  ],
+  "channel/UCOF2nUSKF2Mz_vZHlxjxRTg": [
+   [
+    "2026-12-13",
+    608000
+   ]
+  ],
+  "@Fight_ABEMA": [
+   [
+    "2026-12-13",
+    493000
+   ]
+  ],
+  "channel/UCKKK9zISB9DSgHyEKCoCAAQ": [
+   [
+    "2026-12-13",
+    451000
+   ]
+  ],
+  "@donmai_kawabata": [
+   [
+    "2026-12-13",
+    453000
+   ]
+  ],
+  "channel/UCdr9GSa8Mm_2W039apA_1sw": [
+   [
+    "2026-12-13",
+    307000
+   ]
+  ],
+  "@kouzi_youtube": [
+   [
+    "2026-12-13",
+    301000
+   ]
+  ]
+ }
 }
