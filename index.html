@@ -149,7 +149,8 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 #list .nl{display:flex;align-items:center;gap:4px;min-width:0}
 #list .nl .tt{min-width:0;color:inherit;text-decoration:none;font-weight:700;font-size:16px;line-height:1.35;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 #list .nl .tt:hover{color:var(--red);text-decoration:underline}
-#list .new{flex:none;margin-left:2px}
+#list .avw{display:flex;flex-direction:column;align-items:center;gap:2px;justify-self:center}
+#list .avw .new{order:-1;margin:0;padding:0 4px;font-size:9px;font-weight:700;line-height:1.35;letter-spacing:.03em;border:0;border-radius:3px;white-space:nowrap;vertical-align:0;pointer-events:none}
 #list .more{flex:none;margin:0;padding:0;width:28px;height:28px;display:grid;place-items:center;border-radius:8px;color:var(--sub);background:transparent}
 #list .more svg{width:15px;height:15px}
 #list .more:hover{color:var(--ink);background:var(--soft)}
@@ -257,7 +258,7 @@ function show(id){
   const yt='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
   const top=i<3;
   const yr=r.published?new Date(r.published).getFullYear()+'年開設':'—';
-  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><div class="nc"><div class="nl"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報" title="詳しい情報">${IC.modal}</button></div><div class="sl s1"><span class="s">${IC.eye}${big(r.views,'再生')}</span><span class="s">${IC.film}${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span></div><div class="sl"><span class="s">${IC.cal}${yr}</span></div></div><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
+  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="avw"><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a>${isNew?'<em class="new" aria-label="新着">NEW</em>':''}</span><div class="nc"><div class="nl"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a><button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報" title="詳しい情報">${IC.modal}</button></div><div class="sl s1"><span class="s">${IC.eye}${big(r.views,'再生')}</span><span class="s">${IC.film}${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span></div><div class="sl"><span class="s">${IC.cal}${yr}</span></div></div><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
  }).join('');
  requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of $('list').querySelectorAll('i'))i.style.width=i.dataset.w+'%'}));
  fitStats();
