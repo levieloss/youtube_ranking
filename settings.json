@@ -309,7 +309,13 @@
         "デパコス",
         "プチプラコスメ",
         "makeup",
-        "Makeup"
+        "Makeup",
+        "美容師",
+        "ヘアカット",
+        "垢抜け",
+        "韓国メイク",
+        "コスメ紹介",
+        "メイク動画"
       ],
       "requireWords": [],
       "excludeWords": [],
@@ -338,7 +344,15 @@
         "ブランド",
         "スタイリスト",
         "アパレル",
-        "メンズファッション"
+        "メンズファッション",
+        "ユニクロ",
+        "UNIQLO",
+        "GU",
+        "着回し",
+        "購入品紹介",
+        "服",
+        "コーディネート",
+        "低身長コーデ"
       ],
       "requireWords": [],
       "excludeWords": [],
@@ -354,7 +368,7 @@
       "id": "fitness",
       "name": "フィットネス",
       "limit": 50,
-      "trendCategory": 17,
+      "trendCategory": null,
       "recheck": false,
       "topics": [
         "Physical_fitness"
@@ -368,7 +382,16 @@
         "ヨガ",
         "ピラティス",
         "ストレッチ",
-        "ダイエット"
+        "ダイエット",
+        "腹筋",
+        "体幹",
+        "ボディメイク",
+        "ジム",
+        "痩せる",
+        "エクササイズ",
+        "トレーナー",
+        "workout",
+        "Workout"
       ],
       "requireWords": [],
       "excludeWords": [],
@@ -380,5 +403,6 @@
         "ストレッチ 習慣"
       ]
     }
-  ]
+  ],
+  "boostSearchesPerDay": 20
 }

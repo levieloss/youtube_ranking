@@ -74,6 +74,37 @@ if (state.lastSearchDate !== today) {
   state.lastSearchDate = today;
 }
 
+// 3-3 名簿が少ないジャンルの優先検索（1日1回）
+// 表示数（limit）に届いてへんジャンルは、そのジャンルのキーワードを全部、最近の動画から探す
+const boosted = [];
+if (state.lastBoostDate !== today) {
+  let budget = settings.boostSearchesPerDay ?? 15;
+  const since = new Date(Date.now() - 30 * 86400e3).toISOString();
+  const short = settings.genres.filter(g => roster[g.id].length < (g.limit || 50) && (g.keywords || []).length)
+    .sort((a, b) => roster[a.id].length - roster[b.id].length);
+  // 少ないジャンルから順に、1ジャンル1キーワードずつ交代で検索（日ごとに使うキーワードをずらす）
+  const day = Math.floor(Date.now() / 86400e3);
+  let stop = false;
+  for (let round = 0; !stop && budget > 0; round++) {
+    let any = false;
+    for (const g of short) {
+      if (budget <= 0) break;
+      const kws = g.keywords;
+      if (round >= kws.length) continue;
+      any = true;
+      const q = kws[(day + round) % kws.length];
+      try {
+        const items = await api('search', { part: 'snippet', q, type: 'video', regionCode: 'JP', relevanceLanguage: 'ja', publishedAfter: since, maxResults: 50 }, 100);
+        for (const it of items) add(it.snippet?.channelId, g.id);
+        boosted.push(`${g.name}「${q}」`);
+        budget--;
+      } catch (e) { console.warn(`優先検索「${q}」に失敗: ${e.message}`); stop = true; break; }
+    }
+    if (!any) break;
+  }
+  state.lastBoostDate = today;
+}
+
 // ---- 4. 自動チェックして名簿に入れる ----
 const jpRe = /[぀-ヿ一-鿿]/;
 const has = (text, w) => text.toLowerCase().includes(String(w).toLowerCase());
@@ -163,6 +194,7 @@ await writeJSON('state.json', state);
 
 console.log(`スカウト結果：候補 ${found.size} 件 → 新しく ${added.length} チャンネル追加、除外 ${removed} 件（使ったユニット 約${usedUnits()}）`);
 if (searched.length) console.log('今日の検索キーワード：' + searched.join('、'));
+if (boosted.length) console.log('名簿が少ないジャンルの優先検索：' + boosted.join('、'));
 for (const a of added) console.log('  追加 ' + a);
 for (const r of rechecked) console.log('  チェックで外した ' + r);
 if (Object.keys(reasons).length) console.log('見送った理由：' + Object.entries(reasons).map(([k, v]) => `${k} ${v}件`).join('、'));
