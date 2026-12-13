@@ -1,0 +1,133 @@
+// スカウト係：新しいチャンネルを探して名簿（channels.json）に足すプログラム
+// ・毎回：ジャンルごとの急上昇動画からチャンネルを探す（1回1ユニット）
+// ・1日1回：キーワード検索を日替わりで回す（1回100ユニット）
+// ・見つけたチャンネルは自動チェックを通ったものだけ名簿に入れる
+import { api, usedUnits, readJSON, writeJSON, jstDate, chunks } from './common.mjs';
+
+const settings = await readJSON('settings.json', null);
+if (!settings) { console.error('settings.json が読まれへん'); process.exit(1); }
+const roster = await readJSON('channels.json', {});
+const exclude = await readJSON('exclude.json', { channels: [] });
+const state = await readJSON('state.json', { searchCursor: 0, lastSearchDate: '' });
+const data = await readJSON('data.json', {});
+const today = jstDate();
+
+// ---- 除外リスト ----
+const exSet = new Set((exclude.channels || []).map(s => String(s).trim().toLowerCase()
+  .replace(/^https?:\/\/(www\.)?youtube\.com\//, '').replace(/^channel\//, '')));
+const isExcluded = c => (c.id && exSet.has(c.id.toLowerCase())) || (c.handle && exSet.has(c.handle.toLowerCase()));
+
+for (const g of settings.genres) roster[g.id] ||= [];
+
+// ---- 1. @ハンドルで登録されとるチャンネルをIDに変換（最初の1回だけ） ----
+for (const g of settings.genres) {
+  for (const c of roster[g.id]) {
+    if (c.id || !c.handle) continue;
+    try {
+      const it = (await api('channels', { part: 'id', forHandle: c.handle }))[0];
+      if (it) c.id = it.id;
+    } catch (e) { console.warn(`${c.handle} のID変換に失敗: ${e.message}`); }
+  }
+}
+
+// ---- 2. 除外リストに載っとるチャンネルを名簿から外す ----
+let removed = 0;
+for (const g of settings.genres) {
+  const before = roster[g.id].length;
+  roster[g.id] = roster[g.id].filter(c => !isExcluded(c));
+  removed += before - roster[g.id].length;
+}
+
+// ---- 3. 新しいチャンネルを探す ----
+const found = new Map(); // チャンネルID -> 見つけたジャンルID
+const add = (id, gid) => { if (id && !found.has(id)) found.set(id, gid); };
+
+// 3-1 急上昇
+for (const g of settings.genres) {
+  if (!g.trendCategory) continue;
+  try {
+    const items = await api('videos', { part: 'snippet', chart: 'mostPopular', regionCode: 'JP', videoCategoryId: g.trendCategory, maxResults: 50 });
+    for (const v of items) add(v.snippet?.channelId, g.id);
+  } catch (e) { console.warn(`${g.name} の急上昇取得に失敗: ${e.message}`); }
+}
+
+// 3-2 キーワード検索（1日1回、日替わりで回す）
+let searched = [];
+if (state.lastSearchDate !== today) {
+  // ジャンルごとのキーワードを交互に並べた1本のリスト
+  const lists = settings.genres.map(g => (g.keywords || []).map(q => ({ q, gid: g.id })));
+  const flat = [];
+  for (let i = 0; lists.some(l => i < l.length); i++) for (const l of lists) if (i < l.length) flat.push(l[i]);
+  const n = Math.min(settings.searchesPerDay || 10, flat.length);
+  for (let i = 0; i < n; i++) {
+    const kw = flat[(state.searchCursor + i) % flat.length];
+    try {
+      const items = await api('search', { part: 'snippet', q: kw.q, type: 'channel', regionCode: 'JP', relevanceLanguage: 'ja', maxResults: 50 }, 100);
+      for (const it of items) add(it.id?.channelId || it.snippet?.channelId, kw.gid);
+      searched.push(kw.q);
+    } catch (e) { console.warn(`「${kw.q}」の検索に失敗: ${e.message}`); break; }
+  }
+  if (flat.length) state.searchCursor = (state.searchCursor + searched.length) % flat.length;
+  state.lastSearchDate = today;
+}
+
+// ---- 4. 自動チェックして名簿に入れる ----
+const jpRe = /[぀-ヿ一-鿿]/;
+const has = (text, w) => text.toLowerCase().includes(String(w).toLowerCase());
+function check(g, it) {
+  const s = it.statistics || {}, sn = it.snippet || {};
+  if (s.hiddenSubscriberCount) return '登録者数非公開';
+  if (Number(s.subscriberCount) < (settings.minSubs || 0)) return '登録者が少ない';
+  const text = (sn.title || '') + ' ' + (sn.description || '');
+  if (!(sn.country === 'JP' || jpRe.test(text))) return '日本のチャンネルやない';
+  if ([...(settings.excludeWords || []), ...(g.excludeWords || [])].some(w => has(sn.title || '', w))) return '除外ワード';
+  const topics = (it.topicDetails?.topicCategories || []).map(u => decodeURIComponent(u.split('/').pop()));
+  const topicOk = (g.topics || []).some(t => topics.includes(t));
+  const wordOk = (g.matchWords || []).some(w => has(text, w));
+  if (!topicOk && !wordOk) return 'ジャンルが合わへん';
+  return null;
+}
+
+const known = {};
+for (const g of settings.genres) known[g.id] = new Set(roster[g.id].map(c => c.id).filter(Boolean));
+const todo = [...found].filter(([id, gid]) => !known[gid]?.has(id) && !isExcluded({ id })).slice(0, 500);
+
+const added = [];
+const reasons = {};
+for (const part of chunks(todo)) {
+  let items = [];
+  try {
+    items = await api('channels', { part: 'snippet,statistics,topicDetails', id: part.map(([id]) => id).join(','), maxResults: 50 });
+  } catch (e) { console.warn(`チャンネル情報の取得に失敗: ${e.message}`); continue; }
+  for (const it of items) {
+    const gid = found.get(it.id);
+    const g = settings.genres.find(x => x.id === gid);
+    const handle = it.snippet?.customUrl || '';
+    if (!g || isExcluded({ id: it.id, handle })) continue;
+    const ng = check(g, it);
+    if (ng) { reasons[ng] = (reasons[ng] || 0) + 1; continue; }
+    roster[gid].push({ name: it.snippet.title, note: '', id: it.id, handle: handle.startsWith('@') ? handle : (handle ? '@' + handle : ''), auto: true, added: today });
+    known[gid].add(it.id);
+    added.push(`${g.name}: ${it.snippet.title}`);
+  }
+}
+
+// ---- 5. 名簿が多くなりすぎたら、自動で入った中で登録者の少ない順に外す ----
+const subsOf = {};
+for (const g of data.genres || []) for (const r of g.rows || []) if (r.id) subsOf[r.id] = r.subs ?? 0;
+for (const g of settings.genres) {
+  const max = settings.maxChannelsPerGenre || 300;
+  const list = roster[g.id];
+  if (list.length <= max) continue;
+  const autos = list.filter(c => c.auto).sort((a, b) => (subsOf[a.id] ?? Infinity) - (subsOf[b.id] ?? Infinity));
+  const drop = new Set(autos.slice(0, list.length - max).map(c => c.id));
+  roster[g.id] = list.filter(c => !drop.has(c.id));
+}
+
+await writeJSON('channels.json', roster);
+await writeJSON('state.json', state);
+
+console.log(`スカウト結果：候補 ${found.size} 件 → 新しく ${added.length} チャンネル追加、除外 ${removed} 件（使ったユニット 約${usedUnits()}）`);
+if (searched.length) console.log('今日の検索キーワード：' + searched.join('、'));
+for (const a of added) console.log('  追加 ' + a);
+if (Object.keys(reasons).length) console.log('見送った理由：' + Object.entries(reasons).map(([k, v]) => `${k} ${v}件`).join('、'));

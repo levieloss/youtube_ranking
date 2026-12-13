@@ -1,0 +1,28 @@
+{
+  "minSubs": 10000,
+  "searchesPerDay": 10,
+  "maxChannelsPerGenre": 300,
+  "excludeWords": ["切り抜き", "切り抜", "きりぬき", "キリヌキ", "kirinuki"],
+  "genres": [
+    {
+      "id": "game",
+      "name": "ゲーム実況",
+      "limit": 50,
+      "trendCategory": 20,
+      "topics": ["Video_game_culture", "Action_game", "Action-adventure_game", "Role-playing_video_game", "Strategy_video_game", "Simulation_video_game", "Puzzle_video_game", "Sports_game", "Racing_video_game", "Casual_game", "Music_video_game"],
+      "matchWords": [],
+      "excludeWords": ["任天堂", "Nintendo", "PlayStation", "CAPCOM", "カプコン", "SQUARE ENIX", "スクウェア", "SEGA", "セガ", "BANDAI", "バンダイ", "KONAMI", "コナミ", "Xbox", "ファミ通", "電撃"],
+      "keywords": ["ゲーム実況", "マイクラ実況", "ホラーゲーム 実況", "ポケモン 実況", "APEX 配信", "スプラトゥーン 実況", "フォートナイト 実況", "モンハン 実況", "実況プレイ", "ゲーム配信"]
+    },
+    {
+      "id": "fight",
+      "name": "格闘技",
+      "limit": 50,
+      "trendCategory": 17,
+      "topics": ["Mixed_martial_arts", "Boxing"],
+      "matchWords": ["格闘", "RIZIN", "MMA", "総合格闘技", "キックボクシング", "ボクシング", "空手", "柔術", "BreakingDown", "ブレイキングダウン", "K-1", "RISE"],
+      "excludeWords": [],
+      "keywords": ["格闘家", "RIZIN", "BreakingDown", "キックボクシング", "ボクシング", "総合格闘技", "格闘技 解説", "K-1", "空手", "柔術"]
+    }
+  ]
+}
