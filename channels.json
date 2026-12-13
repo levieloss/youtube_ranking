@@ -3439,6 +3439,14 @@
    "handle": "@my_oneminute",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "感動補給所",
+   "note": "",
+   "id": "UCnUCRkERHNvk9G4j0nK1yXQ",
+   "handle": "@感動補給所",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "vtuber": [
