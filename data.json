@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:35:52.394Z",
+ "updated": "2026-12-13T09:43:14.317Z",
  "missing": [],
  "genres": [
   {
@@ -559,7 +559,7 @@
      "note": "",
      "id": "UCDC9yCfYLe7tKmTkvYQ3sAw",
      "link": "@glm.channel",
-     "subs": 75500,
+     "subs": 75400,
      "views": 57992888,
      "videos": 1050,
      "published": "2023-07-05T07:58:22.426892Z",
@@ -2683,7 +2683,7 @@
      "link": "@Fight_ABEMA",
      "subs": 493000,
      "views": 665706068,
-     "videos": 4271,
+     "videos": 4273,
      "published": "2018-06-06T07:24:50Z",
      "thumb": "https://yt3.ggpht.com/Hx2MC3hSEVA01KE68d8uTsEtARNlviq4PLFHCf19UkbTgrMdPyh2JO20WmIT3fXodYNadyTD=s88-c-k-c0x00ffffff-no-rj",
      "added": "",
@@ -3283,7 +3283,7 @@
      "note": "",
      "id": "UCP4zT2rANBl529Nl42erGvQ",
      "link": "@breakingdown_official",
-     "subs": 316000,
+     "subs": 317000,
      "views": 287768110,
      "videos": 1792,
      "published": "2021-02-21T07:32:01.525524Z",
@@ -4413,7 +4413,7 @@
      "note": "",
      "id": "UCqAwiUbfOwECu0LxO73CF4Q",
      "link": "@シビれる話",
-     "subs": 54200,
+     "subs": 54300,
      "views": 219934811,
      "videos": 499,
      "published": "2025-12-17T01:31:28.923952Z",
@@ -4721,7 +4721,7 @@
      "note": "",
      "id": "UCC6VE4MKQPoQLqAujNeypPg",
      "link": "@あにまるバズ天国",
-     "subs": 28200,
+     "subs": 28300,
      "views": 56650867,
      "videos": 86,
      "published": "2026-02-23T09:18:10.785516Z",
@@ -5416,7 +5416,7 @@
   "UCDC9yCfYLe7tKmTkvYQ3sAw": [
    [
     "2026-12-13",
-    75500
+    75400
    ]
   ],
   "UCr835lywfmaYiIBISaN-CCQ": [
@@ -6532,7 +6532,7 @@
   "UCP4zT2rANBl529Nl42erGvQ": [
    [
     "2026-12-13",
-    316000
+    317000
    ]
   ],
   "UCgVbdSGFtBTUPyg1FhsxXGQ": [
@@ -7006,7 +7006,7 @@
   "UCqAwiUbfOwECu0LxO73CF4Q": [
    [
     "2026-12-13",
-    54200
+    54300
    ]
   ],
   "UC5lApH-VHd1ayBCcJ2dmOnw": [
@@ -7138,7 +7138,7 @@
   "UCC6VE4MKQPoQLqAujNeypPg": [
    [
     "2026-12-13",
-    28200
+    28300
    ]
   ],
   "UCwVQ5s9UamKIW2Dybjz7eeg": [
