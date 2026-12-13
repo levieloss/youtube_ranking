@@ -2777,6 +2777,14 @@
    "handle": "@ぶいすぽ倉庫",
    "auto": true,
    "added": "2026-12-13"
+  },
+  {
+   "name": "アンジュ・カトリーナ - Ange Katrina -",
+   "note": "",
+   "id": "UCHVXbQzkl3rDfsXWo8xi2qw",
+   "handle": "@angekatrina",
+   "auto": true,
+   "added": "2026-12-13"
   }
  ],
  "cook": [
@@ -2865,6 +2873,27 @@
    "note": "",
    "id": "UCidQtV5C7o1pzZ3Xo6V9fQA",
    "handle": "@楽しいショート",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "beauty": [],
+ "fashion": [
+  {
+   "name": "すしらーめん《りく》",
+   "note": "",
+   "id": "UCljYHFazflmGaDr5Lo90KmA",
+   "handle": "@sushiramen-riku",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "fitness": [
+  {
+   "name": "奇跡の瞬間",
+   "note": "",
+   "id": "UCunPpLLx1G3ofm78QDOKNvg",
+   "handle": "@奇跡の瞬間2",
    "auto": true,
    "added": "2026-12-13"
   }

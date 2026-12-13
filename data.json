@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:15:19.701Z",
+ "updated": "2026-12-13T09:35:52.394Z",
  "missing": [],
  "genres": [
   {
@@ -491,7 +491,7 @@
      "link": "@今日ポケ",
      "subs": 716000,
      "views": 1409660441,
-     "videos": 1594,
+     "videos": 1595,
      "published": "2021-08-08T04:01:39.013909Z",
      "thumb": "https://yt3.ggpht.com/RhNMLLaI2pLjPZchtqmqoaQZxKMVFeL09A7Xnx2J41T7eff7ORUEMsvNSDWft2CoSCSeK85ejw=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
@@ -559,7 +559,7 @@
      "note": "",
      "id": "UCDC9yCfYLe7tKmTkvYQ3sAw",
      "link": "@glm.channel",
-     "subs": 75400,
+     "subs": 75500,
      "views": 57992888,
      "videos": 1050,
      "published": "2023-07-05T07:58:22.426892Z",
@@ -1091,7 +1091,7 @@
      "note": "",
      "id": "UCxqhKDaN7o1-Tm2_iDeYpFQ",
      "link": "@dolightmishiyugames",
-     "subs": 64800,
+     "subs": 64900,
      "views": 46387638,
      "videos": 6005,
      "published": "2014-04-15T08:39:48Z",
@@ -2519,7 +2519,7 @@
      "note": "",
      "id": "UCY2z9GiSbQl26PBFZl56nsQ",
      "link": "@zellfyzaka",
-     "subs": 279000,
+     "subs": 280000,
      "views": 132417871,
      "videos": 874,
      "published": "2019-04-05T13:17:00Z",
@@ -3215,7 +3215,7 @@
      "link": "@breakingdown99",
      "subs": 108000,
      "views": 432940712,
-     "videos": 1522,
+     "videos": 1523,
      "published": "2024-02-14T07:17:01.066448Z",
      "thumb": "https://yt3.ggpht.com/6FCz5IfrSiLl42cE6SheJ94lD3-tOpwcVOT4cI4WKHvQ484-wypmEzWWU3B79HOpxZAYeHYp=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
@@ -3227,7 +3227,7 @@
      "note": "",
      "id": "UCAOAbjfqAkobEhB8kKgp1wQ",
      "link": "@mikurunews",
-     "subs": 88500,
+     "subs": 88600,
      "views": 41217818,
      "videos": 71,
      "published": "2022-10-11T12:04:20.288951Z",
@@ -3285,7 +3285,7 @@
      "link": "@breakingdown_official",
      "subs": 316000,
      "views": 287768110,
-     "videos": 1790,
+     "videos": 1792,
      "published": "2021-02-21T07:32:01.525524Z",
      "thumb": "https://yt3.ggpht.com/WitbqIUiMp4wQEID2ZVyeob0D7tcAK5Mqq3_v1bpV8cot8Q1DDTSn0sEaVdNORurJvJNtaXz1g=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
@@ -3341,7 +3341,7 @@
      "link": "@breakingdown-waitroom",
      "subs": 17400,
      "views": 72840134,
-     "videos": 1370,
+     "videos": 1371,
      "published": "2023-10-23T13:56:26.09281Z",
      "thumb": "https://yt3.ggpht.com/B-skY3JJLUnN9QOp-v553S4t6zqau2nvNEZvFYHjYl0_h7Hw7jqlzGFgbmcKjXoxsN1_Aj6Ffg=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
@@ -4063,7 +4063,7 @@
      "link": "@1分バズ",
      "subs": 22000,
      "views": 232328967,
-     "videos": 260,
+     "videos": 261,
      "published": "2026-02-09T12:56:26.453576Z",
      "thumb": "https://yt3.ggpht.com/MYeyx6n85A03JSq4QtCEsbqlcAMBeoLAozOuHbmuhruKYU7-S9W4tzXW54EI3M2M_Pxj4t5F=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
@@ -4413,7 +4413,7 @@
      "note": "",
      "id": "UCqAwiUbfOwECu0LxO73CF4Q",
      "link": "@シビれる話",
-     "subs": 54100,
+     "subs": 54200,
      "views": 219934811,
      "videos": 499,
      "published": "2025-12-17T01:31:28.923952Z",
@@ -4820,7 +4820,7 @@
    "id": "vtuber",
    "name": "VTuber",
    "limit": 50,
-   "total": 9,
+   "total": 10,
    "rows": [
     {
      "name": "フブキCh。白上フブキ",
@@ -4944,6 +4944,20 @@
      "videos": 1092,
      "published": "2023-04-13T08:34:31.053379Z",
      "thumb": "https://yt3.ggpht.com/vHIotvZzUD-MF7tr4eHOc__XhbQ108Q1XjgBz6c0ZCvvfBSquDA9rYLkj8sqmELak4KmVywTGeg=s88-c-k-c0x00ffffff-no-rj",
+     "added": "2026-12-13",
+     "day": null,
+     "week": null
+    },
+    {
+     "name": "アンジュ・カトリーナ - Ange Katrina -",
+     "note": "",
+     "id": "UCHVXbQzkl3rDfsXWo8xi2qw",
+     "link": "@angekatrina",
+     "subs": 1050000,
+     "views": 469239467,
+     "videos": 1389,
+     "published": "2019-02-26T12:54:48Z",
+     "thumb": "https://yt3.ggpht.com/ytc/AIdro_liDbr1ofzknDCW8S3ChEFTci-PGATj8zCJ1pRWlomUCWo=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
      "day": null,
      "week": null
@@ -5106,6 +5120,57 @@
      "videos": 1052,
      "published": "2021-03-22T12:55:09.571244Z",
      "thumb": "https://yt3.ggpht.com/OCHkrpDQYuggLsZH3jGXG7zsFD2MPzF4Q2y5Svo_wRzZzuVTRfv2KT8ukUjz5SoglL6rYDihzw=s88-c-k-c0x00ffffff-no-rj",
+     "added": "2026-12-13",
+     "day": null,
+     "week": null
+    }
+   ]
+  },
+  {
+   "id": "beauty",
+   "name": "美容",
+   "limit": 50,
+   "total": 0,
+   "rows": []
+  },
+  {
+   "id": "fashion",
+   "name": "ファッション",
+   "limit": 50,
+   "total": 1,
+   "rows": [
+    {
+     "name": "すしらーめん《りく》",
+     "note": "",
+     "id": "UCljYHFazflmGaDr5Lo90KmA",
+     "link": "@sushiramen-riku",
+     "subs": 10100000,
+     "views": 3419753721,
+     "videos": 825,
+     "published": "2013-10-23T14:07:41Z",
+     "thumb": "https://yt3.ggpht.com/7ANrgmZXMd2xLOSGeCDQSalV_FILkamCQcsAHVp6c_oxYtxiEssRHGdY83csCc6sUhF9_fwXTQ=s88-c-k-c0x00ffffff-no-rj",
+     "added": "2026-12-13",
+     "day": null,
+     "week": null
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "name": "フィットネス",
+   "limit": 50,
+   "total": 1,
+   "rows": [
+    {
+     "name": "奇跡の瞬間",
+     "note": "",
+     "id": "UCunPpLLx1G3ofm78QDOKNvg",
+     "link": "@奇跡の瞬間2",
+     "subs": 115000,
+     "views": 770977503,
+     "videos": 562,
+     "published": "2025-09-20T11:30:29.088636Z",
+     "thumb": "https://yt3.ggpht.com/CoJ1vPr2P5z4uelFK06T9RFP0mXaeqkjz4mjgHyhHKY4J6-3CH4hEdWlBObSRjS2JeV6McD_Rg=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
      "day": null,
      "week": null
@@ -5351,7 +5416,7 @@
   "UCDC9yCfYLe7tKmTkvYQ3sAw": [
    [
     "2026-12-13",
-    75400
+    75500
    ]
   ],
   "UCr835lywfmaYiIBISaN-CCQ": [
@@ -5579,7 +5644,7 @@
   "UCxqhKDaN7o1-Tm2_iDeYpFQ": [
    [
     "2026-12-13",
-    64800
+    64900
    ]
   ],
   "UCq7u_vcSuFoNBFiaPx9gVxw": [
@@ -6443,7 +6508,7 @@
   "UCAOAbjfqAkobEhB8kKgp1wQ": [
    [
     "2026-12-13",
-    88500
+    88600
    ]
   ],
   "UCQLyW6AISVMnRBeHq9-Dpag": [
@@ -6611,7 +6676,7 @@
   "UCY2z9GiSbQl26PBFZl56nsQ": [
    [
     "2026-12-13",
-    279000
+    280000
    ]
   ],
   "UCvEYHPhKDyYUTCOKFJhnnJQ": [
@@ -6941,7 +7006,7 @@
   "UCqAwiUbfOwECu0LxO73CF4Q": [
    [
     "2026-12-13",
-    54100
+    54200
    ]
   ],
   "UC5lApH-VHd1ayBCcJ2dmOnw": [
@@ -7194,6 +7259,18 @@
    [
     "2026-12-13",
     629000
+   ]
+  ],
+  "UCljYHFazflmGaDr5Lo90KmA": [
+   [
+    "2026-12-13",
+    10100000
+   ]
+  ],
+  "UCunPpLLx1G3ofm78QDOKNvg": [
+   [
+    "2026-12-13",
+    115000
    ]
   ]
  }
