@@ -1425,6 +1425,22 @@
    "handle": "@zellfyzaka",
    "auto": true,
    "added": "2026-12-13"
+  },
+  {
+   "name": "#コンパス 戦闘摂理解析システム 公式チャンネル",
+   "note": "",
+   "id": "UCvEYHPhKDyYUTCOKFJhnnJQ",
+   "handle": "@cps_niconico",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Lazvell",
+   "note": "",
+   "id": "UCqf8Mlsu9tsWigALK2gT-1g",
+   "handle": "@lazvell",
+   "auto": true,
+   "added": "2026-12-13"
   }
  ],
  "fight": [
@@ -1967,6 +1983,888 @@
    "note": "",
    "id": "UCW2pBx8MXfDCcwUfjLHMIFA",
    "handle": "@k1wgp_pr",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "ent": [
+  {
+   "name": "1分動画",
+   "note": "",
+   "id": "UCuP7Oceo9kOQ_tyUWadNmJA",
+   "handle": "@1分動画",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "千年ぶりのYouTube",
+   "note": "",
+   "id": "UCJ1zxJQjaRTyqepVqLm-83g",
+   "handle": "@sennenburi",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Hitthejackpot",
+   "note": "",
+   "id": "UCLYBb1GhfsVSwCwMzbSTl5g",
+   "handle": "@jackpot-y4u",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "一分オタク",
+   "note": "",
+   "id": "UCzPJLIRDZCGAGyVDkCnlTcQ",
+   "handle": "@一分オタク",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ニヤけ順",
+   "note": "",
+   "id": "UCS8ulivYh6tzicLwR6VGbyg",
+   "handle": "@niyakejun",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ジェルちゃんねる【すとぷり】",
+   "note": "",
+   "id": "UCE0UZVTfvQ8jiNxdIlLeWeA",
+   "handle": "@jeltooi",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "８ちゃんねる",
+   "note": "",
+   "id": "UC88qCWdzuAaOWh0fB-_GwGg",
+   "handle": "@8channel0828",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "旨いニュース",
+   "note": "",
+   "id": "UCzoXQir4eXzCwqTIfq6dCTA",
+   "handle": "@umainews",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ランウェイチ推し",
+   "note": "",
+   "id": "UCIDo4nAqUP3ncpLdKN7gnpQ",
+   "handle": "@ランウェイチ推し",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "チェリー東大 /あきぴで",
+   "note": "",
+   "id": "UC2kbd8gXj5fdfmta-Gp_kFw",
+   "handle": "@cherrytodai_akipide",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ワクワク",
+   "note": "",
+   "id": "UCiNwcnMDShpDb-aDHswUWIw",
+   "handle": "@フォローわくわく",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "今日の推し",
+   "note": "",
+   "id": "UCBu_nGo6Mvq_BCEjyWvEMBg",
+   "handle": "@todaymybias",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ロンロンの天秤ニカケルch",
+   "note": "",
+   "id": "UCsy7XmIL8NSsP3h3TW-3oMQ",
+   "handle": "@ロンロンの天秤",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "やんばるゼミ",
+   "note": "",
+   "id": "UCbikEJtfgTM3v0CFA8EV1mQ",
+   "handle": "@yambalsemi",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "隠れ家クリップ",
+   "note": "",
+   "id": "UCFCR_ig310HyNvEQE46PBbw",
+   "handle": "@隠れ家クリップ",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "やあ",
+   "note": "",
+   "id": "UC5FaQ6MTY1Uc3W6Bq2K-pBw",
+   "handle": "@やあ1",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "デキる男",
+   "note": "",
+   "id": "UCfVGAvGvY-c0EWVc83nv9nQ",
+   "handle": "@デキる男",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "YASU道",
+   "note": "",
+   "id": "UCUu1RXivcsExBBDeD7vy3cg",
+   "handle": "@yasu5003",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "海外で笑おう",
+   "note": "",
+   "id": "UCLGFW5DS4gPd8e3OJ3tryBA",
+   "handle": "@海外で笑おう",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "【楽しい授業動画】あきとんとん",
+   "note": "",
+   "id": "UCl1m-E6cjzpBmyhmxJB4zeQ",
+   "handle": "@akitonton",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "1分シネマ",
+   "note": "",
+   "id": "UCyS8BSrty6IjUGcqeCifiRA",
+   "handle": "@1puncinema",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "わせだや",
+   "note": "",
+   "id": "UCDMGBlTe8rukJ7ezU9LqhWw",
+   "handle": "@わせだや",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "バズ神殿",
+   "note": "",
+   "id": "UCoetNNFhE9N8Rge_j18l6iw",
+   "handle": "@ここタッチ運気爆伸び",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "タクマのコント。",
+   "note": "",
+   "id": "UC_bmJrdYWnhb-nVa06kRLcA",
+   "handle": "@takuma_conte",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "X最高",
+   "note": "",
+   "id": "UC15T400AYCfdr4jAH0NPfVg",
+   "handle": "@タップして-4u",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "東京チル・ドレン",
+   "note": "",
+   "id": "UC4qT-Fz0-o_vnHzIfOGWhYQ",
+   "handle": "@tokyochilldren",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "【暇つぶし】好きな時に見てください",
+   "note": "",
+   "id": "UCE_bUaiM42eN5dcJJgVI6yw",
+   "handle": "@sukinatokini",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ささT　元教師",
+   "note": "",
+   "id": "UCrZ2BUCFMa2feSOpJ1SUYlw",
+   "handle": "@ささtによる教育のための授業",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ほのぼの猫ミーム",
+   "note": "",
+   "id": "UCIC1DBQawpXnEXw4lSJcUIA",
+   "handle": "@ほのぼの猫ミーム",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "アイドル観測所",
+   "note": "",
+   "id": "UCi3q_5ZCXzdIPc2ZCjZPAtA",
+   "handle": "@アイドル_観測所",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "PECOチャンネルさん【癒やしのペット動画】",
+   "note": "",
+   "id": "UCdU0lALBi35E1vqwpbZrzSw",
+   "handle": "@pecoチャンネルさん",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "映画の余韻",
+   "note": "",
+   "id": "UCHc9YrjdbTXH7aMiqqvglJA",
+   "handle": "@映画の余韻_1",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "爆笑げきじょう",
+   "note": "",
+   "id": "UCQxeNDFEB9Koq5hPDVDCZHA",
+   "handle": "@爆笑げきじょう",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "のぶのK-POP部屋",
+   "note": "",
+   "id": "UCFd9V1ZDAH8ZAWcG---L6oA",
+   "handle": "@のぶのk-pop部屋",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ワクワクムービー",
+   "note": "",
+   "id": "UCqRW5TWOsP0hsuEOBL0-_uQ",
+   "handle": "@ワクワクムービー",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "伊吹とよへ",
+   "note": "",
+   "id": "UChYIrMN10BCS6kbgsDgcheA",
+   "handle": "@ibukitoyohe",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "1分バズ",
+   "note": "",
+   "id": "UCzJcrme9xPTnmJmVl8oU1xg",
+   "handle": "@1分バズ",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "笑ンク",
+   "note": "",
+   "id": "UCrcD_-sIYpq60I5f6GxeOPw",
+   "handle": "@笑ンク",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "にちじょう通信",
+   "note": "",
+   "id": "UCpINXzgnom9unyFKq2u7aQg",
+   "handle": "@nichijo_tsushin",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "HikakinTV",
+   "note": "",
+   "id": "UCZf__ehlCEBPop-_sldpBUQ",
+   "handle": "@hikakintv",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "1日1分",
+   "note": "",
+   "id": "UChDvpvVcGm-hz7bEhFw8s0A",
+   "handle": "@1日1分-hzi",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "PanoL",
+   "note": "",
+   "id": "UC93Jre2TBI_9dzzYhQFFzXg",
+   "handle": "@panol_japan",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ペンギンランカー",
+   "note": "",
+   "id": "UCSQ-nMQMG3PwPYdDXy4RDpA",
+   "handle": "@ペンギンランカー",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "これ見て。の放課後",
+   "note": "",
+   "id": "UCbajvE0lbuLxn4B-ObIsQaA",
+   "handle": "@これ見ての放課後",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ちょっと1分",
+   "note": "",
+   "id": "UCoobFK5Zz988uwb_UeG1DeQ",
+   "handle": "@chotto1min",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "comedy": [
+  {
+   "name": "千年ぶりのYouTube",
+   "note": "",
+   "id": "UCJ1zxJQjaRTyqepVqLm-83g",
+   "handle": "@sennenburi",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "タクマのコント。",
+   "note": "",
+   "id": "UC_bmJrdYWnhb-nVa06kRLcA",
+   "handle": "@takuma_conte",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "東京チル・ドレン",
+   "note": "",
+   "id": "UC4qT-Fz0-o_vnHzIfOGWhYQ",
+   "handle": "@tokyochilldren",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "伊吹とよへ",
+   "note": "",
+   "id": "UChYIrMN10BCS6kbgsDgcheA",
+   "handle": "@ibukitoyohe",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ジンギス談!HBC公式YouTube",
+   "note": "",
+   "id": "UCbaKbq9DMepATEt_wEXtCFw",
+   "handle": "@jingisudan",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "かわいいお団子",
+   "note": "",
+   "id": "UCvlDa5qftm20F0RTRTJGu0g",
+   "handle": "@かわいいお団子",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "【公認】粗品好きの集いチャンネル",
+   "note": "",
+   "id": "UCOMmB6-2PYr-wiEA7QaonoQ",
+   "handle": "@soshitsudo",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "カンテレ笑タイム【公式】",
+   "note": "",
+   "id": "UCkyzgj3XVxxp7JVqlvLlRsg",
+   "handle": "@waratime8",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "pet": [
+  {
+   "name": "ほのぼの猫ミーム",
+   "note": "",
+   "id": "UCIC1DBQawpXnEXw4lSJcUIA",
+   "handle": "@ほのぼの猫ミーム",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "PECOチャンネルさん【癒やしのペット動画】",
+   "note": "",
+   "id": "UCdU0lALBi35E1vqwpbZrzSw",
+   "handle": "@pecoチャンネルさん",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "PanoL",
+   "note": "",
+   "id": "UC93Jre2TBI_9dzzYhQFFzXg",
+   "handle": "@panol_japan",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "どうぶつショート",
+   "note": "",
+   "id": "UCnEdI0563QQTD0pF15IFmyQ",
+   "handle": "@doubutsushort",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "アニマル研究室",
+   "note": "",
+   "id": "UClZvMgf99iSgAmdaPAvANYA",
+   "handle": "@animal000ch",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "バズっクマ",
+   "note": "",
+   "id": "UCF_G30S4usdexqF3d-2aiSg",
+   "handle": "@バズっクマ",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "もふもふ",
+   "note": "",
+   "id": "UCjPiZstyRMpU1dCjlUTI1EA",
+   "handle": "@sseltabugs",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "シビれる話",
+   "note": "",
+   "id": "UCqAwiUbfOwECu0LxO73CF4Q",
+   "handle": "@シビれる話",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "猫の日常",
+   "note": "",
+   "id": "UC5lApH-VHd1ayBCcJ2dmOnw",
+   "handle": "@猫の日常-g4f",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "やさしい心",
+   "note": "",
+   "id": "UCRGOp87Azms0dq5e69rlrUA",
+   "handle": "@yasashikoko",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "神のみぞ知る〜アニマルディスカバリー〜",
+   "note": "",
+   "id": "UC4C7RgjbBGKicJYQ0h_djHQ",
+   "handle": "@gokad",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "バナナショート",
+   "note": "",
+   "id": "UCrsmymv9vw8BbLoItCHr9VQ",
+   "handle": "@bananashort-t7j",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "世界もふもふチャンネル",
+   "note": "",
+   "id": "UCQmTIhV0Bh_yr1ENidf2duA",
+   "handle": "@sekamofu",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "まんまるとらまる",
+   "note": "",
+   "id": "UC5Qmfs3V1IeC2QzsMsDeGqg",
+   "handle": "@toramaruchannel",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "もふもふ事件簿",
+   "note": "",
+   "id": "UCDjXp2mwq3fvfRIBlvHuOAw",
+   "handle": "@もふもふ事件簿",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "WonderViralll",
+   "note": "",
+   "id": "UCCJ70BlPZuRfqKashUw6Cbg",
+   "handle": "@wonderviralll",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "地球星",
+   "note": "",
+   "id": "UCT8B4Af2XUennhzBnJhAS5w",
+   "handle": "@いいね幸せいっぱい",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "どうぶつっていいな",
+   "note": "",
+   "id": "UC4qo9bxBR7SrLODRg4T9V2w",
+   "handle": "@どうぶつっていいな",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "かわいいしか勝たん",
+   "note": "",
+   "id": "UC1y3_V_HiPzG1OMXcWTNqgw",
+   "handle": "@かわいいしか勝たん",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "だっこして",
+   "note": "",
+   "id": "UCRyAaM0WlG4XjbTAaMRYsZw",
+   "handle": "@dakkodaisuki",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "世界のどうぶつ劇場",
+   "note": "",
+   "id": "UCNRxNaxGVHoXqwY20IboVeQ",
+   "handle": "@sekainodoubutsugekijyou",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "猛獣キャッチ",
+   "note": "",
+   "id": "UCfv_NwxMQpFqeXywl3h1kkA",
+   "handle": "@猛獣キャッチ",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "子猫のつぶやき",
+   "note": "",
+   "id": "UCr_FlfAle9NF5Envi4d9v-w",
+   "handle": "@ynwugua",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Animal Pulse",
+   "note": "",
+   "id": "UCiLxAlZcidLOu4lxJid0C_A",
+   "handle": "@animalpulse_u",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "どうぶつハウス",
+   "note": "",
+   "id": "UCd8pQvLjDHuvO1gjDK1A_zw",
+   "handle": "@どうぶつハウス-t8g",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "どうBUZZ",
+   "note": "",
+   "id": "UClzwOAKplBu1YNwUjfUIr4g",
+   "handle": "@どうbuzz",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "みつけたにゃ",
+   "note": "",
+   "id": "UCMBcS-xiw4uoRrL5ZaBQeHQ",
+   "handle": "@mitsuketanya",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ふわまるん ",
+   "note": "",
+   "id": "UChTYXmkz2oPnpzIYuOgzf6w",
+   "handle": "@fuwamarun",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "かわいい動物館   ",
+   "note": "",
+   "id": "UCVKbehG7FBiOmnBci0JU41A",
+   "handle": "@quany123",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "あにまるバズ天国",
+   "note": "",
+   "id": "UCC6VE4MKQPoQLqAujNeypPg",
+   "handle": "@あにまるバズ天国",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "にっこりアニマル",
+   "note": "",
+   "id": "UCwVQ5s9UamKIW2Dybjz7eeg",
+   "handle": "@nikkori_animal7",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "バズ1分動画",
+   "note": "",
+   "id": "UCR9F0bKc4GOpXtIGNXJn4Tw",
+   "handle": "@バズ1分動画",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "1分動物園",
+   "note": "",
+   "id": "UCgRQnA_154jjaMmvM8n8zSQ",
+   "handle": "@1分動物園-c4s",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Vương Hoàng Bảo Hà",
+   "note": "",
+   "id": "UC6_sTHFfxLBBEB37YJa0W8w",
+   "handle": "@vuonghoangbaoha5153",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "動物の不思議",
+   "note": "",
+   "id": "UCgWcu76-ntkFS0p9Wm3pM8A",
+   "handle": "@動物の不思議",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "動物ふしぎ発見",
+   "note": "",
+   "id": "UCgkUM6rrLSLEqRLSuUBhSGA",
+   "handle": "@animal_wonders-yt",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "vtuber": [
+  {
+   "name": "フブキCh。白上フブキ",
+   "note": "",
+   "id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
+   "handle": "@shirakamifubuki",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Pekora Ch. 兎田ぺこら",
+   "note": "",
+   "id": "UC1DCedRgGHBdm81E1llLhOQ",
+   "handle": "@usadapekora",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "鈴原るる【にじさんじ所属】",
+   "note": "",
+   "id": "UC_a1ZYZ8ZTXpjg9xUY9sj8w",
+   "handle": "@lulusuzuhara",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Marine Ch. 宝鐘マリン hololive3期生",
+   "note": "",
+   "id": "UCCzUftO8KOVkV4wQG1vkUvg",
+   "handle": "@houshoumarine",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
+   "note": "",
+   "id": "UCgmFrRcyH7d1zR9sIVQhFow",
+   "handle": "@laureniroas",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Kuzuha Channel",
+   "note": "",
+   "id": "UCSFCh5NL4qXrAy9u-u2lX3g",
+   "handle": "@kuzuha",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "にじさんじ",
+   "note": "",
+   "id": "UCX7YkU9nEeaoZbkVLVajcMg",
+   "handle": "@nijisanji",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "Miko Ch. さくらみこ",
+   "note": "",
+   "id": "UC-hM6YJuNYVAmUWxeIr9FeA",
+   "handle": "@sakuramiko",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ぶいすぽ倉庫",
+   "note": "",
+   "id": "UCoM5tr4Uf8qYDe48IOyMLNw",
+   "handle": "@ぶいすぽ倉庫",
+   "auto": true,
+   "added": "2026-12-13"
+  }
+ ],
+ "cook": [
+  {
+   "name": "ロンロンの天秤ニカケルch",
+   "note": "",
+   "id": "UCsy7XmIL8NSsP3h3TW-3oMQ",
+   "handle": "@ロンロンの天秤",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "東出昌大",
+   "note": "",
+   "id": "UCMUlmS8pieIFbNhN1SkeB8g",
+   "handle": "@higashide.masahiro",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "歌唱ずんだもん",
+   "note": "",
+   "id": "UCABr7TXFj0ZNVbdzDwCgglg",
+   "handle": "@歌唱ずんだもん",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "時間切れ",
+   "note": "",
+   "id": "UC67qwAAlqkEwUFvxKbUrlKw",
+   "handle": "@時間切れ",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "恋するニッポン",
+   "note": "",
+   "id": "UCpb8F_GB1ToNOYWktwP8Qrw",
+   "handle": "@コイスルニッポン",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "まみ(mami) ラクうまごはん",
+   "note": "",
+   "id": "UCGhikPUeW2ITXvbdpjtEbkw",
+   "handle": "@mtmtharb",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "KAIRI-沖縄ch-",
+   "note": "",
+   "id": "UCda5Yg1PFryBps36XHOPXAw",
+   "handle": "@kairich",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "りくさん",
+   "note": "",
+   "id": "UC6l9PrDB-ZT-gMtkNzLfj8Q",
+   "handle": "@hanmariku_kintore",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "観たくなる",
+   "note": "",
+   "id": "UC9ukibshloXG3gvUaKDjeGg",
+   "handle": "@観たくなる",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "ブルーシー【Blue  Sea】",
+   "note": "",
+   "id": "UCH2lnz_OBcVo7Y7ptU2qovg",
+   "handle": "@bluesea0704",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "楽しいショート",
+   "note": "",
+   "id": "UCidQtV5C7o1pzZ3Xo6V9fQA",
+   "handle": "@楽しいショート",
    "auto": true,
    "added": "2026-12-13"
   }
