@@ -289,6 +289,96 @@
         "お弁当 作り",
         "料理 vlog"
       ]
+    },
+    {
+      "id": "beauty",
+      "name": "美容",
+      "limit": 50,
+      "trendCategory": 26,
+      "recheck": false,
+      "topics": [
+        "Physical_attractiveness"
+      ],
+      "matchWords": [
+        "メイク",
+        "コスメ",
+        "スキンケア",
+        "美容",
+        "ヘアアレンジ",
+        "ネイル",
+        "デパコス",
+        "プチプラコスメ",
+        "makeup",
+        "Makeup"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "メイク 動画",
+        "コスメ レビュー",
+        "スキンケア",
+        "ヘアアレンジ",
+        "美容 YouTuber"
+      ]
+    },
+    {
+      "id": "fashion",
+      "name": "ファッション",
+      "limit": 50,
+      "trendCategory": 26,
+      "recheck": false,
+      "topics": [
+        "Fashion"
+      ],
+      "matchWords": [
+        "ファッション",
+        "コーデ",
+        "古着",
+        "購入品",
+        "ブランド",
+        "スタイリスト",
+        "アパレル",
+        "メンズファッション"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "ファッション コーデ",
+        "購入品紹介",
+        "古着",
+        "メンズファッション",
+        "プチプラ コーデ"
+      ]
+    },
+    {
+      "id": "fitness",
+      "name": "フィットネス",
+      "limit": 50,
+      "trendCategory": 17,
+      "recheck": false,
+      "topics": [
+        "Physical_fitness"
+      ],
+      "matchWords": [
+        "筋トレ",
+        "トレーニング",
+        "ワークアウト",
+        "フィットネス",
+        "宅トレ",
+        "ヨガ",
+        "ピラティス",
+        "ストレッチ",
+        "ダイエット"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "筋トレ",
+        "宅トレ",
+        "ヨガ",
+        "ピラティス",
+        "ストレッチ 習慣"
+      ]
     }
   ]
 }
