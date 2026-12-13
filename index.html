@@ -42,6 +42,26 @@ li:nth-child(-n+3) .rk{color:var(--red)}
 .bar i{display:block;height:100%;background:var(--red);border-radius:4px;transition:width .5s}
 footer{max-width:860px;margin:0 auto;padding:0 16px 40px;font-size:13px;color:var(--sub)}
 footer a{color:inherit}
+button.nm{all:unset;cursor:pointer;font-weight:700;overflow-wrap:anywhere}
+button.nm:hover .tt{color:var(--red);text-decoration:underline}
+button.nm:focus-visible{outline:3px solid #ffb800;outline-offset:2px;border-radius:4px}
+.st{display:block;font-size:12px;color:var(--sub);font-weight:400;margin-top:2px}
+dialog{border:0;padding:0;border-radius:16px;width:min(640px,calc(100vw - 24px));max-height:calc(100vh - 24px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.45);overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.bn{aspect-ratio:6.2/1;background:var(--red);overflow:hidden}
+.bn img{width:100%;height:100%;object-fit:cover;display:block}
+.mh{display:flex;gap:14px;align-items:center;padding:16px 20px 0}
+.mh .av{width:72px;height:72px;font-size:28px;margin-top:-40px;border:4px solid var(--bg)}
+.mh h3{margin:0;font-size:22px;line-height:1.2;overflow-wrap:anywhere}
+.mg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:16px 20px}
+.mg div{background:var(--soft);border-radius:10px;padding:8px 10px}
+.mg dt{font-size:12px;color:var(--sub)}.mg dd{margin:0;font-weight:900;font-size:16px}
+@media(max-width:520px){.mg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ds{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.7;margin:0 20px;padding:12px 14px;border-left:3px solid var(--red);background:var(--soft);border-radius:0 8px 8px 0;max-height:40vh;overflow:auto}
+.ma{display:flex;gap:8px;justify-content:flex-end;padding:16px 20px 20px}
+.ma a,.ma button{font:inherit;font-weight:700;min-height:44px;padding:0 18px;border-radius:10px;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer;border:0}
+.ma a{background:var(--red);color:#fff}.ma button{background:var(--soft);color:var(--ink)}
+.x{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:20px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -59,8 +79,19 @@ footer a{color:inherit}
 
 <footer>
 <p>データ提供：<a href="https://www.youtube.com/">YouTube</a>（YouTube Data API）。登録者数はYouTubeの公開値に合わせて丸められています。前日比・週間比は、このサイトが記録した数字との差です。</p>
-<p>各チャンネル名をクリックすると、YouTubeのチャンネルページが開きます。掲載チャンネルは急上昇動画やキーワード検索から自動で追加しています（NEWは7日以内に追加されたチャンネル）。</p>
+<p>各チャンネル名をクリックすると、バナー・説明文などの詳しい情報が開きます。掲載チャンネルは急上昇動画やキーワード検索から自動で追加しています（NEWは7日以内に追加されたチャンネル）。</p>
 </footer>
+
+<dialog id="md" aria-labelledby="mt">
+<div style="position:relative">
+<div class="bn" id="mbn"></div>
+<button class="x" id="mx" type="button" aria-label="閉じる">✕</button>
+</div>
+<div class="mh"><span class="av" id="mav"></span><div><h3 id="mt"></h3><span class="nt" id="mnote"></span></div></div>
+<dl class="mg" id="mg"></dl>
+<p class="ds" id="mds"></p>
+<div class="ma"><button type="button" id="mc">閉じる</button><a id="myt" href="#" target="_blank" rel="noopener">YouTubeで見る ↗</a></div>
+</dialog>
 
 <script>
 {
@@ -70,7 +101,10 @@ const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))%360;ret
 const man=n=>{const v=n/1e4;return (v>=100?Math.round(v).toLocaleString():(Math.round(v*10)/10).toLocaleString())+'万人'};
 const diff=(d,label)=>d==null?'':d===0?`<span>${label} ±0</span>`:`<span class="${d>0?'p':'m'}">${label} ${d>0?'+':'−'}${Math.abs(d)>=1e4?man(Math.abs(d)):Math.abs(d).toLocaleString()+'人'}</span>`;
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-let D=null;
+let D=null,DET=null;
+const big=(n,u)=>n==null?'—':n>=1e8?(Math.round(n/1e7)/10).toLocaleString()+'億'+u:n>=1e4?Math.round(n/1e4).toLocaleString()+'万'+u:n.toLocaleString()+u;
+const ym=s=>{if(!s)return '—';const d=new Date(s);return d.getFullYear()+'年'+(d.getMonth()+1)+'月'};
+const byId={};
 const weekAgo=new Date(Date.now()+9*3600e3-7*86400e3).toISOString().slice(0,10);
 
 function show(id){
@@ -81,15 +115,44 @@ function show(id){
  const all=g.rows.filter(r=>r.subs!=null).sort((a,b)=>b.subs-a.subs);
  const rows=all.slice(0,g.limit||50);
  const max=rows[0]?.subs||1;
+ for(const r of rows)byId[r.id||r.path]=r;
  $('ttl').textContent=g.name+' トップ'+rows.length;
  $('pool').textContent=all.length>rows.length?`名簿の${all.length.toLocaleString()}チャンネルから集計`:'';
  $('list').innerHTML=rows.map((r,i)=>{
   const av=r.thumb?`<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
   const isNew=r.added&&r.added>=weekAgo;
-  return `<li><span class="rk">${i+1}</span><span class="who"><span class="av" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</span><span class="nm"><a href="https://www.youtube.com/${esc(r.link||r.path)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}${r.note?`<span class="nt">${esc(r.note)}</span>`:''}</span></span><span class="ct"><b>${man(r.subs)}</b>${diff(r.day,'前日比')}${diff(r.week,'週間')}</span><span class="bar"><i style="width:0" data-w="${r.subs/max*100}"></i></span></li>`;
+  return `<li><span class="rk">${i+1}</span><span class="who"><span class="av" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</span><button type="button" class="nm" data-id="${esc(r.id||r.path)}"><span class="tt">${esc(r.name)}</span>${isNew?'<em class="new">NEW</em>':''}${r.note?`<span class="nt">${esc(r.note)}</span>`:''}<span class="st">▶ 総再生 ${big(r.views,'回')} ・ 🎬 ${r.videos==null?'—':r.videos.toLocaleString()+'本'} ・ 📅 ${r.published?new Date(r.published).getFullYear()+'年開設':'—'}</span></button></span><span class="ct"><b>${man(r.subs)}</b>${diff(r.day,'前日比')}${diff(r.week,'週間')}</span><span class="bar"><i style="width:0" data-w="${r.subs/max*100}"></i></span></li>`;
  }).join('');
  requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of $('list').querySelectorAll('i'))i.style.width=i.dataset.w+'%'}));
 }
+
+async function openModal(key){
+ const r=byId[key];if(!r)return;
+ const md=$('md');
+ $('mt').textContent=r.name;
+ $('mnote').textContent=r.note||'';
+ const av=$('mav');av.style.background=`hsl(${hue(r.name)} 62% 46%)`;
+ av.innerHTML=r.thumb?`<img src="${esc(r.thumb)}" alt="" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
+ $('mg').innerHTML=[['登録者数',man(r.subs)],['総再生回数',big(r.views,'回')],['動画の本数',r.videos==null?'—':r.videos.toLocaleString()+'本'],['開設',ym(r.published)]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+ $('myt').href='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
+ $('mbn').innerHTML='';$('mds').textContent='読み込み中…';
+ if(!md.open)md.showModal();
+ try{
+  if(!DET)DET=await fetch('details.json?'+(D.updated||'')).then(x=>x.ok?x.json():{});
+ }catch(e){DET={}}
+ const d=DET[r.id]||{};
+ if(d.icon)av.innerHTML=`<img src="${esc(d.icon)}" alt="" referrerpolicy="no-referrer">`;
+ if(d.banner){
+  const img=new Image();img.alt='';img.referrerPolicy='no-referrer';
+  let tried=false;img.onerror=()=>{if(!tried){tried=true;img.src=d.banner}else img.remove()};
+  img.src=d.banner+'=w1600';$('mbn').append(img);
+ }
+ $('mds').textContent=d.desc||'説明文はありません';
+}
+$('list').addEventListener('click',e=>{const b=e.target.closest('button.nm');if(b)openModal(b.dataset.id)});
+const closeM=()=>$('md').close();
+$('mx').addEventListener('click',closeM);$('mc').addEventListener('click',closeM);
+$('md').addEventListener('click',e=>{if(e.target===$('md'))closeM()});
 
 fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
  D=d;
