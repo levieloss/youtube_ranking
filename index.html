@@ -138,6 +138,50 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .ma a{background:var(--red);color:#fff}.ma button{background:var(--soft);color:var(--ink)}
 .x{z-index:1;position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:20px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* ===== 行レイアウト（案C） ===== */
+#list li{display:grid;grid-template-columns:44px 44px minmax(0,1fr) auto;column-gap:10px;row-gap:8px;align-items:center;padding:12px 10px;border-bottom:1px solid var(--line)}
+#list li.pd{padding:14px 10px 12px;margin:8px 0;border-bottom:0}
+#list .rk{grid-row:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:21px}
+#list .av{width:44px;height:44px;font-size:17px}
+#list li.pd .av{width:50px;height:50px}
+#list .nc{min-width:0;display:flex;flex-direction:column;gap:3px}
+#list .nl{display:flex;align-items:center;gap:4px;min-width:0}
+#list .nl .tt{min-width:0;color:inherit;text-decoration:none;font-weight:700;font-size:16px;line-height:1.35;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#list .nl .tt:hover{color:var(--red);text-decoration:underline}
+#list .new{flex:none;margin-left:2px}
+#list .more{flex:none;margin:0;padding:0;width:28px;height:28px;display:grid;place-items:center;border-radius:8px;color:var(--sub);background:transparent}
+#list .more svg{width:15px;height:15px}
+#list .more:hover{color:var(--ink);background:var(--soft)}
+#list .sl{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:2px;font-size:12.5px;line-height:1.45;color:var(--sub)}
+#list .s{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+#list .s svg{width:1.05em;height:1.05em;flex:none}
+#list .sl.s1{flex-wrap:nowrap;white-space:nowrap;overflow:hidden}
+#list .ct{justify-self:end;text-align:right}
+#list .bar{grid-column:3/5}
+.mg dt{display:flex;align-items:center;gap:4px}.mg dt svg{width:12px;height:12px;flex:none}
+#mnote{display:none}
+@media(max-width:600px){
+ #list li{grid-template-columns:36px 40px minmax(0,1fr) auto;column-gap:9px}
+ #list .av,#list li.pd .av{width:40px;height:40px;font-size:15px}
+ #list li .nl .tt,#list li.pd .nl .tt{font-size:14.5px}
+ #list .sl{font-size:12px;column-gap:8px}
+ #list .ct b,#list li.pd .ct b{font-size:17px}
+}
+
+@media(max-width:360px){
+ #list li{grid-template-columns:28px 34px minmax(0,1fr) auto;column-gap:6px;padding-left:8px;padding-right:8px}
+ #list li.pd{padding-left:8px;padding-right:8px}
+ #list .av,#list li.pd .av{width:34px;height:34px;font-size:13px}
+ #list .rk{font-size:17px}
+ #list .crn,#list .crn svg{width:28px;height:23px}
+ #list .num{font-size:17px}
+ #list .ct b,#list li.pd .ct b{font-size:15px}
+ #list .ct span{font-size:10px}
+ #list .more{width:24px;height:24px}
+ #list .sl{column-gap:6px}
+ #list .s{gap:3px}
+}
 </style>
 </head>
 <body>
@@ -181,6 +225,12 @@ let D=null,DET=null,KEY=store.get('yt-sort')||'subs',CUR=null;
 const big=(n,u)=>n==null?'—':n>=1e8?(Math.round(n/1e7)/10).toLocaleString()+'億'+u:n>=1e4?Math.round(n/1e4).toLocaleString()+'万'+u:n.toLocaleString()+u;
 const ym=s=>{if(!s)return '—';const d=new Date(s);return d.getFullYear()+'年'+(d.getMonth()+1)+'月'};
 const byId={};
+const IC={
+ eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+ film:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5 6 9M13 5l-2 4M18 5l-2 4"/></svg>',
+ cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+ user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
+ modal:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="1.5" y="5" width="9.5" height="9" rx="1.5"/><path d="M5 5V3a1.5 1.5 0 0 1 1.5-1.5h6.5A1.5 1.5 0 0 1 14.5 3v6.5a1.5 1.5 0 0 1-1.5 1.5h-2"/></svg>'};
 const CC=[['#fff4b0','#ffd23f','#b8860b','#7a5600'],['#ffffff','#dde3ea','#9aa5b1','#5b6470'],['#ffe0c2','#e39556','#a85a22','#5e3110']];
 const crown=n=>{const [a,b,c,d]=CC[n-1];return `<span class="crn" aria-hidden="true"><svg viewBox="0 0 40 34"><defs><linearGradient id="cg${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".5" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient></defs><path d="M4 26 7 10l7 8 6-12 6 12 7-8 3 16z" fill="url(#cg${n})" stroke="${d}" stroke-width="1.2" stroke-linejoin="round"/><rect x="4" y="26" width="32" height="6" rx="1.5" fill="url(#cg${n})" stroke="${d}" stroke-width="1.2"/><circle cx="7" cy="9" r="2.4" fill="${a}" stroke="${d}"/><circle cx="20" cy="5" r="2.6" fill="${a}" stroke="${d}"/><circle cx="33" cy="9" r="2.4" fill="${a}" stroke="${d}"/><circle cx="20" cy="29" r="2" fill="#e8102a"/><circle cx="12" cy="29" r="1.4" fill="#1f5fd1"/><circle cx="28" cy="29" r="1.4" fill="#0e8a4a"/></svg><span class="sh"></span><span class="sp s1"></span><span class="sp s2"></span></span><b class="num">${n}</b>`};
 const MORE='<svg viewBox="0 0 15 13" aria-hidden="true"><rect x="1" y="4" width="9.5" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 4V2.5A1.5 1.5 0 0 1 5.5 1h7A1.5 1.5 0 0 1 14 2.5v5A1.5 1.5 0 0 1 12.5 9H10.5" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
@@ -206,19 +256,38 @@ function show(id){
   const isNew=r.added&&r.added>=weekAgo;
   const yt='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
   const top=i<3;
-  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="who"><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><span class="nm"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報">詳しく${MORE}</button>${r.note?`<span class="nt">${esc(r.note)}</span>`:''}</span></span><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="st"><span>👀 ${big(r.views,'再生')}</span><span>🎬 ${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span><span>📅 ${r.published?new Date(r.published).getFullYear()+'年開設':'—'}</span></span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
+  const yr=r.published?new Date(r.published).getFullYear()+'年開設':'—';
+  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><div class="nc"><div class="nl"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報" title="詳しい情報">${IC.modal}</button></div><div class="sl s1"><span class="s">${IC.eye}${big(r.views,'再生')}</span><span class="s">${IC.film}${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span></div><div class="sl"><span class="s">${IC.cal}${yr}</span></div></div><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
  }).join('');
  requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of $('list').querySelectorAll('i'))i.style.width=i.dataset.w+'%'}));
+ fitStats();
 }
 
+// 再生回数・本数の行は折り返さへん。入りきらん行があるときは、
+// いちばん窮屈な行に合わせて、全チャンネルの2段（再生・本数／開設日）を同じ文字サイズにそろえる
+function fitStats(){
+ const all=document.querySelectorAll('#list .sl');
+ for(const el of all)el.style.fontSize='';
+ const firsts=document.querySelectorAll('#list .sl.s1');
+ if(!firsts.length)return;
+ const base=parseFloat(getComputedStyle(firsts[0]).fontSize);
+ let fs=base;
+ for(const el of firsts){
+  el.style.fontSize=fs+'px';
+  while(el.scrollWidth>el.clientWidth+0.5&&fs>8.5){fs-=0.5;el.style.fontSize=fs+'px'}
+ }
+ for(const el of all)el.style.fontSize=fs+'px';
+}
+let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fitStats,120)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>fitStats());
 async function openModal(key){
  const r=byId[key];if(!r)return;
  const md=$('md');
  $('mt').textContent=r.name;
- $('mnote').textContent=r.note||'';
+ $('mnote').textContent='';
  const av=$('mav');av.style.background=`hsl(${hue(r.name)} 62% 46%)`;
  av.innerHTML=r.thumb?`<img src="${esc(r.thumb)}" alt="" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
- $('mg').innerHTML=[['登録者数',man(r.subs)],['総再生回数',big(r.views,'再生')],['動画の本数',r.videos==null?'—':r.videos.toLocaleString()+'本'],['開設',ym(r.published)]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+ $('mg').innerHTML=[[IC.user,'登録者数',man(r.subs)],[IC.eye,'総再生回数',big(r.views,'再生')],[IC.film,'動画の本数',r.videos==null?'—':r.videos.toLocaleString()+'本'],[IC.cal,'開設',ym(r.published)]].map(([ic,k,v])=>`<div><dt>${ic}${k}</dt><dd>${esc(v)}</dd></div>`).join('');
  $('myt').href='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
  $('mbn').innerHTML='';$('mds').textContent='読み込み中…';
  if(!md.open)md.showModal();
