@@ -1625,6 +1625,78 @@
    "handle": "@cabbage_games",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "かみと-KamitoChannel-",
+   "note": "",
+   "id": "UCgYCMluaLpERsyNXlPOvBtA",
+   "handle": "@-kamitochannel-2486",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "赤城ウェン / Akagi Wen【にじさんじ】",
+   "note": "",
+   "id": "UC1vawzfbCnRpHT9SJ5pHlHw",
+   "handle": "@akagiwen",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "しぐれうい",
+   "note": "",
+   "id": "UCt30jJgChL8qeT9VPadidSw",
+   "handle": "@ui_shig",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "椎名唯華 / Shiina Yuika",
+   "note": "",
+   "id": "UC_4tXjqecqox5Uc05ncxpxg",
+   "handle": "@shiinayuika",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "中村悠一",
+   "note": "",
+   "id": "UC3eYAvjCVwNHgkaGbXX3sig",
+   "handle": "@中村悠一のあそびば",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Kanae Channel",
+   "note": "",
+   "id": "UCspv01oxUFf_MTSipURRhkA",
+   "handle": "@kanae",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+   "note": "",
+   "id": "UChdY64fJb14Nfnbs8EGdQig",
+   "handle": "@murakumokagetsu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "不破 湊 / Fuwa Minato【にじさんじ】",
+   "note": "",
+   "id": "UC6wvdADTJ88OfIbJYIpAaDA",
+   "handle": "@fuwaminato",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "一ノ瀬うるは",
+   "note": "",
+   "id": "UC5LyYg6cCA4yHEYvtUsir3g",
+   "handle": "@uruhaichinose",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "fight": [
@@ -3879,6 +3951,102 @@
    "note": "",
    "id": "UCdyqAaZDKHXg4Ahi7VENThQ",
    "handle": "@shiroganenoel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "赤城ウェン / Akagi Wen【にじさんじ】",
+   "note": "",
+   "id": "UC1vawzfbCnRpHT9SJ5pHlHw",
+   "handle": "@akagiwen",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "橘ひなの / Hinano Tachibana",
+   "note": "",
+   "id": "UCvUc0m317LWTTPZoBQV479A",
+   "handle": "@hinanotachiba7",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+   "note": "",
+   "id": "UC6WFKwYptsxVue56Lx218vg",
+   "handle": "@koyanagirou",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Meloco Kyoran【NIJISANJI EN】",
+   "note": "",
+   "id": "UChKXd7oqD18qiIYBoRIHTlw",
+   "handle": "@melocokyoran",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "椎名唯華 / Shiina Yuika",
+   "note": "",
+   "id": "UC_4tXjqecqox5Uc05ncxpxg",
+   "handle": "@shiinayuika",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "魔界ノりりむ",
+   "note": "",
+   "id": "UC9EjSJ8pvxtvPdxLOElv73w",
+   "handle": "@makainoririmu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Kanae Channel",
+   "note": "",
+   "id": "UCspv01oxUFf_MTSipURRhkA",
+   "handle": "@kanae",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+   "note": "",
+   "id": "UChdY64fJb14Nfnbs8EGdQig",
+   "handle": "@murakumokagetsu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "不破 湊 / Fuwa Minato【にじさんじ】",
+   "note": "",
+   "id": "UC6wvdADTJ88OfIbJYIpAaDA",
+   "handle": "@fuwaminato",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "一ノ瀬うるは",
+   "note": "",
+   "id": "UC5LyYg6cCA4yHEYvtUsir3g",
+   "handle": "@uruhaichinose",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "社築",
+   "note": "",
+   "id": "UCKMYISTJAQ8xTplUPHiABlA",
+   "handle": "@yashirokizuku",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "エクス・アルビオ -Ex Albio-",
+   "note": "",
+   "id": "UCIytNcoz4pWzXfLda0DoULQ",
+   "handle": "@exalbio",
    "auto": true,
    "added": "2026-12-14"
   }
