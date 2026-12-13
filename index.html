@@ -48,6 +48,13 @@ button.nm:focus-visible{outline:3px solid #ffb800;outline-offset:2px;border-radi
 .st span{white-space:nowrap}
 .st{display:block;font-size:12px;color:var(--sub);font-weight:400;margin-top:2px}
 button.nm{display:block}
+/* 並び替え */
+.sort{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:12px 0 4px}
+.sort span{font-size:13px;color:var(--sub);margin-right:2px}
+.sort button{font:inherit;font-size:14px;font-weight:700;min-height:38px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--sub);cursor:pointer;transition:all .2s}
+.sort button:hover{color:var(--ink);border-color:var(--sub)}
+.sort button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.sort button:focus-visible{outline:3px solid #ffb800;outline-offset:2px}
 /* 詳しくボタン（控えめ） */
 .more{all:unset;display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:2px 6px;border-radius:6px;color:var(--sub);font-size:12px;font-weight:400;cursor:pointer;vertical-align:1px;white-space:nowrap;transition:color .2s,background .2s}
 .more svg{width:14px;height:12px}
@@ -113,6 +120,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 
 <main>
 <div class="top"><h2 id="ttl">読み込み中…</h2><small><span id="asof"></span><br><span id="pool"></span></small></div>
+<div class="sort" role="group" aria-label="並び替え"><span>並び替え</span><button type="button" data-k="subs">登録者数</button><button type="button" data-k="views">総再生数</button><button type="button" data-k="videos">動画本数</button></div>
 <ol id="list"></ol>
 </main>
 
@@ -140,7 +148,7 @@ const hue=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))%360;ret
 const man=n=>{const v=n/1e4;return (v>=100?Math.round(v).toLocaleString():(Math.round(v*10)/10).toLocaleString())+'万人'};
 const diff=(d,label)=>d==null?'':d===0?`<span>${label} ±0</span>`:`<span class="${d>0?'p':'m'}">${label} ${d>0?'+':'−'}${Math.abs(d)>=1e4?man(Math.abs(d)):Math.abs(d).toLocaleString()+'人'}</span>`;
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
-let D=null,DET=null;
+let D=null,DET=null,KEY=store.get('yt-sort')||'subs',CUR=null;
 const big=(n,u)=>n==null?'—':n>=1e8?(Math.round(n/1e7)/10).toLocaleString()+'億'+u:n>=1e4?Math.round(n/1e4).toLocaleString()+'万'+u:n.toLocaleString()+u;
 const ym=s=>{if(!s)return '—';const d=new Date(s);return d.getFullYear()+'年'+(d.getMonth()+1)+'月'};
 const byId={};
@@ -154,18 +162,22 @@ function show(id){
  store.set('yt-genre',g.id);
  if(location.hash!=='#'+g.id)history.replaceState(null,'','#'+g.id);
  for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.id===g.id);
- const all=g.rows.filter(r=>r.subs!=null).sort((a,b)=>b.subs-a.subs);
+ CUR=g.id;
+ if(!['subs','views','videos'].includes(KEY))KEY='subs';
+ for(const b of document.querySelectorAll('.sort button'))b.setAttribute('aria-pressed',b.dataset.k===KEY);
+ const all=g.rows.filter(r=>r[KEY]!=null).sort((a,b)=>b[KEY]-a[KEY]);
  const rows=all.slice(0,g.limit||50);
- const max=rows[0]?.subs||1;
+ const max=rows[0]?.[KEY]||1;
+ const val=r=>KEY==='subs'?man(r.subs):KEY==='views'?big(r.views,'回'):r.videos.toLocaleString()+'本';
  for(const r of rows)byId[r.id||r.path]=r;
- $('ttl').textContent=g.name+' トップ'+rows.length;
+ $('ttl').textContent=g.name+' トップ'+rows.length+(KEY==='subs'?'':KEY==='views'?'（総再生数順）':'（動画本数順）');
  $('pool').textContent=all.length>rows.length?`名簿の${all.length.toLocaleString()}チャンネルから集計`:'';
  $('list').innerHTML=rows.map((r,i)=>{
   const av=r.thumb?`<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
   const isNew=r.added&&r.added>=weekAgo;
   const yt='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
   const top=i<3;
-  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="who"><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><span class="nm"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報">詳しく${MORE}</button>${r.note?`<span class="nt">${esc(r.note)}</span>`:''}<span class="st"><span>▶ 総再生 ${big(r.views,'回')}</span> ・ <span>🎬 ${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span> ・ <span>📅 ${r.published?new Date(r.published).getFullYear()+'年開設':'—'}</span></span></span></span><span class="ct"><b>${man(r.subs)}</b>${diff(r.day,'前日比')}${diff(r.week,'週間')}</span><span class="bar"><i style="width:0" data-w="${r.subs/max*100}"></i></span></li>`;
+  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="who"><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><span class="nm"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報">詳しく${MORE}</button>${r.note?`<span class="nt">${esc(r.note)}</span>`:''}<span class="st"><span>▶ 総再生 ${big(r.views,'回')}</span> ・ <span>🎬 ${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span> ・ <span>📅 ${r.published?new Date(r.published).getFullYear()+'年開設':'—'}</span></span></span></span><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
  }).join('');
  requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of $('list').querySelectorAll('i'))i.style.width=i.dataset.w+'%'}));
 }
@@ -193,6 +205,7 @@ async function openModal(key){
  }
  $('mds').textContent=d.desc||'説明文はありません';
 }
+document.querySelector('.sort').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||!D)return;KEY=b.dataset.k;store.set('yt-sort',KEY);show(CUR)});
 $('list').addEventListener('click',e=>{const b=e.target.closest('button.more');if(b)openModal(b.dataset.id)});
 const closeM=()=>$('md').close();
 $('mx').addEventListener('click',closeM);$('mc').addEventListener('click',closeM);

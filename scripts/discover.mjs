@@ -13,9 +13,12 @@ const data = await readJSON('data.json', {});
 const today = jstDate();
 
 // ---- 除外リスト ----
-const exSet = new Set((exclude.channels || []).map(s => String(s).trim().toLowerCase()
+const toSet = list => new Set((list || []).map(s => String(s).trim().toLowerCase()
   .replace(/^https?:\/\/(www\.)?youtube\.com\//, '').replace(/^channel\//, '')));
-const isExcluded = c => (c.id && exSet.has(c.id.toLowerCase())) || (c.handle && exSet.has(c.handle.toLowerCase()));
+const exSet = toSet(exclude.channels), keepSet = toSet(exclude.keep);
+const inSet = (set, c) => (c.id && set.has(c.id.toLowerCase())) || (c.handle && set.has(c.handle.toLowerCase()));
+const isExcluded = c => inSet(exSet, c);
+const isKept = c => inSet(keepSet, c);
 
 for (const g of settings.genres) roster[g.id] ||= [];
 
@@ -85,7 +88,32 @@ function check(g, it) {
   const topicOk = (g.topics || []).some(t => topics.includes(t));
   const wordOk = (g.matchWords || []).some(w => has(text, w));
   if (!topicOk && !wordOk) return 'ジャンルが合わへん';
+  if ((g.requireWords || []).length && !g.requireWords.some(w => has(text, w))) return 'ジャンルの言葉が入ってへん';
   return null;
+}
+
+// ---- 名簿のチャンネルにも1日1回チェックをかけ直す ----
+const rechecked = [];
+if (state.lastRecheckDate !== today) {
+  for (const g of settings.genres) {
+    if (!g.recheck) continue;
+    const list = roster[g.id].filter(c => c.id && !isKept(c));
+    const ng = new Set();
+    for (const part of chunks(list.map(c => c.id))) {
+      try {
+        const items = await api('channels', { part: 'snippet,statistics,topicDetails', id: part.join(','), maxResults: 50 });
+        for (const it of items) {
+          const why = check(g, it);
+          // 登録者が少ないだけ・一時的な非公開は外さへん（ジャンル違いと除外ワードだけ外す）
+          if (why && !['登録者が少ない', '登録者数非公開'].includes(why)) { ng.add(it.id); rechecked.push(`${g.name}: ${it.snippet?.title}（${why}）`); }
+        }
+      } catch (e) { console.warn(`かけ直しチェックに失敗: ${e.message}`); }
+    }
+    // 安全装置：半分以上が一気に外れそうなときは、設定ミスの可能性が高いから何もせえへん
+    if (ng.size > roster[g.id].length / 2) { console.warn(`${g.name}：かけ直しチェックで${ng.size}件も外れそうやから中止したで（settings.json を確認してな）`); rechecked.length = 0; continue; }
+    if (ng.size) roster[g.id] = roster[g.id].filter(c => !ng.has(c.id));
+  }
+  state.lastRecheckDate = today;
 }
 
 const known = {};
@@ -130,4 +158,5 @@ await writeJSON('state.json', state);
 console.log(`スカウト結果：候補 ${found.size} 件 → 新しく ${added.length} チャンネル追加、除外 ${removed} 件（使ったユニット 約${usedUnits()}）`);
 if (searched.length) console.log('今日の検索キーワード：' + searched.join('、'));
 for (const a of added) console.log('  追加 ' + a);
+for (const r of rechecked) console.log('  チェックで外した ' + r);
 if (Object.keys(reasons).length) console.log('見送った理由：' + Object.entries(reasons).map(([k, v]) => `${k} ${v}件`).join('、'));
