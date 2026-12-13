@@ -1,6 +1,6 @@
 {
   "minSubs": 10000,
-  "searchesPerDay": 10,
+  "searchesPerDay": 20,
   "maxChannelsPerGenre": 300,
   "excludeWords": [
     "切り抜き",
@@ -119,6 +119,176 @@
       ],
       "requireWords": [],
       "recheck": false
+    },
+    {
+      "id": "ent",
+      "name": "エンタメ",
+      "limit": 50,
+      "trendCategory": 24,
+      "recheck": false,
+      "topics": [
+        "Entertainment"
+      ],
+      "matchWords": [
+        "エンタメ",
+        "バラエティ",
+        "ドッキリ",
+        "検証",
+        "YouTuber"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "YouTuber",
+        "ドッキリ",
+        "検証 動画",
+        "エンタメ",
+        "バラエティ"
+      ]
+    },
+    {
+      "id": "comedy",
+      "name": "お笑い",
+      "limit": 50,
+      "trendCategory": 23,
+      "recheck": false,
+      "topics": [
+        "Humour"
+      ],
+      "matchWords": [
+        "お笑い",
+        "芸人",
+        "コント",
+        "漫才",
+        "吉本",
+        "よしもと",
+        "コンビ",
+        "トリオ"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "お笑い芸人",
+        "コント",
+        "漫才",
+        "芸人 YouTube",
+        "吉本"
+      ]
+    },
+    {
+      "id": "pet",
+      "name": "ペット",
+      "limit": 50,
+      "trendCategory": 15,
+      "recheck": false,
+      "topics": [
+        "Pet",
+        "Animal"
+      ],
+      "matchWords": [
+        "ペット",
+        "犬",
+        "猫",
+        "ねこ",
+        "いぬ",
+        "わんこ",
+        "にゃんこ",
+        "柴犬",
+        "保護猫",
+        "ハムスター",
+        "うさぎ",
+        "インコ",
+        "動物"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "猫 日常",
+        "犬 日常",
+        "保護猫",
+        "柴犬",
+        "ペット 動画"
+      ]
+    },
+    {
+      "id": "vtuber",
+      "name": "VTuber",
+      "limit": 50,
+      "trendCategory": 20,
+      "recheck": false,
+      "topics": [],
+      "matchWords": [
+        "VTuber",
+        "Vtuber",
+        "vtuber",
+        "バーチャル",
+        "ホロライブ",
+        "hololive",
+        "にじさんじ",
+        "NIJISANJI",
+        "ぶいすぽ",
+        "ネオポルテ"
+      ],
+      "requireWords": [
+        "VTuber",
+        "Vtuber",
+        "vtuber",
+        "バーチャル",
+        "ホロライブ",
+        "hololive",
+        "にじさんじ",
+        "NIJISANJI",
+        "ぶいすぽ",
+        "ネオポルテ"
+      ],
+      "excludeWords": [
+        "clip",
+        "Clip",
+        "CLIP",
+        "まとめ",
+        "非公式",
+        "ファン"
+      ],
+      "keywords": [
+        "VTuber",
+        "ホロライブ",
+        "にじさんじ",
+        "個人勢 VTuber",
+        "VTuber 歌枠"
+      ]
+    },
+    {
+      "id": "cook",
+      "name": "料理",
+      "limit": 50,
+      "trendCategory": 26,
+      "recheck": false,
+      "topics": [
+        "Food"
+      ],
+      "matchWords": [
+        "料理",
+        "レシピ",
+        "cooking",
+        "Cooking",
+        "クッキング",
+        "ごはん",
+        "ご飯",
+        "弁当",
+        "大食い",
+        "グルメ",
+        "飯",
+        "キッチン"
+      ],
+      "requireWords": [],
+      "excludeWords": [],
+      "keywords": [
+        "料理 レシピ",
+        "簡単レシピ",
+        "大食い",
+        "お弁当 作り",
+        "料理 vlog"
+      ]
     }
   ]
 }

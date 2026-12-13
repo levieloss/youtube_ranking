@@ -12,7 +12,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "M PLUS 1p",system-ui,sans-serif;overflow-x:clip}
 header{background:var(--red);color:#fff}
 header>div{max-width:860px;margin:0 auto;padding:28px 16px 0}
-h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:0 0 6px;font-weight:900}
+h1{font-size:clamp(22px,6.1vw,44px);line-height:1.05;margin:0 0 6px;font-weight:900}
 header p{margin:0 0 20px;opacity:.92;font-size:15px}
 nav{display:flex;gap:8px;flex-wrap:wrap}
 nav button{font:inherit;font-weight:700;font-size:16px;min-height:44px;padding:0 22px;border:0;border-radius:12px 12px 0 0;background:rgba(0,0,0,.22);color:#fff;cursor:pointer}
@@ -183,6 +183,13 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
  #list .sl{column-gap:6px}
  #list .s{gap:3px}
 }
+
+/* ジャンルが増えてもタブは1列で横スクロール */
+nav#tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav#tabs::-webkit-scrollbar{display:none}
+nav#tabs button{flex:none;padding:0 18px}
+#list li.empty{display:block;border:0}
+.empty{padding:40px 8px;text-align:center;color:var(--sub);font-size:14px;line-height:1.7}
 </style>
 </head>
 <body>
@@ -241,7 +248,7 @@ function show(id){
  const g=D.genres.find(x=>x.id===id)||D.genres[0];
  store.set('yt-genre',g.id);
  if(location.hash!=='#'+g.id)history.replaceState(null,'','#'+g.id);
- for(const b of $('tabs').children)b.setAttribute('aria-selected',b.dataset.id===g.id);
+ for(const b of $('tabs').children){b.setAttribute('aria-selected',b.dataset.id===g.id);if(b.dataset.id===g.id)b.scrollIntoView({block:'nearest',inline:'nearest'})}
  CUR=g.id;
  if(!['subs','views','videos'].includes(KEY))KEY='subs';
  for(const b of document.querySelectorAll('.sort button'))b.setAttribute('aria-pressed',b.dataset.k===KEY);
@@ -252,6 +259,7 @@ function show(id){
  for(const r of rows)byId[r.id||r.path]=r;
  $('ttl').innerHTML=esc(g.name)+' <span class="nw">トップ'+rows.length+'</span>'+(KEY==='subs'?'':` <span class="nw sub">${KEY==='views'?'総再生数順':'動画本数順'}</span>`);
  $('pool').textContent=all.length>rows.length?`名簿の${all.length.toLocaleString()}チャンネルから集計`:'';
+if(!rows.length){$('ttl').textContent=g.name;$('list').innerHTML='<li class="empty">このジャンルは、チャンネルを集めている最中です。<br>1日ほどでランキングが表示されます。</li>';$('pool').textContent='';return}
  $('list').innerHTML=rows.map((r,i)=>{
   const av=r.thumb?`<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
   const isNew=r.added&&r.added>=weekAgo;

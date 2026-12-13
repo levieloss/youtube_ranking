@@ -42,8 +42,8 @@ for (const g of settings.genres) {
 }
 
 // ---- 3. 新しいチャンネルを探す ----
-const found = new Map(); // チャンネルID -> 見つけたジャンルID
-const add = (id, gid) => { if (id && !found.has(id)) found.set(id, gid); };
+const found = new Map(); // チャンネルID -> 見つけたジャンルIDの集合（同じ急上昇を複数ジャンルで使うことがある）
+const add = (id, gid) => { if (!id) return; if (!found.has(id)) found.set(id, new Set()); found.get(id).add(gid); };
 
 // 3-1 急上昇
 for (const g of settings.genres) {
@@ -118,7 +118,11 @@ if (state.lastRecheckDate !== today) {
 
 const known = {};
 for (const g of settings.genres) known[g.id] = new Set(roster[g.id].map(c => c.id).filter(Boolean));
-const todo = [...found].filter(([id, gid]) => !known[gid]?.has(id) && !isExcluded({ id })).slice(0, 500);
+const todo = [...found]
+  .map(([id, gids]) => [id, [...gids].filter(gid => !known[gid]?.has(id))])
+  .filter(([id, gids]) => gids.length && !isExcluded({ id }))
+  .slice(0, 500);
+const todoMap = new Map(todo);
 
 const added = [];
 const reasons = {};
@@ -128,15 +132,17 @@ for (const part of chunks(todo)) {
     items = await api('channels', { part: 'snippet,statistics,topicDetails', id: part.map(([id]) => id).join(','), maxResults: 50 });
   } catch (e) { console.warn(`チャンネル情報の取得に失敗: ${e.message}`); continue; }
   for (const it of items) {
-    const gid = found.get(it.id);
-    const g = settings.genres.find(x => x.id === gid);
     const handle = it.snippet?.customUrl || '';
-    if (!g || isExcluded({ id: it.id, handle })) continue;
-    const ng = check(g, it);
-    if (ng) { reasons[ng] = (reasons[ng] || 0) + 1; continue; }
-    roster[gid].push({ name: it.snippet.title, note: '', id: it.id, handle: handle.startsWith('@') ? handle : (handle ? '@' + handle : ''), auto: true, added: today });
-    known[gid].add(it.id);
-    added.push(`${g.name}: ${it.snippet.title}`);
+    if (isExcluded({ id: it.id, handle })) continue;
+    for (const gid of todoMap.get(it.id) || []) {
+      const g = settings.genres.find(x => x.id === gid);
+      if (!g) continue;
+      const ng = check(g, it);
+      if (ng) { reasons[ng] = (reasons[ng] || 0) + 1; continue; }
+      roster[gid].push({ name: it.snippet.title, note: '', id: it.id, handle: handle.startsWith('@') ? handle : (handle ? '@' + handle : ''), auto: true, added: today });
+      known[gid].add(it.id);
+      added.push(`${g.name}: ${it.snippet.title}`);
+    }
   }
 }
 
