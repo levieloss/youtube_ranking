@@ -2,7 +2,7 @@ name: 配信ランキングを更新
 
 on:
   schedule:
-    - cron: '22,52 * * * *'   # 30分ごと（毎時22分と52分）
+    - cron: '37 * * * *'   # 30分ごと（毎時22分と52分）
   workflow_dispatch:           # 手動でも動かせる
 
 permissions:
