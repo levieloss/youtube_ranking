@@ -2249,6 +2249,14 @@
    "handle": "@jp_sportpressno1",
    "auto": true,
    "added": "2026-12-13"
+  },
+  {
+   "name": "スポーツ探検隊",
+   "note": "",
+   "id": "UCrjppA2IH_JprTiF-DKp8kw",
+   "handle": "@スポーツ探検隊-m3h",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "ent": [
@@ -2721,6 +2729,14 @@
    "note": "",
    "id": "UC4YznRiK9Vu4I7pIzuX49cQ",
    "handle": "@kitsunecinema1",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "MrFuji from Japan",
+   "note": "",
+   "id": "UCXm76zKrfNApFif6A0zS9Tw",
+   "handle": "@mrfujifromjapan",
    "auto": true,
    "added": "2026-12-14"
   }
