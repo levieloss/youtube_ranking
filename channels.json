@@ -2861,6 +2861,118 @@
    "handle": "@そんな奥さんおらんやろ",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "M-1グランプリ",
+   "note": "",
+   "id": "UCCTMMUDmBo6PXc7GmVHPrkw",
+   "handle": "@m1grandprix",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "寺田寛明",
+   "note": "",
+   "id": "UCHH294AZ_WOe5xfNYfYS-Sw",
+   "handle": "@teradann",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "お見送り芸人しんいちの『愛されたい』",
+   "note": "",
+   "id": "UCg4hstoFSEMWc0rhw9vUEMw",
+   "handle": "@お見送り芸人しんいちの愛された",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ニューヨーク Official Channel",
+   "note": "",
+   "id": "UCS17iKEInkBuHkxtEcCnTTQ",
+   "handle": "@newyorkchannel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "芸人カーニバル",
+   "note": "",
+   "id": "UCrkrV8Wps44DJzHc11ilv5g",
+   "handle": "@comedian-carnival",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "コットンシアター",
+   "note": "",
+   "id": "UCyOJdwv5CrDMTSzGC71DaVA",
+   "handle": "@コットンシアター",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "タカアンドトシ【公式】",
+   "note": "",
+   "id": "UCaXYyPxnDPljA-rvwcS_FsQ",
+   "handle": "@takaandtoshi_official",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "みやっちもんちっち",
+   "note": "",
+   "id": "UCB_4YF631XIehOoGA0cHzXQ",
+   "handle": "@miyamon",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ウェーイニキ【コント】",
+   "note": "",
+   "id": "UCAMyuxUtKGaGrU0YCDL-snw",
+   "handle": "@ウェーイニキ0",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "さんぽ。【オモシロ調査室】",
+   "note": "",
+   "id": "UCWp4H3So4FcKoOZaRqiqZDg",
+   "handle": "@サクッと笑えるの人",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "バイきんぐ Official YouTube Channel",
+   "note": "",
+   "id": "UCkBhsreS_wIyoL_7hqNVRWg",
+   "handle": "@viking",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "うまくいかない人たち",
+   "note": "",
+   "id": "UC5jFgYKkc8Y2kd_vgftCPVA",
+   "handle": "@ugajin88",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "中川家チャンネル",
+   "note": "",
+   "id": "UCOg6P-Ne5Hdd5tDtcOHDd-Q",
+   "handle": "@nakagawake-channel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ミラクルST計画",
+   "note": "",
+   "id": "UCo7iaHAXV0WAUXO9Q67XE6Q",
+   "handle": "@ミラクルst計画",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "pet": [
@@ -3205,6 +3317,62 @@
    "note": "",
    "id": "UCTRNqajGZXatSZ2PwNPqr5w",
    "handle": "@kohakuchannel9997",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "保護猫カフェ キャットローフ",
+   "note": "",
+   "id": "UCOlfgN6cCVBvSLvOdQZT0wQ",
+   "handle": "@catloaf6972",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "NISSHO",
+   "note": "",
+   "id": "UC9Jqjlv--Y27xqk2BOLhQVg",
+   "handle": "@nissho4836",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "catube",
+   "note": "",
+   "id": "UC5Qxt-VnxzbEhNhfYf7Pe6g",
+   "handle": "@catube-l3g",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ねこほうの日常",
+   "note": "",
+   "id": "UCtFBm-B_lg8LKjbUSt1xyaw",
+   "handle": "@nekohousab",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "さもじとほたねの日常",
+   "note": "",
+   "id": "UCbYkaU5oTjdoz3oO1pEzb7Q",
+   "handle": "@samohota",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "アニモフ",
+   "note": "",
+   "id": "UC3_sirTX6raVWwM8NaNFETA",
+   "handle": "@animofujp",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ポメくんの日常",
+   "note": "",
+   "id": "UCEsl6Anp_CZXX9OEayrlbaA",
+   "handle": "@pome_pome_purin_sub",
    "auto": true,
    "added": "2026-12-14"
   }
@@ -4011,9 +4179,538 @@
    "handle": "@maki.recipe",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "毎日中華",
+   "note": "",
+   "id": "UCVgWvb_vKG4wU-iqfc8JZ7w",
+   "handle": "@daily_chinese",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ラクうま料理ちゃんねる",
+   "note": "",
+   "id": "UC44ye7FdhPt81hxew6PAQrw",
+   "handle": "@aimin_gohan",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "器のある暮らし",
+   "note": "",
+   "id": "UCzttRiFcN_F2jOEbH2JJ5mg",
+   "handle": "@life-with-utsuwa",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ポテヒロの楽メシ",
+   "note": "",
+   "id": "UC0v6kAlU5EwP62tbiZodgsg",
+   "handle": "@potehiro_kitchen",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ジャムおにいのパン教室🍞",
+   "note": "",
+   "id": "UCFbIVEpXP4caFApCPOOLv2g",
+   "handle": "@jamoni08131",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "渡部おにぎりのおにぎり工房",
+   "note": "",
+   "id": "UCp9hx-h5qieXuM9lUO_505Q",
+   "handle": "@渡部おにぎりのおにぎり工房",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "おもてなし料理とパーティー料理",
+   "note": "",
+   "id": "UCRaA2wQ4SOCPEFDNl7L4_Bg",
+   "handle": "@kanas1383",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "けんますクッキング",
+   "note": "",
+   "id": "UCNcdfynjHc086o_-NynFuFw",
+   "handle": "@kenmas",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "デリッシュキッチン",
+   "note": "",
+   "id": "UC4YYMfsqUrejYXKnV--BydQ",
+   "handle": "@delishkitchen_tv",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "【賛否両論】笠原将弘の料理のほそ道",
+   "note": "",
+   "id": "UCLcqrpFhRlJnm6etuLQblWg",
+   "handle": "@sanpiryoron",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ぴちゃん🍚2人暮らしのvlog",
+   "note": "",
+   "id": "UCMC5beNdEZrH0k1MbnNK68w",
+   "handle": "@pityannn",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "お弁当リモ",
+   "note": "",
+   "id": "UCHNSzfIKZjrq-bGxRrT8lZg",
+   "handle": "@rimo-obento",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "パパの三ツ星おうちごはん / eatkingkong",
+   "note": "",
+   "id": "UCF3xlMCMHXl-kDetKJ_85ug",
+   "handle": "@eatkingkong",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "kattyanneru/かっちゃんねる",
+   "note": "",
+   "id": "UC1Lp8HbCqOPBMT1W_mjb21A",
+   "handle": "@kattyanneru",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "かなやん〔Kana〕",
+   "note": "",
+   "id": "UCEWMAZrX2B9EEb_8bD6Jk2A",
+   "handle": "@kanayandayoo",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "プロが教える家庭料理　papa′s cooking",
+   "note": "",
+   "id": "UCKT81D8n9qBvGMF6ag5VZEA",
+   "handle": "@papascooking_foods_creator",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ミッドライフ・マスタークラス",
+   "note": "",
+   "id": "UCnaESve2ZtY1YVwZ--bEHsQ",
+   "handle": "@ミッドライフマスタークラス",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ズボラの漫画飯再現料理",
+   "note": "",
+   "id": "UCIP5AdIkbSf_1j10kG55MrA",
+   "handle": "@mangamesi",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "野﨑洋光のおうち和食",
+   "note": "",
+   "id": "UCVJbSiY1eJQrU48ifox2vbA",
+   "handle": "@nozaki_hiromitsu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ポテトのタカタク🥔",
+   "note": "",
+   "id": "UCDXEWLD4dnsNWAULablPCQw",
+   "handle": "@takataku",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "はな【アイデアごはん🍳】",
+   "note": "",
+   "id": "UCqj-dRoeS4CwvXdbFinH88g",
+   "handle": "@hana_rakugohann",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "鬼瓦オタカ🦅",
+   "note": "",
+   "id": "UCbgVkZQF954RdZbFn9Yit7g",
+   "handle": "@onigawaraotaka",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "雄tube 料理はお好きに",
+   "note": "",
+   "id": "UCKPf12nZ3Ma8x9Vx4EIkPiQ",
+   "handle": "@ryouri.osukini",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "奥薗壽子の日めくりレシピ【家庭料理研究家公式チャンネル】",
+   "note": "",
+   "id": "UCIPm5o4QMXp8Cbgf7ZLbhow",
+   "handle": "@himekuri-okuzono2021",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "annko",
+   "note": "",
+   "id": "UCcj_x8TnnNVBdQGHbQECfmA",
+   "handle": "@annkonovlog",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "酒と旅ゆく櫻子ﾁｬﾝ🍺‼️",
+   "note": "",
+   "id": "UClUOc28-mqwedH-pIDweKPQ",
+   "handle": "@sake_tabi_sakurakochan",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "日中夫婦 健&茜",
+   "note": "",
+   "id": "UCEkHk8_8u-neN-ONv0ixPow",
+   "handle": "@zijianakane34",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "菰田欣也の中華教えちゃいます‼︎",
+   "note": "",
+   "id": "UC3DIFQ7qCiBHS3S54nha3fQ",
+   "handle": "@cooking-studio-komoda",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "濱村圭の自家製レシピ",
+   "note": "",
+   "id": "UCAc3oMiGzr9xX5d9vZa6YeQ",
+   "handle": "@kei_recipe",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ISSEI 日本垢",
+   "note": "",
+   "id": "UCzxEEyz3fVbYoODIBk-VWGQ",
+   "handle": "@issei_japan",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ひみつ基地。",
+   "note": "",
+   "id": "UC4b2j0oY5iop4cqREcBGs3A",
+   "handle": "@himitsu-kichi",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "おうちのすみっこ",
+   "note": "",
+   "id": "UCu05ecqN0XstCUJj_AhUhWg",
+   "handle": "@ouchinosumikko",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "いそじま夫婦のお酒と料理チャンネル",
+   "note": "",
+   "id": "UCMOdq68MieWohRdAmokdEKQ",
+   "handle": "@isojimahuuhu",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
- "beauty": [],
+ "beauty": [
+  {
+   "name": "佐藤 優里亜",
+   "note": "",
+   "id": "UC51Dkxcc01mSJ6TknHqxSiA",
+   "handle": "@yuriasatoch",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "HASHIMOTO BEAUTY CHANNEL",
+   "note": "",
+   "id": "UC7RRJwv6RWtN_SxxN90Vc1Q",
+   "handle": "@hashimotobeautychannel452",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "琴音@ブルベ冬のプロ診断士",
+   "note": "",
+   "id": "UCPVJ7v6qMGzEHYVi3Gpd5og",
+   "handle": "@kokkofk",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "RINO リノ🎀",
+   "note": "",
+   "id": "UC1QghEBeg9_UuwqhslMzaRw",
+   "handle": "@riiinodesu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "nanakoななこ",
+   "note": "",
+   "id": "UC3swo6utVXOSYwxazwoKWBQ",
+   "handle": "@775nanako",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "めめろん🍈",
+   "note": "",
+   "id": "UC0g0AKttikWLucXcmyiMVpg",
+   "handle": "@memeron_me",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "兵藤小百合｜さゆりメイク",
+   "note": "",
+   "id": "UCjW-KhfkUYhjwD7lqN-LcFg",
+   "handle": "@sayuri-makeup",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "MAI TAKASUGI",
+   "note": "",
+   "id": "UCsKpPQiTjZl03ulOCdiLsXw",
+   "handle": "@maitakasugi",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "なるちゃんねる♡",
+   "note": "",
+   "id": "UCon6Ea4ihaMznMvuewwVHFw",
+   "handle": "@naru_uchan",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ろるどーる",
+   "note": "",
+   "id": "UCoWHZ2xLGTK0_5d077d6ePQ",
+   "handle": "@rorudoll",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "鹿の間",
+   "note": "",
+   "id": "UCtsQTNOGOGGTmsa5Mc-9evA",
+   "handle": "@鹿の間",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "あいり",
+   "note": "",
+   "id": "UC4-TMrb7Mm4KnYx1VsUgcJA",
+   "handle": "@airi_official",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "胡熊もえ",
+   "note": "",
+   "id": "UCvHv_L3kmfY6v3-RBuyjytg",
+   "handle": "@kogumamoe",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ヘアメイク職人_化け子",
+   "note": "",
+   "id": "UCa_nIrYyYyE4i01TAlY7JVw",
+   "handle": "@ヘアメイク職人_化け子",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "channel Shii",
+   "note": "",
+   "id": "UCEOMQ3D4rF07TdItiXC_quA",
+   "handle": "@channelshii",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "YoshidaAkari",
+   "note": "",
+   "id": "UCNIwy_Q7EjUxLlsewfuhjgg",
+   "handle": "@_yoshida_akari",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ゆ〜ちょぱ",
+   "note": "",
+   "id": "UCf1e4BexOhBe_xIauievtAA",
+   "handle": "@96chopa",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "mystyle beauty",
+   "note": "",
+   "id": "UCHCyUqlkueQY5E7AuGEC2Zg",
+   "handle": "@mystyle_beauty",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "うゆ໒꒱",
+   "note": "",
+   "id": "UCt3vgXzzVsF3H4D3VWKtDOg",
+   "handle": "@_o4.uyu_",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "めるも【ステマしません⚠️】",
+   "note": "",
+   "id": "UCqKxCTSCBhOl8FvkAvua6Qw",
+   "handle": "@melt__in",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Tsumiki つみき",
+   "note": "",
+   "id": "UCCvXMcD5_hwyLAPyROvF9GQ",
+   "handle": "@tsumikibeauty",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "コスメヲタちゃんねるサラ",
+   "note": "",
+   "id": "UC_226ocwA3qmdpY2umXy9bA",
+   "handle": "@cosmewotasara",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ちゃりこ💄【コスメガチ勢】",
+   "note": "",
+   "id": "UC04Idh5wbb2jtgqIzQhJ-Nw",
+   "handle": "@charico2025",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ゆっちゃん　　",
+   "note": "",
+   "id": "UCENZSMTD0cS9AQFGjJwFhzw",
+   "handle": "@yucchancosme",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "美容botことの",
+   "note": "",
+   "id": "UCZERtZyetY5GksF-PXHev9w",
+   "handle": "@biyou.bot.kotono",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "美容ノゆうや",
+   "note": "",
+   "id": "UCAuXeTGFOwvQd450otPYXHQ",
+   "handle": "@bmyuya",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "VOCEchannel",
+   "note": "",
+   "id": "UCZ9qH9bedbEp7IDhlbNJfRw",
+   "handle": "@voce",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "miki takami",
+   "note": "",
+   "id": "UCmSDqSEEi5RprdwQx1BMohg",
+   "handle": "@mikitakami",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "韓国在住KAYOの韓国コスメレビュー",
+   "note": "",
+   "id": "UCd3yedru8vaUfBaw-qNRV5A",
+   "handle": "@kayocosme",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ありちゃん〜毎月の支出の半分をコスメに充てる女〜",
+   "note": "",
+   "id": "UCh5LWSF2hSUn31VElkBklCg",
+   "handle": "@arichan_make",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ゆりちゃんねる/Yuri",
+   "note": "",
+   "id": "UCCXKiuzc6wanBtB8tL1Ml5Q",
+   "handle": "@yuri888",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "コスメch.フジコ",
+   "note": "",
+   "id": "UCE2khReMIn8mDK5kCoQiqOw",
+   "handle": "@fujiko_brand",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "裏コスメ放送局",
+   "note": "",
+   "id": "UCdf11F0-VAEI3lxiO-BnGEg",
+   "handle": "@裏コスメ放送局",
+   "auto": true,
+   "added": "2026-12-14"
+  }
+ ],
  "fashion": [
   {
    "name": "すしらーめん《りく》",
@@ -4022,6 +4719,326 @@
    "handle": "@sushiramen-riku",
    "auto": true,
    "added": "2026-12-13"
+  },
+  {
+   "name": "エアクラHC",
+   "note": "",
+   "id": "UC74r64CwkhcInc9qK7GrFFg",
+   "handle": "@eakura",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "八田エミリの日常",
+   "note": "",
+   "id": "UCNEJ5q9O3v45ioAkXVz1DPA",
+   "handle": "@hatta_emily",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "なっちゃむ",
+   "note": "",
+   "id": "UCLtQ7cFsDvBNxxXCILUtpRQ",
+   "handle": "@nacchamu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "la primaveraチャンネル",
+   "note": "",
+   "id": "UC9GTjIdvEHrXzrf7eVTeBkw",
+   "handle": "@laprimavera1991",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "なお☆50代からのオシャレコーデ",
+   "note": "",
+   "id": "UCvYqSetJK6ua08v-LL_iNvA",
+   "handle": "@なお50代からのオシャレコーデ",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "美しく輝くシニアライフ",
+   "note": "",
+   "id": "UCBiPlz2DSFIzyd7C8FFkGmA",
+   "handle": "@美しく輝くシニアライフ",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "まとめ | CTHY",
+   "note": "",
+   "id": "UCCQ8YJHownbEL5PzUXowC1g",
+   "handle": "@まとめcthy",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "MASAKI",
+   "note": "",
+   "id": "UCQ9zAcQ6f7brZepX_FIGFfA",
+   "handle": "@masaki_wear",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "鹿の間",
+   "note": "",
+   "id": "UCtsQTNOGOGGTmsa5Mc-9evA",
+   "handle": "@鹿の間",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "西の田舎町から☆シニアライフ",
+   "note": "",
+   "id": "UCYIv6fdgkuKuNYMcU5T1NAQ",
+   "handle": "@me_chi",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "布施さえ　パーソナルスタイリスト",
+   "note": "",
+   "id": "UCWZTxtxHtxktGScRTGyEBxQ",
+   "handle": "@saestylinglab",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "あらふぃふらいふ",
+   "note": "",
+   "id": "UCFaK1ixooffqjQ-N9Dkp6Xw",
+   "handle": "@sawalifestyle",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "スタイリストharukaのおしゃれアカデミー",
+   "note": "",
+   "id": "UCV3aFPu5zO3S85osF0HlHbQ",
+   "handle": "@osyareacademy",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "けいくん",
+   "note": "",
+   "id": "UCTKYRgntKOYlbdnUp2_hXQw",
+   "handle": "@kei__wear",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "大人の若見え変身メソッド・央佳（おうか）",
+   "note": "",
+   "id": "UCp6p0FTVryoIJ7Suu8kginQ",
+   "handle": "@央佳50代似合わせプロデューサー",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "柳橋唯チャンネル",
+   "note": "",
+   "id": "UCcOSfFvLNiCCXPB0iEUEo0g",
+   "handle": "@yui_yanagihashi",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "スタイリストきょうこのtip on style",
+   "note": "",
+   "id": "UCVPzdbg3DFfcAyFrD3loy-w",
+   "handle": "@kyoko-tiponstyle",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Shoe a la mode《シューアラモード》",
+   "note": "",
+   "id": "UCvM8yPICiVJYZD6BsjVnh5Q",
+   "handle": "@shoealamode",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Takahiro Kawashima",
+   "note": "",
+   "id": "UCagYXYqBUVIdE7gKc6bcuSA",
+   "handle": "@takahiro_kawashima",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Otomato Beauty",
+   "note": "",
+   "id": "UCEjiFQxaqvUW8m3VseqBeYQ",
+   "handle": "@otomatobeauty",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "スタイリングカウンセラー",
+   "note": "",
+   "id": "UCUy2EROQCr11WTs5H_wV4zQ",
+   "handle": "@stylingcounselor-jp",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "アラカンyokoのファッションコーデ",
+   "note": "",
+   "id": "UCdKXieAQddYFxs8KX3e_Ffw",
+   "handle": "@yoko7098",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "餅田コシヒカリチャンネル",
+   "note": "",
+   "id": "UCeMmxzXKu_VlyFjsAMUC1dw",
+   "handle": "@koshihikarichannel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "池田真子 / 整理収納アドバイザーの暮らし",
+   "note": "",
+   "id": "UCPJOCEIyI3gxXbTqKSsViqg",
+   "handle": "@makoikeda",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "サリーちゃんのワンダフルライフ",
+   "note": "",
+   "id": "UCY7goS91ahCTNr-RbCAI0Ag",
+   "handle": "@happylife-sz3eu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "【ぴろりんおしゃれ研究所】50代からの楽しいコスパLife",
+   "note": "",
+   "id": "UCBli99IY7sKH3nZnHH1BBzg",
+   "handle": "@pirorin_channel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "coba",
+   "note": "",
+   "id": "UCAyTL11PwPohX8UVUNGiqnw",
+   "handle": "@coba_w1026",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "川上桃子",
+   "note": "",
+   "id": "UCEUq4O3GSUnEWEwkh5DaXMw",
+   "handle": "@川上桃子",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "木村星南",
+   "note": "",
+   "id": "UCRoaDfihOF241y3Um2649ww",
+   "handle": "@kimura_sena",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "LVEU. (ラブユ)",
+   "note": "",
+   "id": "UCaigPBbj9Lil6tcstCf2Xew",
+   "handle": "@lveu.official",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "30代からのビジカジTV",
+   "note": "",
+   "id": "UCW1yyBlqTWiDnN_ZwIwxKBA",
+   "handle": "@bizicazi_tv_ken",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ぽっちゃり界のQueen",
+   "note": "",
+   "id": "UCSVgyNUFTQ9-0czWIss1d8Q",
+   "handle": "@ぽっちゃり界のqueen",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "mikaのライフハックch",
+   "note": "",
+   "id": "UCZUp25VxO67L7_4S_fz9hew",
+   "handle": "@mikalifevlog",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "木村えりな | ちょうどいい綺麗の作り方",
+   "note": "",
+   "id": "UC3Oo_cRmCF9mL8CCbNR85Gg",
+   "handle": "@kimueri",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "こんこんちゃんねる / 紺野あさ美",
+   "note": "",
+   "id": "UC7WAunQ_bUJoPQ9nLJebLAA",
+   "handle": "@asami-konno0507",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "来栖あつこ / Atsuko Kurusu",
+   "note": "",
+   "id": "UCn9gYZhzhDaf_uu_YSO73ZQ",
+   "handle": "@atsukokurusu",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "【アラフィフ世代プチプラ】ママアクセのゆかりん",
+   "note": "",
+   "id": "UCLU-vEVEg-X_vNsR1d7NGCw",
+   "handle": "@lesbliss",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "コムドット",
+   "note": "",
+   "id": "UCRxPrFmRHsXGWfAyE6oqrPQ",
+   "handle": "@comdot",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Asaki's mag",
+   "note": "",
+   "id": "UCL2shAckoxDmBvYKjI4YDmg",
+   "handle": "@asaki999",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "みなみン家 /チームみなみ",
+   "note": "",
+   "id": "UCFQqD34mXhbxcKXG5qsNxbw",
+   "handle": "@natsu_channel_",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "fitness": [
@@ -4032,6 +5049,318 @@
    "handle": "@奇跡の瞬間2",
    "auto": true,
    "added": "2026-12-13"
+  },
+  {
+   "name": "マッスルクリップス",
+   "note": "",
+   "id": "UC6qEUMw2GJbuDYoK0Y33xHA",
+   "handle": "@muscleclips-japan",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "タクトfitness",
+   "note": "",
+   "id": "UCcO00nXo42tVPoGkc-UFp_Q",
+   "handle": "@takutofitness",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ジェシーズトレVLOG",
+   "note": "",
+   "id": "UCdzrXxMHyQ9ZbZhgS5y9thg",
+   "handle": "@jessesfitvlog",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ダーマスちゃんねる",
+   "note": "",
+   "id": "UC-uiShEYH03MDBBijeQ9WTg",
+   "handle": "@daamas.channel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "福井聖也 / Seiya Fukui",
+   "note": "",
+   "id": "UCSHQqlFavDh3wyxg-Vkvo2w",
+   "handle": "@seiyafukui",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "パーカーフィットネス【Science Basedトレーナー】",
+   "note": "",
+   "id": "UCUxgdP02xhhCv4xaKiloThw",
+   "handle": "@parkerfitnessworkout",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "けい【おうち筋トレ】",
+   "note": "",
+   "id": "UCibRHdmqm-0teb_p7LoEy5w",
+   "handle": "@k_training_life",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "sexyfitness　40-50代ボディをかっこよくする筋トレ法",
+   "note": "",
+   "id": "UC2b1bVPPJgpf4qb6Asij33A",
+   "handle": "@sexyfitness",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Ryohei_fitness",
+   "note": "",
+   "id": "UC13ZBEuIu-Anr5WWvx9A64Q",
+   "handle": "@_ryohei0716",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "今古賀翔【トレーニング科学】",
+   "note": "",
+   "id": "UCIR8bP-MIXHwTPkUjcnjBCw",
+   "handle": "@shoimakoga",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ホワイトマン【WORKOUT】",
+   "note": "",
+   "id": "UCl-a_a-8444tj7s-3C5nSSA",
+   "handle": "@whiteman_workout",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "はますけ",
+   "note": "",
+   "id": "UCPZOX38VU163ZrRUbeImahw",
+   "handle": "@hamasuke_bodymake",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "願BALパパ",
+   "note": "",
+   "id": "UC43sRcD8NuIPUZmWXruedzQ",
+   "handle": "@願bal",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "世界の筋肉",
+   "note": "",
+   "id": "UC41E63p3_uqTKoaJkQJvfMg",
+   "handle": "@sekainokinniku",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ALLOUTの筋トレHACK【トレーニングギアブランド】",
+   "note": "",
+   "id": "UCP5xSOpT4s9KZKg4DshmkTg",
+   "handle": "@hackallout7963",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Shuru | しゅーる",
+   "note": "",
+   "id": "UCVaGmy2HdEGH_ENew6k8bcw",
+   "handle": "@jpshuru",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "VOLIXチャンネル",
+   "note": "",
+   "id": "UC2OxzuHlA1g3KmP1gBtSAhw",
+   "handle": "@volixgear",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "こぐまちゃん",
+   "note": "",
+   "id": "UCL_AgsarGWGnFBtzy4F5feA",
+   "handle": "@kogumachan4",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "新・バズーカ岡田チャンネル【岡田隆】",
+   "note": "",
+   "id": "UCg-YeVzKWiA6Zlpm36-G04A",
+   "handle": "@bazooka_okada",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ハコジム 【フィットネス情報】",
+   "note": "",
+   "id": "UCPtSGD8iVE5k6l1vs9FbhYA",
+   "handle": "@hacogym_channel",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "みさ〻-7kgダイエット痩せトレ発信",
+   "note": "",
+   "id": "UC-e4d2xCqa4hR2PnthDsqTw",
+   "handle": "@misa.diet-7",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "【ポジティブエナジーダイエットダンス】JunJunとウズマーズ 【60歳還暦ギャルwork out】",
+   "note": "",
+   "id": "UCFZo_KmSoS84X4QB6NEkLGg",
+   "handle": "@positive.energydance",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "りぃYOGA",
+   "note": "",
+   "id": "UC0CIXDdr3TapumDbFpre6cQ",
+   "handle": "@rii_bodymake",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "まるトレchannel",
+   "note": "",
+   "id": "UCWeeOyGD-3W36B0oI8SZOLg",
+   "handle": "@honkidasumaru",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "149cmまいも / 分子栄養トレーナー",
+   "note": "",
+   "id": "UCExgSyU2XAV1KxF19g--PbQ",
+   "handle": "@maimo_cb",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "DailyHealth",
+   "note": "",
+   "id": "UCse5NQNxv7cNrS8g98m107A",
+   "handle": "@毎日健康dailyhealth.s36",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "マッスルアーム　40代HOME WORKOUT チャンネル",
+   "note": "",
+   "id": "UC56vn8B8sezPDkDLFiy1CLA",
+   "handle": "@musclearmman4182",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Marina Takewaki",
+   "note": "",
+   "id": "UCw7HTQv0F4CB9zGRhqosYsg",
+   "handle": "@marinatakewaki",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "さらだまっちょ",
+   "note": "",
+   "id": "UCfhxDrROXhXYQrEFK_5J7Iw",
+   "handle": "@家トレパパトレ自重トレ",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "タケの宅トレダイエット",
+   "note": "",
+   "id": "UCFQsJW4IFeBcd6icF5CQ81Q",
+   "handle": "@takenoko_diet",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "【みのりん】広島の大食いトレーニー",
+   "note": "",
+   "id": "UCBPM530XoS6hUA3KJZ9Miug",
+   "handle": "@minori3841",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Aima【スキマ時間の宅トレ】",
+   "note": "",
+   "id": "UCNGihvrXJAy0gFT4Imff0ww",
+   "handle": "@aima_takutore",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "うみdietちゃんねる",
+   "note": "",
+   "id": "UCWs40OT9JqC31n0u1D3-djQ",
+   "handle": "@umi_diet_mama",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "みり⌇産後太もも-5cm脚やせトレ",
+   "note": "",
+   "id": "UCRsO24yJSpLsFwb_fPt3L2A",
+   "handle": "@miri_diet_mama",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ふみやパパ　遊んで育てる運動神経",
+   "note": "",
+   "id": "UCn5-Rf4NLAhOFckD8Qrd9mw",
+   "handle": "@fumiyapapa_asobi",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "HagaSeven.芳賀セブンの部屋",
+   "note": "",
+   "id": "UCwdphP6bpyIkhajgwzVgbVA",
+   "handle": "@hagaseven",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Miya Fitness【ホームワークアウト】",
+   "note": "",
+   "id": "UC7C6Di9IEBlb0hkgk6cSBxQ",
+   "handle": "@miyafitness10",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "familyストレッチ_モリタチ(familystretch_moritachi)",
+   "note": "",
+   "id": "UC4KRyMxCXVaZvjiRfDuG-PQ",
+   "handle": "@famist",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "けんさんの宅トレ塾【大宮のパーソナルジムSOUND】",
+   "note": "",
+   "id": "UCQ1lDuLjTJnrvdQtyQiIeUw",
+   "handle": "@寺窪健",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ]
 }
