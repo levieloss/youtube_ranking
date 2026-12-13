@@ -1,0 +1,42 @@
+name: 配信ランキングを更新
+
+on:
+  schedule:
+    - cron: '22,52 * * * *'   # 30分ごと（毎時22分と52分）
+  workflow_dispatch:           # 手動でも動かせる
+
+permissions:
+  contents: write
+
+# 登録者数の更新と同時に動かんように、同じグループで順番待ちにする
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 配信中のチャンネルを調べる
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: node scripts/live.mjs
+
+      - name: 変わってたら保存
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "変更なし"
+          else
+            git commit -m "配信ランキングを更新"
+            git pull --rebase
+            git push
+          fi
