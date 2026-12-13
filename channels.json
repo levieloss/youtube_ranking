@@ -1,46 +1,16 @@
 {
  "game": [
   {
-   "name": "はじめしゃちょー",
-   "note": "",
-   "id": "UCgMPP6RRjktV7krOfyUewqw",
-   "handle": ""
-  },
-  {
-   "name": "Fischer's",
-   "note": "",
-   "id": "UCibEhpu5HP45-w7Bq1ZIulw",
-   "handle": "@Fischers"
-  },
-  {
    "name": "HikakinGames",
    "note": "",
    "id": "UCX1xppLvuj03ubLio8jslyA",
    "handle": "@HikakinGames"
   },
   {
-   "name": "キヨ。",
-   "note": "",
-   "id": "UCMJiPpN_09F0aWpQrgbc_qg",
-   "handle": "@KIYOisGOD"
-  },
-  {
    "name": "ポッキー",
    "note": "",
    "id": "UCzXjPL7zo0bxhOYDxLJ9YEg",
    "handle": ""
-  },
-  {
-   "name": "まいぜんシスターズ",
-   "note": "",
-   "id": "UCM3yhFc0-fBFuvqx1Vg2YNQ",
-   "handle": ""
-  },
-  {
-   "name": "ウォーターチャレンジ",
-   "note": "",
-   "id": "UCHazKLThRbMyMFu2bVAKhng",
-   "handle": "@Water_Challenge"
   },
   {
    "name": "兄者弟者",
@@ -67,36 +37,10 @@
    "handle": "@dozle"
   },
   {
-   "name": "おるたなChannel",
-   "note": "",
-   "id": "UCT0x6RQTeoZByaYt_k1Ranw",
-   "handle": ""
-  },
-  {
-   "name": "レトルト",
-   "note": "",
-   "id": "UCPVr7clenPjpD7WNsSI3UBQ",
-   "handle": ""
-  },
-  {
-   "name": "日常組",
-   "note": "",
-   "id": "UCZFO75r8iYNI2XPmoFEG6ig",
-   "handle": "@Nichijo_Gumi"
-  },
-  {
    "name": "カラフルピーチ",
    "note": "",
    "id": "UCh7bThzNArch6TgoHB1HVhA",
    "handle": "@colorful_peach"
-  },
-  {
-   "name": "Pekora Ch. 兎田ぺこら",
-   "note": "",
-   "id": "UC1DCedRgGHBdm81E1llLhOQ",
-   "handle": "@usadapekora",
-   "auto": true,
-   "added": "2026-12-13"
   },
   {
    "name": "crowfps",
@@ -119,14 +63,6 @@
    "note": "",
    "id": "UCy9GuRXGTm8TliQ-OJ7KwzA",
    "handle": "@vipbb",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "Subaru Ch. 大空スバル",
-   "note": "",
-   "id": "UCvzGlP9oQwU--Y0r9id_jnA",
-   "handle": "@oozorasubaru",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -155,26 +91,10 @@
    "added": "2026-12-13"
   },
   {
-   "name": "Nakiri Ayame Ch. 百鬼あやめ",
-   "note": "",
-   "id": "UC7fk0CB07ly8oSl0aqKkqFg",
-   "handle": "@nakiriayame",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "鈴原るる【にじさんじ所属】",
    "note": "",
    "id": "UC_a1ZYZ8ZTXpjg9xUY9sj8w",
    "handle": "@lulusuzuhara",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "マグロヘッド",
-   "note": "",
-   "id": "UCjJmYy279ehSYSwR1A3fXtA",
-   "handle": "@maguro-head",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -215,38 +135,6 @@
    "note": "",
    "id": "UCdn5BQ06XqgXoAxIhbqw5Rg",
    "handle": "@shirakamifubuki",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "葉ちゅべ",
-   "note": "",
-   "id": "UCkoHikIfVSDslry7nkoi91w",
-   "handle": "@yohtubedayo",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "k4sen / かせん",
-   "note": "",
-   "id": "UChUjERVG8eKEAJSCef-tTmg",
-   "handle": "@zzxk4sen",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "KUNの50人クラフト",
-   "note": "",
-   "id": "UCoQhX2O93MVTWfgIz-8wOmg",
-   "handle": "@kun50craft",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "加藤純一ロードショー",
-   "note": "",
-   "id": "UCZetZElUvdElPrcstRjl9DA",
-   "handle": "@junroadshow",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -315,14 +203,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "Miko Ch. さくらみこ",
-   "note": "",
-   "id": "UC-hM6YJuNYVAmUWxeIr9FeA",
-   "handle": "@sakuramiko",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "ときどチャンネル / Tokido",
    "note": "",
    "id": "UCLN8AGZFd8BxGr3kx1r-dbg",
@@ -335,14 +215,6 @@
    "note": "",
    "id": "UCymUFlFt2gKlaCu0RRVYhDA",
    "handle": "@eltlight",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "ローレン・イロアス / Lauren Iroas【にじさんじ】",
-   "note": "",
-   "id": "UCgmFrRcyH7d1zR9sIVQhFow",
-   "handle": "@laureniroas",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -371,22 +243,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "あかさかの箱",
-   "note": "",
-   "id": "UCJy7zfLsKBXoo2soFMum7JQ",
-   "handle": "@akasakabox",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "ブラックナイト山田",
-   "note": "",
-   "id": "UCCC7cPlaraQtAVGph5hU4Xw",
-   "handle": "@ブラックナイト山田",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "Marine Ch. 宝鐘マリン hololive3期生",
    "note": "",
    "id": "UCCzUftO8KOVkV4wQG1vkUvg",
@@ -407,22 +263,6 @@
    "note": "",
    "id": "UCmnZL4tFRl4sm-uJOxTLHmg",
    "handle": "@今日ポケ",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "まじめにヤバシティ",
-   "note": "",
-   "id": "UCsoW5-5KCPFAZwfGU-POUvA",
-   "handle": "@maziyaba",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "GON",
-   "note": "",
-   "id": "UCEeEFug3M-aQ62H8LOQt-YQ",
-   "handle": "@gon_vl",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -827,30 +667,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "love moviech",
-   "note": "",
-   "id": "UC9gC-rxzwtavwa9oLZAkpJg",
-   "handle": "@skal0529",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "ふつうのくま",
-   "note": "",
-   "id": "UCm1X8YhwQGPsY3CDwHSDtFw",
-   "handle": "@metokuma314",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "さかなgame＆何か",
-   "note": "",
-   "id": "UCKRxSVu3yZPqL5jGfKydQLg",
-   "handle": "@sakanaffa",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "冬の夏目",
    "note": "",
    "id": "UCFRBiRpSjadsC2GuIwhMOKA",
@@ -863,14 +679,6 @@
    "note": "",
    "id": "UCWg36YevLpwEMH2-X2KXtTQ",
    "handle": "@yukkurijikkyou-nekokamiko",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "赤錆 白黴",
-   "note": "",
-   "id": "UC2iP2LTmYFt93BBiPJpvbYQ",
-   "handle": "@sabicabi",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -1027,14 +835,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "ぴくとはうす",
-   "note": "",
-   "id": "UCglQWY_cZKJI4m3CxjNrUxg",
-   "handle": "@p1kt",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "赤髪のとものゲーム実況チャンネル!!",
    "note": "",
    "id": "UCEIMvzf3R9d3_2A3IAajvHg",
@@ -1087,14 +887,6 @@
    "note": "",
    "id": "UC-PYFlNwRzLcGfMzT4pSl5Q",
    "handle": "@kojima-tenninn",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "ゆのやま",
-   "note": "",
-   "id": "UCrbaXn2Q0nJxXtGhXbwN63A",
-   "handle": "@mt.youno0753",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -1299,22 +1091,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "サムライ翔の部屋",
-   "note": "",
-   "id": "UC1CTpswOmqaxN5NXKVD1dUg",
-   "handle": "@サムライ翔の部屋",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "グチパー",
-   "note": "",
-   "id": "UCyVNbG3rsXCeXNyLJNuhr4Q",
-   "handle": "@グチパー",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "鬱ゲー愛好会",
    "note": "",
    "id": "UCZCM-sBjR44Mb_dd6z3eRJw",
@@ -1371,14 +1147,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "インゲン",
-   "note": "",
-   "id": "UCFZD0RaNpWi_37hpnOWuIFg",
-   "handle": "@ingenlife",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "わがしch【ポケモン実況】",
    "note": "",
    "id": "UChSd1EzqX6tq4kuzyppnsTg",
@@ -1423,14 +1191,6 @@
    "note": "",
    "id": "UCFEwEYHIvpuKOfMQlsrSHfQ",
    "handle": "@regigigas-ahoseus",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "ライバロリ",
-   "note": "",
-   "id": "UCSdExItCszcnIp-roT7b0kw",
-   "handle": "@raibarori_0318",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -1523,22 +1283,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "ESCL Official",
-   "note": "",
-   "id": "UC_PxG-TCPprnHV14scNuMYA",
-   "handle": "@escl-official",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "ゆらりまん",
-   "note": "",
-   "id": "UCnckS4TL64xw9u7Uex9YTWQ",
-   "handle": "@yulariman33",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "TIE Ru",
    "note": "",
    "id": "UCY_qQE1SSMciTm6qG4pgkfg",
@@ -1551,14 +1295,6 @@
    "note": "",
    "id": "UCLkiYueB6wk8HPAguH7WUxQ",
    "handle": "@peace3-yt",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "NIRU",
-   "note": "",
-   "id": "UC3UvC3byXL0o-daNS54m1Xg",
-   "handle": "@niru1218",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -1619,22 +1355,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "1tappy / わんたっぴー",
-   "note": "",
-   "id": "UCR77BYqfZTZG_tusffddpnw",
-   "handle": "@1tappytheworld",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "tttcheekyttt",
-   "note": "",
-   "id": "UCQOsS5I8mof9H33QH4j49nA",
-   "handle": "@tttcheekyttt",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "あれる",
    "note": "",
    "id": "UCmzRNMuC3LAGRq2TtDySycg",
@@ -1655,6 +1375,22 @@
    "note": "",
    "id": "UCsSqmVCXrC7kJU8HLwsan7w",
    "handle": "@uman9991",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "てきと",
+   "note": "",
+   "id": "UCs5pnRXSByBz6I0K_dXRlJw",
+   "handle": "@tekito",
+   "auto": true,
+   "added": "2026-12-13"
+  },
+  {
+   "name": "てるとくん",
+   "note": "",
+   "id": "UCH4yRBPH2pDUjPeqomx8CTQ",
+   "handle": "@terutokun",
    "auto": true,
    "added": "2026-12-13"
   }
