@@ -1,107 +1,104 @@
-// YouTubeから登録者数を取ってきて data.json に書き込むプログラム
-// GitHub Actions から1時間ごとに動く。APIキーは Secrets の YT_API_KEY から読む。
-import { readFile, writeFile } from 'node:fs/promises';
+// 名簿（channels.json）に載っとる全チャンネルの登録者数を取ってきて data.json に書き込むプログラム
+import { api, usedUnits, readJSON, writeJSON, jstDate, chunks } from './common.mjs';
 
-const KEY = process.env.YT_API_KEY;
-if (!KEY) {
-  console.error('YT_API_KEY が設定されてへんで（Settings → Secrets and variables → Actions で登録してな）');
-  process.exit(1);
-}
-
-const API = 'https://www.googleapis.com/youtube/v3/channels';
 const KEEP_DAYS = 30; // 履歴は30日分だけ残す
 
-const cfg = JSON.parse(await readFile('channels.json', 'utf8'));
-let old = {};
-try { old = JSON.parse(await readFile('data.json', 'utf8')); } catch { /* 初回 */ }
+const settings = await readJSON('settings.json', null);
+if (!settings) { console.error('settings.json が読まれへん'); process.exit(1); }
+const roster = await readJSON('channels.json', {});
+const old = await readJSON('data.json', {});
 
 const oldRows = {};
-for (const g of old.genres || []) for (const r of g.rows || []) oldRows[r.path] = r;
+for (const g of old.genres || []) for (const r of g.rows || []) if (r.id) oldRows[r.id] = r;
 const history = old.history || {};
 
-async function call(params) {
-  const u = new URL(API);
-  for (const [k, v] of Object.entries({ part: 'snippet,statistics', key: KEY, ...params })) u.searchParams.set(k, v);
-  const res = await fetch(u);
-  const j = await res.json();
-  if (!res.ok) throw new Error(j?.error?.message || `HTTP ${res.status}`);
-  return j.items || [];
-}
-
 // 全チャンネルの最新情報を集める
-const all = cfg.genres.flatMap(g => g.channels);
+const all = settings.genres.flatMap(g => roster[g.id] || []);
 const live = {};
-const put = (path, it) => {
-  const s = it.statistics || {};
-  live[path] = {
+const details = {}; // モーダル用（説明文・バナー）。別ファイル details.json に保存
+const put = it => {
+  const s = it.statistics || {}, sn = it.snippet || {};
+  live[it.id] = {
     subs: s.hiddenSubscriberCount ? null : Number(s.subscriberCount),
-    thumb: it.snippet?.thumbnails?.default?.url || '',
-    title: it.snippet?.title || ''
+    views: s.viewCount != null ? Number(s.viewCount) : null,
+    videos: s.videoCount != null ? Number(s.videoCount) : null,
+    published: sn.publishedAt || '',
+    thumb: sn.thumbnails?.default?.url || '',
+    title: sn.title || ''
+  };
+  details[it.id] = {
+    desc: sn.description || '',
+    banner: it.brandingSettings?.image?.bannerExternalUrl || '',
+    icon: sn.thumbnails?.medium?.url || sn.thumbnails?.default?.url || ''
   };
 };
+const PARTS = 'snippet,statistics,brandingSettings';
 
-const ids = [...new Set(all.filter(c => c.path.startsWith('channel/')).map(c => c.path.slice(8)))];
-for (let i = 0; i < ids.length; i += 50) {
-  for (const it of await call({ id: ids.slice(i, i + 50).join(',') })) put('channel/' + it.id, it);
-}
-const handles = [...new Set(all.filter(c => c.path.startsWith('@')).map(c => c.path))];
-for (const h of handles) {
+const ids = [...new Set(all.map(c => c.id).filter(Boolean))];
+for (const part of chunks(ids)) {
   try {
-    const it = (await call({ forHandle: h }))[0];
-    if (it) put(h, it);
-  } catch (e) {
-    console.warn(`${h} の取得に失敗: ${e.message}`);
-  }
+    for (const it of await api('channels', { part: PARTS, id: part.join(','), maxResults: 50 })) put(it);
+  } catch (e) { console.warn(`取得に失敗: ${e.message}`); }
+}
+// IDがまだ分かってへんチャンネル（@ハンドルだけのもの）
+for (const c of all.filter(c => !c.id && c.handle)) {
+  try {
+    const it = (await api('channels', { part: PARTS, forHandle: c.handle }))[0];
+    if (it) { c.id = it.id; put(it); }
+  } catch (e) { console.warn(`${c.handle} の取得に失敗: ${e.message}`); }
 }
 
-// 日本時間の日付
-const jstDate = (ms = Date.now()) => new Date(ms + 9 * 3600e3).toISOString().slice(0, 10);
 const today = jstDate();
 const daysAgo = n => jstDate(Date.now() - n * 86400e3);
 const oldest = daysAgo(KEEP_DAYS);
-
-// 指定日以前で一番新しい記録
-const before = (h, date) => {
-  let hit = null;
-  for (const [d, v] of h) if (d <= date) hit = v;
-  return hit;
-};
+const before = (h, date) => { let hit = null; for (const [d, v] of h) if (d <= date) hit = v; return hit; };
 
 const missing = [];
-const genres = cfg.genres.map(g => ({
+const genres = settings.genres.map(g => ({
   id: g.id,
   name: g.name,
-  rows: g.channels.map(c => {
-    const L = live[c.path];
-    const prev = oldRows[c.path] || {};
+  limit: g.limit || 50,
+  total: (roster[g.id] || []).length,
+  rows: (roster[g.id] || []).filter(c => c.id).map(c => {
+    const L = live[c.id];
+    const prev = oldRows[c.id] || {};
     const ok = !!(L && L.subs != null);
-    if (!ok) missing.push(c.name);
+    if (!ok) missing.push(c.name || c.handle || c.id);
     const subs = ok ? L.subs : (prev.subs ?? null);
 
-    const h = (history[c.path] || []).filter(([d]) => d >= oldest && d !== today);
+    const h = (history[c.id] || []).filter(([d]) => d >= oldest && d !== today);
     if (subs != null) h.push([today, subs]);
-    history[c.path] = h;
+    history[c.id] = h;
 
     const y = before(h.filter(([d]) => d < today), daysAgo(1));
     const w = before(h, daysAgo(7));
     return {
-      name: c.name,
+      name: c.auto ? (L?.title || c.name) : c.name,
       note: c.note || '',
-      path: c.path,
+      id: c.id,
+      link: c.handle || 'channel/' + c.id,
       subs,
+      views: L?.views ?? prev.views ?? null,
+      videos: L?.videos ?? prev.videos ?? null,
+      published: L?.published || prev.published || '',
       thumb: L?.thumb || prev.thumb || '',
-      live: ok,
+      added: c.added || '',
       day: y != null && subs != null ? subs - y : null,
       week: w != null && subs != null ? subs - w : null
     };
   })
 }));
 
-// 一覧から消したチャンネルの履歴は捨てる
-const paths = new Set(all.map(c => c.path));
-for (const p of Object.keys(history)) if (!paths.has(p)) delete history[p];
+// 名簿から消えたチャンネルの履歴は捨てる
+const alive = new Set(all.map(c => c.id).filter(Boolean));
+for (const id of Object.keys(history)) if (!alive.has(id)) delete history[id];
 
-const out = { updated: new Date().toISOString(), missing, genres, history };
-await writeFile('data.json', JSON.stringify(out, null, 1) + '\n');
-console.log(`更新したで：${all.length - missing.length}/${all.length} チャンネル取得`);
+await writeJSON('data.json', { updated: new Date().toISOString(), missing, genres, history });
+
+// 説明文・バナーは別ファイルに（取れへんかったチャンネルは前回のを残す）
+const oldDetails = await readJSON('details.json', {});
+const outDetails = {};
+for (const id of alive) if (details[id] || oldDetails[id]) outDetails[id] = details[id] || oldDetails[id];
+await writeJSON('details.json', outDetails);
+console.log(`登録者数を更新したで：${alive.size - missing.length}/${alive.size} チャンネル（使ったユニット 約${usedUnits()}）`);
 if (missing.length) console.log('取れへんかった：' + missing.join('、'));
