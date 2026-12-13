@@ -45,9 +45,38 @@ footer a{color:inherit}
 button.nm{all:unset;cursor:pointer;font-weight:700;overflow-wrap:anywhere}
 button.nm:hover .tt{color:var(--red);text-decoration:underline}
 button.nm:focus-visible{outline:3px solid #ffb800;outline-offset:2px;border-radius:4px}
-.st span{white-space:nowrap}
 .st{display:block;font-size:12px;color:var(--sub);font-weight:400;margin-top:2px}
 button.nm{display:block}
+
+/* 行のレイアウト：1行目 名前と数字／2行目 再生・本数・開設／3行目 バー */
+li .rk{grid-row:1/3}
+.st{grid-column:2/4;display:flex;flex-wrap:wrap;gap:2px 0;font-size:12.5px;color:var(--sub);font-weight:400;margin:0}
+.st span{white-space:nowrap}
+.st span+span::before{content:"・";margin:0 6px;opacity:.6}
+.nw{white-space:nowrap}
+h2 .sub{font-size:.55em;color:var(--sub);font-weight:700;vertical-align:middle}
+.meta span{display:block}
+@media(max-width:600px){
+ .top{grid-template-columns:minmax(0,1fr);gap:6px}
+ .top h2{font-size:22px}
+ .meta{text-align:start!important;font-size:12px}
+ .meta span{display:inline}
+ .meta #pool:not(:empty)::before{content:"・";margin:0 4px}
+ #list li{grid-template-columns:44px minmax(0,1fr) auto;gap:4px 10px}
+ #list .rk{font-size:19px}
+ #list .av{width:40px;height:40px}
+ .nm{font-size:15px}
+ .ct b{font-size:17px}
+ .ct span{font-size:11px}
+ .st{font-size:12px}
+ .st span+span::before{margin:0 4px}
+ .more{margin-left:2px;padding:2px 4px}
+ #list li.pd{padding:12px 10px 10px 8px}
+ #list li.pd .tt{font-size:15.5px}
+ #list .crn,#list .crn svg{width:34px;height:28px}
+ #list .crn .sh{clip-path:polygon(10% 76%,17.5% 29%,35% 53%,50% 18%,65% 53%,82.5% 29%,90% 76%,90% 94%,10% 94%)}
+ #list .num{font-size:21px}
+}
 /* 並び替え */
 .sort{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:12px 0 4px}
 .sort span{font-size:13px;color:var(--sub);margin-right:2px}
@@ -119,7 +148,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 </div></header>
 
 <main>
-<div class="top"><h2 id="ttl">読み込み中…</h2><small><span id="asof"></span><br><span id="pool"></span></small></div>
+<div class="top"><h2 id="ttl">読み込み中…</h2><small class="meta"><span id="asof"></span><span id="pool"></span></small></div>
 <div class="sort" role="group" aria-label="並び替え"><span>並び替え</span><button type="button" data-k="subs">登録者数</button><button type="button" data-k="views">総再生数</button><button type="button" data-k="videos">動画本数</button></div>
 <ol id="list"></ol>
 </main>
@@ -168,16 +197,16 @@ function show(id){
  const all=g.rows.filter(r=>r[KEY]!=null).sort((a,b)=>b[KEY]-a[KEY]);
  const rows=all.slice(0,g.limit||50);
  const max=rows[0]?.[KEY]||1;
- const val=r=>KEY==='subs'?man(r.subs):KEY==='views'?big(r.views,'回'):r.videos.toLocaleString()+'本';
+ const val=r=>KEY==='subs'?man(r.subs):KEY==='views'?big(r.views,'再生'):r.videos.toLocaleString()+'本';
  for(const r of rows)byId[r.id||r.path]=r;
- $('ttl').textContent=g.name+' トップ'+rows.length+(KEY==='subs'?'':KEY==='views'?'（総再生数順）':'（動画本数順）');
+ $('ttl').innerHTML=esc(g.name)+' <span class="nw">トップ'+rows.length+'</span>'+(KEY==='subs'?'':` <span class="nw sub">${KEY==='views'?'総再生数順':'動画本数順'}</span>`);
  $('pool').textContent=all.length>rows.length?`名簿の${all.length.toLocaleString()}チャンネルから集計`:'';
  $('list').innerHTML=rows.map((r,i)=>{
   const av=r.thumb?`<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
   const isNew=r.added&&r.added>=weekAgo;
   const yt='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
   const top=i<3;
-  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="who"><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><span class="nm"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報">詳しく${MORE}</button>${r.note?`<span class="nt">${esc(r.note)}</span>`:''}<span class="st"><span>▶ 総再生 ${big(r.views,'回')}</span> ・ <span>🎬 ${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span> ・ <span>📅 ${r.published?new Date(r.published).getFullYear()+'年開設':'—'}</span></span></span></span><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
+  return `<li${top?` class="pd t${i+1}"`:''}><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="who"><a class="av" href="${esc(yt)}" target="_blank" rel="noopener" tabindex="-1" style="background:hsl(${hue(r.name)} 62% 46%)">${av}</a><span class="nm"><a class="tt" href="${esc(yt)}" target="_blank" rel="noopener">${esc(r.name)}</a>${isNew?'<em class="new">NEW</em>':''}<button type="button" class="more" data-id="${esc(r.id||r.path)}" aria-haspopup="dialog" aria-label="${esc(r.name)}の詳しい情報">詳しく${MORE}</button>${r.note?`<span class="nt">${esc(r.note)}</span>`:''}</span></span><span class="ct"><b>${val(r)}</b>${KEY==='subs'?diff(r.day,'前日比')+diff(r.week,'週間'):`<span>登録者 ${man(r.subs)}</span>`}</span><span class="st"><span>👀 ${big(r.views,'再生')}</span><span>🎬 ${r.videos==null?'—':r.videos.toLocaleString()+'本'}</span><span>📅 ${r.published?new Date(r.published).getFullYear()+'年開設':'—'}</span></span><span class="bar"><i style="width:0" data-w="${r[KEY]/max*100}"></i></span></li>`;
  }).join('');
  requestAnimationFrame(()=>requestAnimationFrame(()=>{for(const i of $('list').querySelectorAll('i'))i.style.width=i.dataset.w+'%'}));
 }
@@ -189,7 +218,7 @@ async function openModal(key){
  $('mnote').textContent=r.note||'';
  const av=$('mav');av.style.background=`hsl(${hue(r.name)} 62% 46%)`;
  av.innerHTML=r.thumb?`<img src="${esc(r.thumb)}" alt="" referrerpolicy="no-referrer">`:esc([...String(r.name)][0]);
- $('mg').innerHTML=[['登録者数',man(r.subs)],['総再生回数',big(r.views,'回')],['動画の本数',r.videos==null?'—':r.videos.toLocaleString()+'本'],['開設',ym(r.published)]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
+ $('mg').innerHTML=[['登録者数',man(r.subs)],['総再生回数',big(r.views,'再生')],['動画の本数',r.videos==null?'—':r.videos.toLocaleString()+'本'],['開設',ym(r.published)]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
  $('myt').href='https://www.youtube.com/'+String(r.link||r.path||'').replace(/^\/+/,'');
  $('mbn').innerHTML='';$('mds').textContent='読み込み中…';
  if(!md.open)md.showModal();
