@@ -65,7 +65,7 @@ if (state.lastSearchDate !== today) {
   for (let i = 0; i < n; i++) {
     const kw = flat[(state.searchCursor + i) % flat.length];
     try {
-      const items = await api('search', { part: 'snippet', q: kw.q, type: 'channel', regionCode: 'JP', relevanceLanguage: 'ja', maxResults: 50 }, 100);
+      const items = await api('search', { part: 'snippet', q: kw.q, type: 'channel', regionCode: 'JP', relevanceLanguage: 'ja', maxResults: 50 }, 100, 'search');
       for (const it of items) add(it.id?.channelId || it.snippet?.channelId, kw.gid);
       searched.push(kw.q);
     } catch (e) { console.warn(`「${kw.q}」の検索に失敗: ${e.message}`); break; }
@@ -94,7 +94,7 @@ if (state.lastBoostDate !== today) {
       any = true;
       const q = kws[(day + round) % kws.length];
       try {
-        const items = await api('search', { part: 'snippet', q, type: 'video', regionCode: 'JP', relevanceLanguage: 'ja', publishedAfter: since, maxResults: 50 }, 100);
+        const items = await api('search', { part: 'snippet', q, type: 'video', regionCode: 'JP', relevanceLanguage: 'ja', publishedAfter: since, maxResults: 50 }, 100, 'search');
         for (const it of items) add(it.snippet?.channelId, g.id);
         boosted.push(`${g.name}「${q}」`);
         budget--;

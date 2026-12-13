@@ -404,5 +404,28 @@
       ]
     }
   ],
-  "boostSearchesPerDay": 20
+  "boostSearchesPerDay": 20,
+  "live": {
+    "perHourSearch": 1,
+    "rssPerChannel": 2,
+    "forgetAfterDays": 30,
+    "maxStreamers": 1500,
+    "genres": [
+      {
+        "id": "game",
+        "name": "ゲーム",
+        "categoryId": "20"
+      },
+      {
+        "id": "talk",
+        "name": "雑談",
+        "q": "雑談"
+      },
+      {
+        "id": "sports",
+        "name": "スポーツ",
+        "categoryId": "17"
+      }
+    ]
+  }
 }

@@ -203,9 +203,11 @@ nav#tabs button{flex:none;padding:0 18px}
 #list li.lv{grid-template-columns:44px 120px minmax(0,1fr);align-items:center}
 #list .th{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#222;text-decoration:none}
 #list .th img{width:100%;height:100%;object-fit:cover;display:block}
-#list .lvb{position:absolute;left:5px;top:5px;display:inline-flex;align-items:center;gap:4px;background:#ff0033;color:#fff;font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;letter-spacing:.04em}
+#list .thw{display:flex;flex-direction:column;gap:5px;min-width:0}
+#list .lvb{align-self:flex-start;display:inline-flex;align-items:center;gap:4px;background:#ff0033;color:#fff;font-size:10.5px;font-weight:900;line-height:1.6;padding:0 6px 0 5px;border-radius:4px;letter-spacing:.03em}
+#list .lvb .ldot{width:6px;height:6px;color:#fff}
 #list .lvb .ldot{width:6px;height:6px}
-#list .el{position:absolute;right:5px;bottom:4px;background:rgba(0,0,0,.78);color:#fff;font-size:10px;font-weight:700;padding:1px 5px;border-radius:4px;font-variant-numeric:tabular-nums}
+#list .el{font-weight:700;font-variant-numeric:tabular-nums;padding-left:5px;margin-left:1px;border-left:1px solid rgba(255,255,255,.5)}
 #list .lc{min-width:0;display:flex;flex-direction:column;gap:4px}
 #list .lt{color:inherit;text-decoration:none;font-size:14px;font-weight:700;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 #list .lt:hover{color:var(--red);text-decoration:underline}
@@ -364,8 +366,8 @@ function showLive(id){
  const h=id==='all'?'':'#'+id;
  if(location.hash!==h)history.replaceState(null,'',location.pathname+h);
  for(const b of $('tabs').children){b.setAttribute('aria-selected',b.dataset.id===id);if(b.dataset.id===id)b.scrollIntoView({block:'nearest',inline:'nearest'})}
- const items=L.items.filter(x=>id==='all'||'c'+x.categoryId===id).slice(0,50);
- const cname=id==='all'?'':(L.items.find(x=>'c'+x.categoryId===id)||{}).category;
+ const items=L.items.filter(x=>id==='all'||x.genre===id).slice(0,50);
+ const cname=id==='all'?'':((L.genres||[]).find(g=>g.id===id)||{}).name;
  $('ttl').innerHTML=esc(id==='all'?'ライブ配信中':cname+'の配信')+(items.length?' <span class="nw">トップ'+items.length+'</span>':'');
  if(!items.length){$('list').innerHTML='<li class="empty">今は配信中の動画が見つかりませんでした。<br>1時間ごとに確認しています。</li>';return}
  $('list').innerHTML=items.map((x,i)=>{
@@ -373,19 +375,18 @@ function showLive(id){
   const w='https://www.youtube.com/watch?v='+encodeURIComponent(x.videoId);
   const ch='https://www.youtube.com/'+String(x.channelLink||'channel/'+x.channelId).replace(/^\/+/,'');
   const mini=x.channelThumb?`<img src="${esc(x.channelThumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:esc([...String(x.channel)][0]||'');
-  return `<li class="lv${top?` pd t${i+1}`:''}"><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><a class="th" href="${esc(w)}" target="_blank" rel="noopener" aria-label="${esc(x.title)}を見る">${x.thumb?`<img src="${esc(x.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}<span class="lvb"><span class="ldot"></span>LIVE</span><span class="el" data-st="${esc(x.started)}">${elapsed(x.started)}</span></a><div class="lc"><a class="lt" href="${esc(w)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="lch"><span class="mini" style="background:hsl(${hue(x.channel)} 62% 46%)">${mini}</span><a class="chn" href="${esc(ch)}" target="_blank" rel="noopener">${esc(x.channel)}</a>${id==='all'&&x.category?`<span class="gtag">${esc(x.category)}</span>`:''}</div><div class="lvw">${IC.eye}<b>${esc(fmtV(x.viewers))}</b><span>が視聴中</span></div></div></li>`;
+  return `<li class="lv${top?` pd t${i+1}`:''}"><span class="rk" aria-label="${i+1}位">${top?crown(i+1):i+1}</span><span class="thw"><a class="th" href="${esc(w)}" target="_blank" rel="noopener" aria-label="${esc(x.title)}を見る">${x.thumb?`<img src="${esc(x.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}</a><span class="lvb"><span class="ldot"></span>LIVE<span class="el" data-st="${esc(x.started)}">${elapsed(x.started)}</span></span></span><div class="lc"><a class="lt" href="${esc(w)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="lch"><span class="mini" style="background:hsl(${hue(x.channel)} 62% 46%)">${mini}</span><a class="chn" href="${esc(ch)}" target="_blank" rel="noopener">${esc(x.channel)}</a>${id==='all'&&x.genreName?`<span class="gtag">${esc(x.genreName)}</span>`:''}</div><div class="lvw">${IC.eye}<b>${esc(fmtV(x.viewers))}</b><span>が視聴中</span></div></div></li>`;
  }).join('');
 }
 function bootLive(){
  document.title='YouTube配信ランキング｜今ライブ配信中の視聴者数ランキング';
  $('h1').textContent='YouTube配信ランキング';
- $('lead').textContent='日本で今ライブ配信中の動画を、同時視聴者数の多い順に1時間ごとに並べています。';
+ $('lead').textContent='日本で今ライブ配信中の動画を、ゲーム・雑談・スポーツ別に、同時視聴者数の多い順で1時間ごとに並べています。';
  document.querySelector('.sort').hidden=true;
  setInterval(()=>{for(const e of document.querySelectorAll('#list .el[data-st]'))e.textContent=elapsed(e.dataset.st)},1000);
  fetch('live.json?'+Date.now()).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   L=d;L.items=L.items||[];
-  const cnt={};for(const x of L.items){const k='c'+x.categoryId;(cnt[k]=cnt[k]||{id:k,name:x.category,n:0}).n++}
-  const tabs=[{id:'all',name:'すべて',n:L.items.length},...Object.values(cnt).sort((a,b)=>b.n-a.n)];
+  const tabs=[{id:'all',name:'すべて',n:L.items.length},...(L.genres||[]).map(g=>({id:g.id,name:g.name,n:L.items.filter(x=>x.genre===g.id).length}))];
   $('tabs').innerHTML=tabs.map(t=>`<button type="button" role="tab" data-id="${esc(t.id)}">${esc(t.name)} <span class="tn">${t.n}</span></button>`).join('');
   $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showLive(b.dataset.id)});
   window.addEventListener('hashchange',()=>showLive(location.hash.slice(1)||'all'));
