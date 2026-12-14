@@ -1713,6 +1713,22 @@
    "handle": "@vodkachaso",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "SHAKAch",
+   "note": "",
+   "id": "UCjg5-lUiUzdmzzBRY9Xqrhw",
+   "handle": "@shakach",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "原神-Genshin-公式",
+   "note": "",
+   "id": "UCAVR6Q0YgYa8xwz8rdg9Mrg",
+   "handle": "@genshin_jp",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "fight": [
@@ -2769,6 +2785,30 @@
    "note": "",
    "id": "UCZ0obDWBeumW3Tk3jDcjxwg",
    "handle": "@tomosu1-no",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "バズみっけ。",
+   "note": "",
+   "id": "UC125gaHS4WK6nOJP7H7AfCA",
+   "handle": "@バズみっけ",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "知らなかったワンミニッツ",
+   "note": "",
+   "id": "UCGz7IAigBSeU1LOT7Pb5PMw",
+   "handle": "@oneminknow101",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "一分ルーム",
+   "note": "",
+   "id": "UCjVHb_fH0752EETHiBdzwMQ",
+   "handle": "@ippunroom",
    "auto": true,
    "added": "2026-12-14"
   }
