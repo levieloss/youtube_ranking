@@ -1737,6 +1737,38 @@
    "handle": "@kenasoyu",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "ハイタニ TV",
+   "note": "",
+   "id": "UCxn5UDn9U-Km4Ug_bChuG6Q",
+   "handle": "@haitanitv",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "くろこのビクトリーロード",
+   "note": "",
+   "id": "UCGDAdoVs7er9UOIF9KzP99Q",
+   "handle": "@kurokovictoryroad",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Korone Ch. 戌神ころね",
+   "note": "",
+   "id": "UChAnqc_AY5_I3Px5dig3X1Q",
+   "handle": "@inugamikorone",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "たいじ/たいちゃんねる",
+   "note": "",
+   "id": "UCTrckUWmmrRZcNrfu1mZDOg",
+   "handle": "@yaritaiji",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "fight": [
@@ -4191,6 +4223,14 @@
    "note": "",
    "id": "UCeuNlK0yX-6_4930q0JUGNw",
    "handle": "@kirinuki_001",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "Korone Ch. 戌神ころね",
+   "note": "",
+   "id": "UChAnqc_AY5_I3Px5dig3X1Q",
+   "handle": "@inugamikorone",
    "auto": true,
    "added": "2026-12-14"
   }
