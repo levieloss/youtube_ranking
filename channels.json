@@ -1801,6 +1801,46 @@
    "handle": "@atelier_who",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "らっだぁの寝床",
+   "note": "",
+   "id": "UC_TB84O6gD4uhxPgPG4JqSw",
+   "handle": "@rader_nedoko",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "リゼ・ヘルエスタ -Lize Helesta-",
+   "note": "",
+   "id": "UCZ1xuCK1kNmn5RzPYIZop3w",
+   "handle": "@lizehelesta",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "プレイヤーキル大好きプレイヤー",
+   "note": "",
+   "id": "UCVydcN7qYwwD1_BqMYCOZOA",
+   "handle": "@プレイヤーキル大好きプレイヤー",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "兎咲ミミ / Tosaki Mimi",
+   "note": "",
+   "id": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+   "handle": "@tosakimimi3369",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "ホワイト",
+   "note": "",
+   "id": "UCWrzkvtK67ERj4RazUKU0RA",
+   "handle": "@whitedayo0126",
+   "auto": true,
+   "added": "2026-12-15"
   }
  ],
  "fight": [
@@ -3105,6 +3145,14 @@
    "note": "",
    "id": "UCydyKoD5xPDXv0CdcyH_2Gw",
    "handle": "@meme-no-mushi",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "カンテレ笑タイム【公式】",
+   "note": "",
+   "id": "UCkyzgj3XVxxp7JVqlvLlRsg",
+   "handle": "@waratime8",
    "auto": true,
    "added": "2026-12-15"
   }
@@ -4895,6 +4943,30 @@
    "note": "",
    "id": "UCtp1nFt0-kuM7s6vlgDRHJQ",
    "handle": "@zyouma_eruru",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "リゼ・ヘルエスタ -Lize Helesta-",
+   "note": "",
+   "id": "UCZ1xuCK1kNmn5RzPYIZop3w",
+   "handle": "@lizehelesta",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "兎咲ミミ / Tosaki Mimi",
+   "note": "",
+   "id": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+   "handle": "@tosakimimi3369",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "今日ポケch.",
+   "note": "",
+   "id": "UCmnZL4tFRl4sm-uJOxTLHmg",
+   "handle": "@今日ポケ",
    "auto": true,
    "added": "2026-12-15"
   }
