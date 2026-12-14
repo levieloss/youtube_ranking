@@ -1729,6 +1729,14 @@
    "handle": "@genshin_jp",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "けなそゆ",
+   "note": "",
+   "id": "UC16bljMGmi9JYoyL5x9jLGg",
+   "handle": "@kenasoyu",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "fight": [
@@ -2811,6 +2819,14 @@
    "handle": "@ippunroom",
    "auto": true,
    "added": "2026-12-14"
+  },
+  {
+   "name": "世界ビックリ雑学",
+   "note": "",
+   "id": "UC4tVPl8hCZXK7D-L5YPsxnQ",
+   "handle": "@worldsurpriseknowledge",
+   "auto": true,
+   "added": "2026-12-14"
   }
  ],
  "comedy": [
@@ -3613,6 +3629,14 @@
    "note": "",
    "id": "UC5QiZn-FKGKSTKLWy3eH3kw",
    "handle": "@moriweek",
+   "auto": true,
+   "added": "2026-12-14"
+  },
+  {
+   "name": "ゴリラショート",
+   "note": "",
+   "id": "UC7_zHVjlQ6KJfT6pQnNORQg",
+   "handle": "@ゴリラショート",
    "auto": true,
    "added": "2026-12-14"
   }
