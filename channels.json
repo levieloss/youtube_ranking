@@ -1793,6 +1793,14 @@
    "handle": "@masa1225kami",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "ふぅチャンネル",
+   "note": "",
+   "id": "UCxzG1FzrxCibJ2qPGhB9Nkw",
+   "handle": "@atelier_who",
+   "auto": true,
+   "added": "2026-12-15"
   }
  ],
  "fight": [
@@ -3073,6 +3081,30 @@
    "note": "",
    "id": "UChXr6-rgLufagUkW2qppwqw",
    "handle": "@smartcube_k",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "音ハメ軍曹",
+   "note": "",
+   "id": "UCAZ1LxHttiiaw-e8XGG6nnA",
+   "handle": "@音ハメ軍曹",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "GMod TUNG TUNG",
+   "note": "",
+   "id": "UC66jfVzT2ZT6uYgRgck5cXw",
+   "handle": "@mrsbloodyjester",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "ミームの虫",
+   "note": "",
+   "id": "UCydyKoD5xPDXv0CdcyH_2Gw",
+   "handle": "@meme-no-mushi",
    "auto": true,
    "added": "2026-12-15"
   }
