@@ -4415,6 +4415,22 @@
    "handle": "@ペットの世界",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "話題のショート",
+   "note": "",
+   "id": "UCt7xiPE9O26HDc7II0HGBqA",
+   "handle": "@wadai_shorts",
+   "auto": true,
+   "added": "2026-12-15"
+  },
+  {
+   "name": "にゃんぱんち! Punch",
+   "note": "",
+   "id": "UCe1ccVu6RXvzwlWc6uZRu5g",
+   "handle": "@にゃんぱんちpunch",
+   "auto": true,
+   "added": "2026-12-15"
   }
  ],
  "vtuber": [
