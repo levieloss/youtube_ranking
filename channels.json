@@ -2035,14 +2035,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "マコトのゲーム実況",
-   "note": "",
-   "id": "UC1g_8yTfazs79cussWc6b8g",
-   "handle": "@makoto-games",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "よしなま",
    "note": "",
    "id": "UCEnkd5D-53MDGpgpiQRbUqw",
@@ -2103,14 +2095,6 @@
    "note": "",
    "id": "UClrGx_LMxcE-Unwhgvb334Q",
    "handle": "@amami315",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
-   "name": "xxゆうxx【チャンネル】",
-   "note": "",
-   "id": "UCc15vO7eLpWqYEehMho5hZQ",
-   "handle": "@xxyuxxgamech",
    "auto": true,
    "added": "2026-12-16"
   },
@@ -2371,18 +2355,34 @@
    "added": "2026-12-16"
   },
   {
-   "name": "レトロゲームの旅【ゆっくり実況】",
-   "note": "",
-   "id": "UCJD5Ni5kiQLCv9V_vHQ_7MQ",
-   "handle": "@レトロゲームの旅",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "どうもなちです。",
    "note": "",
    "id": "UCqqC130hw-0y_WEpboi6pAQ",
    "handle": "@どうもなちです",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "ホロライブ名場面プレイバック",
+   "note": "",
+   "id": "UC0vULUbQx1Vs4bRwcOc8bYQ",
+   "handle": "@hololive-playback",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "レイクレGAMES",
+   "note": "",
+   "id": "UCZMVfEbfnEinRVAZ2araWmw",
+   "handle": "@lazy_lie_crazy_games",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "草の人",
+   "note": "",
+   "id": "UC9WMsQHOevJPa7tAIRAri7g",
+   "handle": "@kusanohito",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -5237,6 +5237,14 @@
    "note": "",
    "id": "UCa7SOx--lp0tb-lTFJyxsFw",
    "handle": "@松五郎動物",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "何見てんニャ",
+   "note": "",
+   "id": "UC8T23T-PZ9HQ06C7jqBlE-g",
+   "handle": "@何見てんニャ",
    "auto": true,
    "added": "2026-12-16"
   }
