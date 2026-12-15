@@ -2315,14 +2315,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "うにどん★バカゲー実況チャンネル",
-   "note": "",
-   "id": "UCgoUpYYWxF0vDnaawI99Zxw",
-   "handle": "@unidonbaka",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "あおいみおゆっくり実況",
    "note": "",
    "id": "UC8tgvRRvfPzY3ckgBhYBC8A",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCJD5Ni5kiQLCv9V_vHQ_7MQ",
    "handle": "@レトロゲームの旅",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "どうもなちです。",
+   "note": "",
+   "id": "UCqqC130hw-0y_WEpboi6pAQ",
+   "handle": "@どうもなちです",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -3955,6 +3955,22 @@
    "handle": "@スポログ",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "シネマの記憶",
+   "note": "",
+   "id": "UCPU-OE68yjEM3QMvzs7_Bqw",
+   "handle": "@シネマの記憶",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "ごくーチャンネル",
+   "note": "",
+   "id": "UCEF1QP_DyFhkBOyzd4-9Zjg",
+   "handle": "@ごくーチャンネル",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "comedy": [
@@ -4477,6 +4493,14 @@
    "handle": "@最高の1分",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "おもろスギ",
+   "note": "",
+   "id": "UCRq9ibeA8OIDQdWwR77OImw",
+   "handle": "@おもろスギ",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "pet": [
@@ -5191,6 +5215,30 @@
    "handle": "@にゃんぱんちpunch",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "Twistify True stories ",
+   "note": "",
+   "id": "UCFSpqVMmzHBWTT7lGwOa0Nw",
+   "handle": "@twistifytrue64",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "胸男 muneo",
+   "note": "",
+   "id": "UCj6ymte8u07COpT0lmlWyrA",
+   "handle": "@muneo.ruka888",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "松五郎動物",
+   "note": "",
+   "id": "UCa7SOx--lp0tb-lTFJyxsFw",
+   "handle": "@松五郎動物",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "vtuber": [
@@ -6731,6 +6779,14 @@
    "handle": "@kagommaogojyo",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "トリビアン",
+   "note": "",
+   "id": "UCsToy27Ug50dXxvnTsKgeZw",
+   "handle": "@トリビアンだよ",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "beauty": [
