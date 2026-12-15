@@ -2243,14 +2243,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "あしずり【ゲーム実況】",
-   "note": "",
-   "id": "UC1_ATVzX3tdOCxCrvtGfo2Q",
-   "handle": "@ashizurijo",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "コメ付きをゆっくり実況 【RTA】",
    "note": "",
    "id": "UCGuRE402TwsDnyGWBiFEdNQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC9WMsQHOevJPa7tAIRAri7g",
    "handle": "@kusanohito",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "千凛あゆむ / Senri Ayumu【にじさんじ】",
+   "note": "",
+   "id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
+   "handle": "@senriayumu_y4t4",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -5881,6 +5881,30 @@
    "handle": "@kamito3536",
    "auto": true,
    "added": "2026-12-15"
+  },
+  {
+   "name": "千凛あゆむ / Senri Ayumu【にじさんじ】",
+   "note": "",
+   "id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
+   "handle": "@senriayumu_y4t4",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "宇佐美リト / Usami Rito【にじさんじ】",
+   "note": "",
+   "id": "UCambvP8yxNDot4FzQc9cgiw",
+   "handle": "@usamirito",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "Ririka Ch. 一条莉々華 ‐ ReGLOSS",
+   "note": "",
+   "id": "UCtyWhCj3AqKh2dXctLkDtng",
+   "handle": "@ichijouririka",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "cook": [
