@@ -1963,14 +1963,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "はるれんボブのゲーム実況ちゃんねる",
-   "note": "",
-   "id": "UChMkT0e1H9yhyXL32xCEzNA",
-   "handle": "@はるれんボブのゲーム実況ちゃんねる",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "かしあ",
    "note": "",
    "id": "UCRgev-FkPpAi4P0WrWI5irg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCYLp2FLXcqLUZhvrCxQmNIA",
    "handle": "@ririka_krmzw0707",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "RED Games",
+   "note": "",
+   "id": "UCUW6U6iOrntB0jw6-AbQo8g",
+   "handle": "@redgames7",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -4009,6 +4009,14 @@
    "note": "",
    "id": "UCZUyhkeRCqRq-gjwnusqLgQ",
    "handle": "@nishidakuntensyoku",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "ボチリスト",
+   "note": "",
+   "id": "UCB2I462xfqMZYF5thdNUFUg",
+   "handle": "@botirist_",
    "auto": true,
    "added": "2026-12-16"
   }
