@@ -859,14 +859,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "ぱと氏のわに散歩🐊🌹『だいたいホラーゲーム実況』",
-   "note": "",
-   "id": "UCWSBBbfHBeAB8nfO4Ik2ciQ",
-   "handle": "@pato_wani",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "なつめさんちのゲーム実況",
    "note": "",
    "id": "UCVXghprWNKnQJ00jgZWlnSw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCPJCP_fon2mOMfibbBPUOYw",
    "handle": "@sawayangames",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "御子神琴音 / Mikogami Kotone【にじさんじ】",
+   "note": "",
+   "id": "UCwjlRIySBvZ-kLV5bfjya4A",
+   "handle": "@mikogamikotone_y4t4",
    "auto": true,
    "added": "2026-12-17"
   }
@@ -6079,6 +6079,30 @@
    "note": "",
    "id": "UCL_qhgtOy0dy1Agp8vkySQg",
    "handle": "@moricalliope",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "ルンルン / Lunlun【にじさんじ】",
+   "note": "",
+   "id": "UCzNXpqpdvlibmNc1JpM1o4g",
+   "handle": "@lunlun_nijisanji",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Nakiri Ayame Ch. 百鬼あやめ",
+   "note": "",
+   "id": "UC7fk0CB07ly8oSl0aqKkqFg",
+   "handle": "@nakiriayame",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "御子神琴音 / Mikogami Kotone【にじさんじ】",
+   "note": "",
+   "id": "UCwjlRIySBvZ-kLV5bfjya4A",
+   "handle": "@mikogamikotone_y4t4",
    "auto": true,
    "added": "2026-12-17"
   }
