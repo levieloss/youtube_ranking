@@ -1955,14 +1955,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "なーちん【ゆっくり実況】",
-   "note": "",
-   "id": "UChR_XceB1X3lXOJ3iLy3vaw",
-   "handle": "@youtube_なーちん",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "かしあ",
    "note": "",
    "id": "UCRgev-FkPpAi4P0WrWI5irg",
@@ -2171,14 +2163,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "あずりて",
-   "note": "",
-   "id": "UCNn-E4lxYNhONXrr6Ab3NlQ",
-   "handle": "@azurite_sns",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "ワイトのゲーム攻略所",
    "note": "",
    "id": "UCBkkN1g1FDyBC-M0Rk_qpuw",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCUW6U6iOrntB0jw6-AbQo8g",
    "handle": "@redgames7",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "みそらくん",
+   "note": "",
+   "id": "UCVZL24gsn601uz30FirXT5w",
+   "handle": "@misoradao",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "のーわん【Nowan】",
+   "note": "",
+   "id": "UC3ruCdV7xnwAbpkW9tQq-6A",
+   "handle": "@nowandayo",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -5303,6 +5303,14 @@
    "handle": "@何見てんニャ",
    "auto": true,
    "added": "2026-12-16"
+  },
+  {
+   "name": "奇妙動物学",
+   "note": "",
+   "id": "UCRyGt_o3fUOCfUDGJRc3wpg",
+   "handle": "@奇妙動物学",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "vtuber": [
@@ -6897,6 +6905,14 @@
    "note": "",
    "id": "UCsToy27Ug50dXxvnTsKgeZw",
    "handle": "@トリビアンだよ",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "とみビデオ",
+   "note": "",
+   "id": "UCg5ZU7dFNu2pmCIBAoaIjAQ",
+   "handle": "@tomivideo",
    "auto": true,
    "added": "2026-12-16"
   }
