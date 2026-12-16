@@ -2323,14 +2323,6 @@
    "added": "2026-12-17"
   },
   {
-   "name": "マキマキゲームズ【マイクラ実況】",
-   "note": "",
-   "id": "UC5KEIOh1rlmVnVJBUW_u3Xw",
-   "handle": "@makimaki_games",
-   "auto": true,
-   "added": "2026-12-17"
-  },
-  {
    "name": "ランザム yuki",
    "note": "",
    "id": "UCtI1dT9gqF5s2jjtLYQk8rA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC3TCIVs1OBZt2KyG8o0CM6Q",
    "handle": "@fischersgames",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "SqLA さくら / Riddle",
+   "note": "",
+   "id": "UCItf9xRYdHYlGwAw9JnsnJw",
+   "handle": "@sqla",
    "auto": true,
    "added": "2026-12-17"
   }
@@ -4051,6 +4051,14 @@
    "handle": "@gekiwaraidokkiri",
    "auto": true,
    "added": "2026-12-17"
+  },
+  {
+   "name": "バズな日常",
+   "note": "",
+   "id": "UCvex7KQuQTWzm1s_QtGa57A",
+   "handle": "@buzz-everydaylife",
+   "auto": true,
+   "added": "2026-12-17"
   }
  ],
  "comedy": [
@@ -5351,6 +5359,14 @@
    "handle": "@ぽんずる",
    "auto": true,
    "added": "2026-12-16"
+  },
+  {
+   "name": "もふもふの森",
+   "note": "",
+   "id": "UCNb_RJfj6aDhg35UezqFQNw",
+   "handle": "@mofumofunomori-u5p",
+   "auto": true,
+   "added": "2026-12-17"
   }
  ],
  "vtuber": [
