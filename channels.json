@@ -1779,14 +1779,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "いかすみ【スプラ系ゆっくり実況者】",
-   "note": "",
-   "id": "UCaYPdL3tcoez453zpd-pxtA",
-   "handle": "@kasumi_yuk1120",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "こころch",
    "note": "",
    "id": "UCL1Wyj_b4XyXhBiQIDfSahA",
@@ -2147,14 +2139,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "まったりの間　京【モンハンワイルズ】【モンハンサンブレイク】",
-   "note": "",
-   "id": "UC5C1xm0fDEYGgk14_lk3Z_Q",
-   "handle": "@kyo_mattari",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "桜ころみん coromin Ch",
    "note": "",
    "id": "UCmZA7XRRzmxhM4jPltZX1Zg",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCJfDf7MU0GqQGQohL04v0VQ",
    "handle": "@あの頃ゲームズ",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "葉山舞鈴 / Ohayama Ch.",
+   "note": "",
+   "id": "UCfipDDn7wY-C-SoUChgxCQQ",
+   "handle": "@hayamamarin",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "胡桃沢りりか",
+   "note": "",
+   "id": "UCYLp2FLXcqLUZhvrCxQmNIA",
+   "handle": "@ririka_krmzw0707",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -5951,6 +5951,22 @@
    "note": "",
    "id": "UCUP8TmlO7NNra88AMqGU_vQ",
    "handle": "@koshimizutoru",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "葉山舞鈴 / Ohayama Ch.",
+   "note": "",
+   "id": "UCfipDDn7wY-C-SoUChgxCQQ",
+   "handle": "@hayamamarin",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "胡桃沢りりか",
+   "note": "",
+   "id": "UCYLp2FLXcqLUZhvrCxQmNIA",
+   "handle": "@ririka_krmzw0707",
    "auto": true,
    "added": "2026-12-16"
   }
