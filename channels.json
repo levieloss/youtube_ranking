@@ -2179,14 +2179,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "エスターク先輩のゲーム実況【不思議のダンジョンch】",
-   "note": "",
-   "id": "UCyIFDBpW2LAoAOAL8rYGQwQ",
-   "handle": "@esturksenpai",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "実況局だいだら",
    "note": "",
    "id": "UCKMsGoPhjXJyBXcVhLd2rbg",
@@ -2315,14 +2307,6 @@
    "added": "2026-12-17"
   },
   {
-   "name": "サボテンゆっくり実況",
-   "note": "",
-   "id": "UCXx6HPR0bB6cRFwcDmOkUBg",
-   "handle": "@サボテンゆっくり実況",
-   "auto": true,
-   "added": "2026-12-17"
-  },
-  {
    "name": "ランザム yuki",
    "note": "",
    "id": "UCtI1dT9gqF5s2jjtLYQk8rA",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCItf9xRYdHYlGwAw9JnsnJw",
    "handle": "@sqla",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "ポケモン公式YouTubeチャンネル",
+   "note": "",
+   "id": "UC_SI1j1d8vJo_rYMV5o_dRg",
+   "handle": "@pokemoncojp",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "SAWAYAN GAMES / サワヤン ゲームズ",
+   "note": "",
+   "id": "UCPJCP_fon2mOMfibbBPUOYw",
+   "handle": "@sawayangames",
    "auto": true,
    "added": "2026-12-17"
   }
@@ -5365,6 +5365,14 @@
    "note": "",
    "id": "UCNb_RJfj6aDhg35UezqFQNw",
    "handle": "@mofumofunomori-u5p",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "鳥と芸人channel (PANAと善逸)",
+   "note": "",
+   "id": "UCzMX2U_LH8O2e3AMVQjYe6Q",
+   "handle": "@pana_torikansai",
    "auto": true,
    "added": "2026-12-17"
   }
