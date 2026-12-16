@@ -1779,14 +1779,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "緑のずんだもch-スプラきほんの「き」-",
-   "note": "",
-   "id": "UCyY_L3ZItXIGIfcZ8TG-XeQ",
-   "handle": "@ch--7046",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "いかすみ【スプラ系ゆっくり実況者】",
    "note": "",
    "id": "UCaYPdL3tcoez453zpd-pxtA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC5Qv2tPOI38OcnqOdUKkn7Q",
    "handle": "@senriayumu_y4t4",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "あの頃ゲームズ【ゆっくり】レトロゲーム風",
+   "note": "",
+   "id": "UCJfDf7MU0GqQGQohL04v0VQ",
+   "handle": "@あの頃ゲームズ",
    "auto": true,
    "added": "2026-12-16"
   }
@@ -4509,6 +4509,14 @@
    "handle": "@おもろスギ",
    "auto": true,
    "added": "2026-12-16"
+  },
+  {
+   "name": "有吉の壁【公式】壁チャンネル",
+   "note": "",
+   "id": "UC-ASnhD1JXr-AISPr0tv_OA",
+   "handle": "@ariyoshinokabe",
+   "auto": true,
+   "added": "2026-12-16"
   }
  ],
  "pet": [
@@ -5911,6 +5919,14 @@
    "note": "",
    "id": "UCtyWhCj3AqKh2dXctLkDtng",
    "handle": "@ichijouririka",
+   "auto": true,
+   "added": "2026-12-16"
+  },
+  {
+   "name": "小清水 透 / Koshimizu Toru【にじさんじ】",
+   "note": "",
+   "id": "UCUP8TmlO7NNra88AMqGU_vQ",
+   "handle": "@koshimizutoru",
    "auto": true,
    "added": "2026-12-16"
   }
