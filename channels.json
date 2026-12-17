@@ -1867,14 +1867,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "フォートナイトの怖い話 / まぐろん ",
-   "note": "",
-   "id": "UCm0Oxo_18xhRoYj2p--slEA",
-   "handle": "@フォートナイトの怖い話まぐろん",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "メタメタのぶくんのゲーム実況 ",
    "note": "",
    "id": "UCdWZWX_-sFoyGFwe2cB-y4w",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCia0Mw96B-yNYRka1J_mAsQ",
    "handle": "@hikacgames221",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "モンスト（モンスターストライク）公式",
+   "note": "",
+   "id": "UCd9BXPj-KcMTh0HiB-Vlb8A",
+   "handle": "@monsterstrike",
    "auto": true,
    "added": "2026-12-17"
   }
