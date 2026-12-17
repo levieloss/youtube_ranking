@@ -2307,14 +2307,6 @@
    "added": "2026-12-18"
   },
   {
-   "name": "尾崎千里眼のポケモン実況チャンネル",
-   "note": "",
-   "id": "UCMZN1sWH4-vOF45C7iEg_KA",
-   "handle": "@尾崎千里眼のポケモン実況",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
    "name": "わがしch【ポケモン実況】",
    "note": "",
    "id": "UChSd1EzqX6tq4kuzyppnsTg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCso4meN8X7AEuzxSjxcVy-w",
    "handle": "@tosiyukimiorin",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "K3.",
+   "note": "",
+   "id": "UCbYfRwFlqe3WAyZsA57MFOg",
+   "handle": "@k33333ch",
    "auto": true,
    "added": "2026-12-18"
   }
