@@ -2107,14 +2107,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "永久師範代しんすけのゲーム実況塾。（しんすけのゲーム実況。）",
-   "note": "",
-   "id": "UC0S0AcruZBevw_vwSQklkGw",
-   "handle": "@eikyu-shihandai",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "なみすけ / ただのゲーム実況者",
    "note": "",
    "id": "UCRffgiL5hnMIFMtbTUn_2dg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
    "handle": "@k33333ch",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "HikacGamesヒカックゲームズ",
+   "note": "",
+   "id": "UCia0Mw96B-yNYRka1J_mAsQ",
+   "handle": "@hikacgames221",
    "auto": true,
    "added": "2026-12-17"
   }
@@ -4115,6 +4115,14 @@
    "handle": "@sugoinipponjapan",
    "auto": true,
    "added": "2026-12-17"
+  },
+  {
+   "name": "Mind Refresh",
+   "note": "",
+   "id": "UCv6hV2kj9iDQuuxtabTf3dQ",
+   "handle": "@マインドリフレッシュx",
+   "auto": true,
+   "added": "2026-12-17"
   }
  ],
  "comedy": [
@@ -5445,6 +5453,14 @@
    "note": "",
    "id": "UCIewgIbL-HwztXc-w1CHqTA",
    "handle": "@異世界動物",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "1分笑知",
+   "note": "",
+   "id": "UCrTjpR3EIncJg7puM3VsYgw",
+   "handle": "@1分笑知",
    "auto": true,
    "added": "2026-12-17"
   }
@@ -7185,6 +7201,14 @@
    "note": "",
    "id": "UCKpunsPgg0zCVlErI57la9A",
    "handle": "@tomokikitchen",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "メインフェイズ / MAINPHASE",
+   "note": "",
+   "id": "UCb1xMNDP5PiOb6TDFbt_ekg",
+   "handle": "@mainphase",
    "auto": true,
    "added": "2026-12-17"
   }
