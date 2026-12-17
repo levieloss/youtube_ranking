@@ -2379,10 +2379,10 @@
    "added": "2026-12-18"
   },
   {
-   "name": "げロりン",
+   "name": "Suisei Channel",
    "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
+   "id": "UC5CwaMl1eIgY8h02uZw7u8A",
+   "handle": "@hoshimachisuisei",
    "auto": true,
    "added": "2026-12-18"
   }
@@ -6537,6 +6537,14 @@
    "handle": "@double-doragon",
    "auto": true,
    "added": "2026-12-18"
+  },
+  {
+   "name": "Suisei Channel",
+   "note": "",
+   "id": "UC5CwaMl1eIgY8h02uZw7u8A",
+   "handle": "@hoshimachisuisei",
+   "auto": true,
+   "added": "2026-12-18"
   }
  ],
  "cook": [
@@ -7561,6 +7569,14 @@
    "note": "",
    "id": "UCIhRqPLErjm8gko1uj41DBw",
    "handle": "@w-bt5uu-gyoutennohondana",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "正直レビュー ",
+   "note": "",
+   "id": "UCsgg5JQI3VXHL7z34iStQMQ",
+   "handle": "@shojiki_sweets",
    "auto": true,
    "added": "2026-12-18"
   }
