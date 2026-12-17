@@ -2323,14 +2323,6 @@
    "added": "2026-12-18"
   },
   {
-   "name": "ギダモチの実況",
-   "note": "",
-   "id": "UC4SF5g13GelXS9QzqAKAUNA",
-   "handle": "@gidamochi",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
    "name": "マサの『変な縛りゲーム実況ch』",
    "note": "",
    "id": "UCZpP0UTNYyY7Swh7klqBohg",
@@ -2343,14 +2335,6 @@
    "note": "",
    "id": "UC4P4JT4hzMJkqMdEV0ZB8Tw",
    "handle": "@moco_chan",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
-   "name": "ぽこぱらわかめのゲーム実況",
-   "note": "",
-   "id": "UCjamixIt77WmccHi8sdqo_A",
-   "handle": "@ぽこぱらわかめ",
    "auto": true,
    "added": "2026-12-18"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCL72kYW8XK4R61kp1R9K69Q",
    "handle": "@shiro_gw",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "YasTube",
+   "note": "",
+   "id": "UCOCvz6KgEuRgkw6_7fEBZOA",
+   "handle": "@yas-jittyoku",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2026-12-18"
   }
