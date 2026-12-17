@@ -2083,14 +2083,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "栗御飯の森 -ゲーム実況ちゃんねる-",
-   "note": "",
-   "id": "UCq8vL9OwIjXGbKsvSeJFwuw",
-   "handle": "@kurigohangar1005",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "コメ付きをゆっくり実況 【RTA】",
    "note": "",
    "id": "UCGuRE402TwsDnyGWBiFEdNQ",
@@ -2363,14 +2355,6 @@
    "added": "2026-12-17"
   },
   {
-   "name": "K3.",
-   "note": "",
-   "id": "UCbYfRwFlqe3WAyZsA57MFOg",
-   "handle": "@k33333ch",
-   "auto": true,
-   "added": "2026-12-17"
-  },
-  {
    "name": "HikacGamesヒカックゲームズ",
    "note": "",
    "id": "UCia0Mw96B-yNYRka1J_mAsQ",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCd9BXPj-KcMTh0HiB-Vlb8A",
    "handle": "@monsterstrike",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "マゴ /MAGO",
+   "note": "",
+   "id": "UCzlw0KD3Vg2LjWsShiLmBLA",
+   "handle": "@magolong3",
    "auto": true,
    "added": "2026-12-17"
   }
@@ -6215,6 +6215,22 @@
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
    "handle": "@k33333ch",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "ほろおん!【ホロライブ観測所】",
+   "note": "",
+   "id": "UC-sBjwRFo90oVMr7PuVJ6DA",
+   "handle": "@holo-on",
+   "auto": true,
+   "added": "2026-12-17"
+  },
+  {
+   "name": "Nene Ch.桃鈴ねね",
+   "note": "",
+   "id": "UCAWSyEs_Io8MtpY3m-zqILA",
+   "handle": "@momosuzunene",
    "auto": true,
    "added": "2026-12-17"
   }
