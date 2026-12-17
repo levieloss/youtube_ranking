@@ -2299,14 +2299,6 @@
    "added": "2026-12-17"
   },
   {
-   "name": "げロりン",
-   "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
    "name": "わがしch【ポケモン実況】",
    "note": "",
    "id": "UChSd1EzqX6tq4kuzyppnsTg",
@@ -2371,18 +2363,26 @@
    "added": "2026-12-18"
   },
   {
-   "name": "トシユキとミオリンのポケモン実況",
-   "note": "",
-   "id": "UCso4meN8X7AEuzxSjxcVy-w",
-   "handle": "@tosiyukimiorin",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
    "name": "K3.",
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
    "handle": "@k33333ch",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "ももち / Momochi",
+   "note": "",
+   "id": "UCPB5UJ70KDnL_hy0TyT79NA",
+   "handle": "@momochi",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "しろ",
+   "note": "",
+   "id": "UCL72kYW8XK4R61kp1R9K69Q",
+   "handle": "@shiro_gw",
    "auto": true,
    "added": "2026-12-18"
   }
@@ -4299,6 +4299,14 @@
    "handle": "@gochi-enter",
    "auto": true,
    "added": "2026-12-18"
+  },
+  {
+   "name": "せかいひろい",
+   "note": "",
+   "id": "UCbIKMFvlFX2UA8fP9mbD4YA",
+   "handle": "@sekaihiroi-j1l",
+   "auto": true,
+   "added": "2026-12-18"
   }
  ],
  "comedy": [
@@ -5749,6 +5757,14 @@
    "note": "",
    "id": "UCAsJ8B7WArS4JLAmuMFw0Cw",
    "handle": "@ikuchan",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "世界の余談",
+   "note": "",
+   "id": "UCeygsHtuIIszVDGAJCNKwbQ",
+   "handle": "@世界の余談",
    "auto": true,
    "added": "2026-12-18"
   }
@@ -7537,6 +7553,14 @@
    "note": "",
    "id": "UC9PLJ9iv8Wt7Iyw2P9P4TMA",
    "handle": "@みやこ-c7w",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "仰天の本棚　〜驚きと学びと感心〜",
+   "note": "",
+   "id": "UCIhRqPLErjm8gko1uj41DBw",
+   "handle": "@w-bt5uu-gyoutennohondana",
    "auto": true,
    "added": "2026-12-18"
   }
