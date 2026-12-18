@@ -2315,14 +2315,6 @@
    "added": "2026-12-18"
   },
   {
-   "name": "もこちゃんのゲーム実況ちゃんねる",
-   "note": "",
-   "id": "UC4P4JT4hzMJkqMdEV0ZB8Tw",
-   "handle": "@moco_chan",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
    "name": "ぽへチャンネル",
    "note": "",
    "id": "UCu0HaR1uI4R8gbdHnd5GWAQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCZYyhgoV314CM14zBD6vd4A",
    "handle": "@tenkaitsukasa",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "あきピヨ",
+   "note": "",
+   "id": "UCMiu1L_ndnVSan-VwyEpvXg",
+   "handle": "@akipiyo",
    "auto": true,
    "added": "2026-12-18"
   }
@@ -5813,6 +5813,14 @@
    "note": "",
    "id": "UCPAlxFOkg1Tp8HNb3C-AyGQ",
    "handle": "@制限時間3分",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "ハルクCUT(Ytb)",
+   "note": "",
+   "id": "UCew6YhHjUMJxgkDYZxVFlIQ",
+   "handle": "@ハルクcutytb",
    "auto": true,
    "added": "2026-12-18"
   }
