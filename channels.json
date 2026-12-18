@@ -2251,14 +2251,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "xxゆうxx【チャンネル】",
-   "note": "",
-   "id": "UCc15vO7eLpWqYEehMho5hZQ",
-   "handle": "@xxyuxxgamech",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "マコトのゲーム実況",
    "note": "",
    "id": "UC1g_8yTfazs79cussWc6b8g",
@@ -2303,14 +2295,6 @@
    "note": "",
    "id": "UCZ9baV335FyJiNa4IExtoQw",
    "handle": "@hotohorror",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "みん。【ゆるっとホラゲー実況者】",
-   "note": "",
-   "id": "UCt-PUiIQEvWtfALQrX3AsZw",
-   "handle": "@min_yuruhorror",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
    "handle": "@k33333ch",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "チキン南蛮",
+   "note": "",
+   "id": "UC8mMANcQmh1wGKF0rjtmmSA",
+   "handle": "@chicken.nanban",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+   "note": "",
+   "id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+   "handle": "@rindochihaya",
    "auto": true,
    "added": "2026-12-19"
   }
@@ -6721,6 +6721,22 @@
    "handle": "@tenkaitsukasa",
    "auto": true,
    "added": "2026-12-18"
+  },
+  {
+   "name": "チキン南蛮",
+   "note": "",
+   "id": "UC8mMANcQmh1wGKF0rjtmmSA",
+   "handle": "@chicken.nanban",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
+   "note": "",
+   "id": "UCKMWFR6lAstLa7Vbf5dH7ig",
+   "handle": "@rindochihaya",
+   "auto": true,
+   "added": "2026-12-19"
   }
  ],
  "cook": [
