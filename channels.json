@@ -2299,14 +2299,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "うにどん★バカゲー実況チャンネル",
-   "note": "",
-   "id": "UCgoUpYYWxF0vDnaawI99Zxw",
-   "handle": "@unidonbaka",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "ほとんどホラーゲーム実況ですが何か?",
    "note": "",
    "id": "UCZ9baV335FyJiNa4IExtoQw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCBKlxWeqn12GgxcVlW02M2A",
    "handle": "@mieson_game",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "K3.",
+   "note": "",
+   "id": "UCbYfRwFlqe3WAyZsA57MFOg",
+   "handle": "@k33333ch",
    "auto": true,
    "added": "2026-12-19"
   }
