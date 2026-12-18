@@ -2315,14 +2315,6 @@
    "added": "2026-12-18"
   },
   {
-   "name": "マサの『変な縛りゲーム実況ch』",
-   "note": "",
-   "id": "UCZpP0UTNYyY7Swh7klqBohg",
-   "handle": "@masa1225kami",
-   "auto": true,
-   "added": "2026-12-18"
-  },
-  {
    "name": "もこちゃんのゲーム実況ちゃんねる",
    "note": "",
    "id": "UC4P4JT4hzMJkqMdEV0ZB8Tw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCsof6qICUcobSUN0tTnR-4g",
    "handle": "@ryugagotoku_official",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "よきch.",
+   "note": "",
+   "id": "UCu98K-jP-psZ7QgsHjkBJuA",
+   "handle": "@yoki_ch_",
    "auto": true,
    "added": "2026-12-18"
   }
@@ -4313,6 +4313,14 @@
    "note": "",
    "id": "UCwBwJ9nCm4qHMINi-8PixlA",
    "handle": "@やらぽん",
+   "auto": true,
+   "added": "2026-12-18"
+  },
+  {
+   "name": "まさかの人生物語",
+   "note": "",
+   "id": "UC0GtrA94E-l9V_rbPNvyrPA",
+   "handle": "@masaka_jinsei",
    "auto": true,
    "added": "2026-12-18"
   }
