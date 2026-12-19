@@ -2307,22 +2307,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "マキマキゲームズ【マイクラ実況】",
-   "note": "",
-   "id": "UC5KEIOh1rlmVnVJBUW_u3Xw",
-   "handle": "@makimaki_games",
-   "auto": true,
-   "added": "2026-12-20"
-  },
-  {
-   "name": "サボテンゆっくり実況",
-   "note": "",
-   "id": "UCXx6HPR0bB6cRFwcDmOkUBg",
-   "handle": "@サボテンゆっくり実況",
-   "auto": true,
-   "added": "2026-12-20"
-  },
-  {
    "name": "True【マイクラ】",
    "note": "",
    "id": "UCT4UYgOwt5zfqE1UO3nTxAA",
@@ -2379,10 +2363,26 @@
    "added": "2026-12-20"
   },
   {
-   "name": "げロりン",
+   "name": "ブルーアーカイブ-Blue Archive-",
    "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
+   "id": "UCmgf8DJrAXFnU7j3u0kklUQ",
+   "handle": "@bluearchive_jp",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "よきch.",
+   "note": "",
+   "id": "UCu98K-jP-psZ7QgsHjkBJuA",
+   "handle": "@yoki_ch_",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ZETA DIVISION",
+   "note": "",
+   "id": "UCnt5hmHu3kLN-LLOuCgAQ2g",
+   "handle": "@zetadivision",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -4689,6 +4689,14 @@
    "note": "",
    "id": "UC_5rXNI5ouObGYpYKZ3lVGA",
    "handle": "@mukkana",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "諦めないアキラ",
+   "note": "",
+   "id": "UCo5gNHUxY-YNRS0FfvTMubg",
+   "handle": "@akiramenai-akira",
    "auto": true,
    "added": "2026-12-20"
   }
