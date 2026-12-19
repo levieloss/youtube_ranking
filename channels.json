@@ -2235,14 +2235,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "まったりの間　京【モンハンワイルズ】【モンハンサンブレイク】",
-   "note": "",
-   "id": "UC5C1xm0fDEYGgk14_lk3Z_Q",
-   "handle": "@kyo_mattari",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "永久師範代しんすけのゲーム実況塾。（しんすけのゲーム実況。）",
    "note": "",
    "id": "UC0S0AcruZBevw_vwSQklkGw",
@@ -2271,14 +2263,6 @@
    "note": "",
    "id": "UCZ9baV335FyJiNa4IExtoQw",
    "handle": "@hotohorror",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "ウマヅラのゲーム実況",
-   "note": "",
-   "id": "UC7gXbKUVrJtu-WmzX-oFHDQ",
-   "handle": "@umaduragame",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC4G6pPuFGGK0qf6c6RrSBTA",
    "handle": "@padeck81",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "めじの【Vtuber応援隊】",
+   "note": "",
+   "id": "UCeK22JmzkTMa69kZU9NEqsA",
+   "handle": "@mejinovtuberouentai",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "ぶいとくっ!2",
+   "note": "",
+   "id": "UCGZK4lLrDYcOKxmWJIERmjQ",
+   "handle": "@2-lk2wn",
    "auto": true,
    "added": "2026-12-19"
   }
@@ -6759,6 +6759,22 @@
    "note": "",
    "id": "UCqm3BQLlJfvkTsX_hvm0UmA",
    "handle": "@tsunomakiwatame",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "めじの【Vtuber応援隊】",
+   "note": "",
+   "id": "UCeK22JmzkTMa69kZU9NEqsA",
+   "handle": "@mejinovtuberouentai",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "ぶいとくっ!2",
+   "note": "",
+   "id": "UCGZK4lLrDYcOKxmWJIERmjQ",
+   "handle": "@2-lk2wn",
    "auto": true,
    "added": "2026-12-19"
   }
