@@ -2115,22 +2115,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "ぷーの実況がむしゃらスプラトゥーン",
-   "note": "",
-   "id": "UCDi4920WpT0_RS_ytw5neqA",
-   "handle": "@pooohsplatoon",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "あうあう【スプラ解説・あるある】",
-   "note": "",
-   "id": "UCaRXNAXc7glMYj6K9ma_8nA",
-   "handle": "@splkaiwai",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "【ツムギ】ゆっくりスプラ教室",
    "note": "",
    "id": "UCvWHVC3lTlnjYhLynd_t3Lg",
@@ -2143,22 +2127,6 @@
    "note": "",
    "id": "UCZ5yaAP0B-tBKl63ABFmqVQ",
    "handle": "@pannmi2",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "まんじゅうもみじ【フォートナイト】",
-   "note": "",
-   "id": "UCKpK5Bvlu1t_OL_TB1B2kcg",
-   "handle": "@まんじゅうもみじ-mjmj",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "タクトの進化するゲーム実況",
-   "note": "",
-   "id": "UCwXbSqjcjxhW-qDZL5H0pJg",
-   "handle": "@takutosinka",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -2191,14 +2159,6 @@
    "note": "",
    "id": "UCm0Oxo_18xhRoYj2p--slEA",
    "handle": "@フォートナイトの怖い話まぐろん",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "まーぼー【モンハン実況】",
-   "note": "",
-   "id": "UCVB6ZFTljTkS_wWoI3MeRyA",
-   "handle": "@marboodesu",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -2283,30 +2243,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "ハイサイのゲーム実況",
-   "note": "",
-   "id": "UCrq5Hcn6IiKqvyb8vTr0sbA",
-   "handle": "@ハイサイのゲーム実況",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "ノノムラ猫の考えるゲーム配信",
-   "note": "",
-   "id": "UC4KXxp8JMm-NtfMXG-wbvdw",
-   "handle": "@nonomura_neko",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "みぃそん【ゲーム配信】",
-   "note": "",
-   "id": "UCBKlxWeqn12GgxcVlW02M2A",
-   "handle": "@mieson_game",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "K3.",
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
@@ -2335,14 +2271,6 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "つばさチャンネル【雑談系ゲーム配信者】",
-   "note": "",
-   "id": "UCZe0FTUbrKInwTWD8UNzkQg",
-   "handle": "@tsubasach",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -2379,12 +2307,84 @@
    "added": "2026-12-19"
   },
   {
-   "name": "げロりン",
+   "name": "よきch.",
    "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
+   "id": "UCu98K-jP-psZ7QgsHjkBJuA",
+   "handle": "@yoki_ch_",
    "auto": true,
-   "added": "2026-12-19"
+   "added": "2026-12-20"
+  },
+  {
+   "name": "マキマキゲームズ【マイクラ実況】",
+   "note": "",
+   "id": "UC5KEIOh1rlmVnVJBUW_u3Xw",
+   "handle": "@makimaki_games",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "サボテンゆっくり実況",
+   "note": "",
+   "id": "UCXx6HPR0bB6cRFwcDmOkUBg",
+   "handle": "@サボテンゆっくり実況",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "True【マイクラ】",
+   "note": "",
+   "id": "UCT4UYgOwt5zfqE1UO3nTxAA",
+   "handle": "@true_043",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "SHIZUKU GAMES",
+   "note": "",
+   "id": "UChLgL9wdkFz_uP5HMdTLB6g",
+   "handle": "@shizuku-ichu",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "マインクラフト荒らしたったww",
+   "note": "",
+   "id": "UCXofX1K0I8UbC19TZ_0Hw3A",
+   "handle": "@arashitattaww",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ヤタロ / MattariCraft",
+   "note": "",
+   "id": "UCNcLjDfbHFHpv-ZUODUlt6g",
+   "handle": "@yataro016",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "🌟 / ほし",
+   "note": "",
+   "id": "UCIfwGU0WARuj3bVD25jbbaQ",
+   "handle": "@hoshi_ch",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "にと",
+   "note": "",
+   "id": "UCFxo023wmsr4Jp43YihCoRQ",
+   "handle": "@nito_279",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ハヤシチャンネル",
+   "note": "",
+   "id": "UCdXRKbNYJ9lKmqErX6KDNFw",
+   "handle": "@hayashingelse",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "fight": [
@@ -4483,6 +4483,214 @@
    "handle": "@一党両断",
    "auto": true,
    "added": "2026-12-19"
+  },
+  {
+   "name": "タコ丸 / 村人狂【マイクラ 小ネタ 検証 茶番】",
+   "note": "",
+   "id": "UCfxC2jkCQn3SEMYYtprPQ4w",
+   "handle": "@villagermadness",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "けーさんとたろー",
+   "note": "",
+   "id": "UCXD5JFCn8eaGgj55nZLubcQ",
+   "handle": "@kesantotaro",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ララチューン【ラランド公式】",
+   "note": "",
+   "id": "UCuWdyc0Mp7zRZd6KSPguCsA",
+   "handle": "@lalatuune",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "粗品のロケ",
+   "note": "",
+   "id": "UCLRl3pRdZrVuA9pGEdUxc2w",
+   "handle": "@soshina2",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "スカイピース",
+   "note": "",
+   "id": "UC8_wmm5DX9mb4jrLiw8ZYzw",
+   "handle": "@skypeace",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ステミレイツ - STMLT -",
+   "note": "",
+   "id": "UCVVHUuwTkomWfjE9hJicoGQ",
+   "handle": "@stmlt",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "緑川ゆう【0.1gの誤算】",
+   "note": "",
+   "id": "UCNNI7XtOshk_gN9FuuLrn7A",
+   "handle": "@0153you",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "桐崎栄二.きりざきえいじ",
+   "note": "",
+   "id": "UCzKa8fRPoCbKh8O9yW2JK2g",
+   "handle": "@kirizakieizi",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "金魚番長ちゃんねる",
+   "note": "",
+   "id": "UCOVSugVqEH3FUEllGDYzBqA",
+   "handle": "@kingyobancho",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "NotAlone~みんなひとりじゃない~",
+   "note": "",
+   "id": "UCdWb0Koem-CnNTWUtpbv_MA",
+   "handle": "@notalone_japan",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "カシコch",
+   "note": "",
+   "id": "UCiMoZXEvM_h30IYImg6JSsA",
+   "handle": "@kashiko_ch",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ファミリーず",
+   "note": "",
+   "id": "UCY46Eev-ZzlifIUpE0Hl6bg",
+   "handle": "@miranfamily",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "カルマ【KARUMA】",
+   "note": "",
+   "id": "UCUnLtMTXZfrSeTJfO-N5NfA",
+   "handle": "@karuma3213",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "まつちゃんねる日記",
+   "note": "",
+   "id": "UCJ2E-ygNbrTa4aXJD59CjLQ",
+   "handle": "@matsuchnikki",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ヴァンビ / Vambi",
+   "note": "",
+   "id": "UCftut9Z6S48igRNSQRDpCCg",
+   "handle": "@the_vambi",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "夜のひとりごと",
+   "note": "",
+   "id": "UCF9GkbOIOnv4T5rAMUWkK1w",
+   "handle": "@yorunohitorigoto",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "超チューバー",
+   "note": "",
+   "id": "UC1vIT1AuvU8QqtmDuRAr-hA",
+   "handle": "@cho-tuber",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "FR2PON! ふるぽん",
+   "note": "",
+   "id": "UC6D84Dep69bfu8tGHy5OBaA",
+   "handle": "@frupon",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "平成クインテット",
+   "note": "",
+   "id": "UCyB2g8AyKzHr9Yq8iZIRXGA",
+   "handle": "@heisei_quintet",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "チャンネルがーどまん",
+   "note": "",
+   "id": "UCSmIO01FO8IxQo-6yL63BzA",
+   "handle": "@channelguardman1768",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "もぐもぐさくら",
+   "note": "",
+   "id": "UCYnUu-HPTMP83S96uEU5gTA",
+   "handle": "@もぐもぐさくら",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "トイズチャンネル",
+   "note": "",
+   "id": "UCoO-P4tSeGiQkd5RqVt2jtw",
+   "handle": "@toys-channel",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "お笑い芸人のたくろうチャンネル",
+   "note": "",
+   "id": "UC3ASqXBkeX2O-6tx2R-S2hg",
+   "handle": "@お笑い芸人のたくろうチャンネル",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "二瓶有加ch",
+   "note": "",
+   "id": "UC4jbELyqfdqrhO2HWKL7mfA",
+   "handle": "@niheiyuka1020",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "はんなりーず",
+   "note": "",
+   "id": "UC5LiCoPtOS5Tr_fZ5qLc4eA",
+   "handle": "@hannari777",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "むっかな",
+   "note": "",
+   "id": "UC_5rXNI5ouObGYpYKZ3lVGA",
+   "handle": "@mukkana",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "comedy": [
@@ -6817,6 +7025,62 @@
    "handle": "@tokoyamitowa",
    "auto": true,
    "added": "2026-12-19"
+  },
+  {
+   "name": "ふみや【手描きホロライブ】",
+   "note": "",
+   "id": "UC5UvX6nf-_b_-ogSyez-1qw",
+   "handle": "@fumiya_111",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ホロライブ麻雀 -ホロじゃん-",
+   "note": "",
+   "id": "UCIvJ2ws0x3ulxR5EZ8ZzA2A",
+   "handle": "@hololive_mahjong",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Kyoko Ch. 百灯キョーコ ‐ アソビ★まわり隊!",
+   "note": "",
+   "id": "UCSjQDxud2HkAO2DVD3lwxmw",
+   "handle": "@hyakutokyoko",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "こまいぬ【手描きホロライブ】",
+   "note": "",
+   "id": "UCalEnmYpCcq65E1HMVj2lVw",
+   "handle": "@komainu_jp",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ホロライブFLOWGLOW箱推し",
+   "note": "",
+   "id": "UCCJQqOiyFcjnUH06Cokw_fw",
+   "handle": "@ホロライブflowglow箱推し-m5e",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "アイス【手描きホロライブ】",
+   "note": "",
+   "id": "UC0xAGWqoDvKOCUr9tEwNg0Q",
+   "handle": "@ice-hololive",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Matsuri Channel 夏色まつり",
+   "note": "",
+   "id": "UCQ0UDLQCjY0rmuxCDE38FGg",
+   "handle": "@natsuiromatsuri",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "cook": [
@@ -7875,6 +8139,30 @@
    "handle": "@aimaru2024",
    "auto": true,
    "added": "2026-12-19"
+  },
+  {
+   "name": "あや お守り野菜レシピで旬と暮らす",
+   "note": "",
+   "id": "UC6cbELX_IZHzUewH_NxJl7Q",
+   "handle": "@aya_peacekitchen",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ぽちゃぽちゃチャッキー簡単cooking",
+   "note": "",
+   "id": "UCTykwCHfj4bhStkDunlSrGg",
+   "handle": "@chuckycooking1285",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "つぶあんのシルバー世代簡単ほっとクッキング",
+   "note": "",
+   "id": "UCb0jMRgVdSxanToDdNobhjA",
+   "handle": "@tsubuan1957",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "beauty": [
@@ -8437,6 +8725,14 @@
    "handle": "@girlshairstyletv1",
    "auto": true,
    "added": "2026-12-18"
+  },
+  {
+   "name": "さぁや saaya",
+   "note": "",
+   "id": "UC69xoWl5-Y3m-oRFTORIbKw",
+   "handle": "@saaya3831",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "fashion": [
@@ -9111,6 +9407,62 @@
    "handle": "@takato-youtube",
    "auto": true,
    "added": "2026-12-18"
+  },
+  {
+   "name": "ハピバニchannel",
+   "note": "",
+   "id": "UCZVHxGULTfoVEkshwK05M5w",
+   "handle": "@hapibanichannel",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "yukari home 暮らし プチプラ購入品",
+   "note": "",
+   "id": "UCB0YNQjKqfsadRibg_-3O_Q",
+   "handle": "@yukariscase",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "佐藤 そると",
+   "note": "",
+   "id": "UC60sWAjnXoBUisDwWgJL4_g",
+   "handle": "@soruto154",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "すず 스즈",
+   "note": "",
+   "id": "UCHwovXEUwMQED3sZcneA1sg",
+   "handle": "@suzu_ch_",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "RIKACO LIFE",
+   "note": "",
+   "id": "UCP4JO0Y_ldUXBItNn5fx_hg",
+   "handle": "@rikaco_official",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "アオイの。",
+   "note": "",
+   "id": "UCkmQx9zSwidPupChljGjwGA",
+   "handle": "@aoi_ihara",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "かんだま劇場",
+   "note": "",
+   "id": "UC9bet8Rcj620A9n_qBj4nUg",
+   "handle": "@kandama_theater",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "fitness": [
@@ -9457,6 +9809,110 @@
    "handle": "@tv-co8ld",
    "auto": true,
    "added": "2026-12-17"
+  },
+  {
+   "name": "シュウジ【自宅にフィットネスを】",
+   "note": "",
+   "id": "UCEAyMz878XTpCZGW3iEqdHQ",
+   "handle": "@shujifitness",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "CALISLIFE自重トレ",
+   "note": "",
+   "id": "UCVdr-eRqzvzKHMpiU4YuNIQ",
+   "handle": "@calislife",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "おの〻1日30秒で痩せる宅トレ",
+   "note": "",
+   "id": "UCrXzjok31vmzi5q55SK8odw",
+   "handle": "@onotore",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "YUMI TAKAMI /ヨガピラティス専門チャンネル",
+   "note": "",
+   "id": "UCS1MoaZ-1EnVeJpUaCHYqVw",
+   "handle": "@yumitakami",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ひなちゃんねる / Hinata Kato",
+   "note": "",
+   "id": "UCC0JWiw4BJYR4NUDxQCf0Hg",
+   "handle": "@hinatakato",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "みさ / 1分宅トレで-6kg痩せたアラサー外資OL",
+   "note": "",
+   "id": "UCvA-8x5bRzRCC-gxhPjctxw",
+   "handle": "@misa_diet_bodymake",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "OKA | 宅トレダイエット",
+   "note": "",
+   "id": "UCQbW9aBs5TfXXnsrncMdhMQ",
+   "handle": "@okaachan.diet.takutore",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Momomi",
+   "note": "",
+   "id": "UCmxeLqj6FAVVQbJ_k9uE8Hw",
+   "handle": "@momomi",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "せな┊︎現役大生のママ向け宅トレ塾",
+   "note": "",
+   "id": "UCDtVpRfypQGG1qeHDdbgQcw",
+   "handle": "@sena.diet60",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "薬剤師トレーニーSakura",
+   "note": "",
+   "id": "UC8-kmIZowlGKYNuJUSgzfpg",
+   "handle": "@sakufitness",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "VALX 山本義徳 筋トレ大学",
+   "note": "",
+   "id": "UC7F_CLFtxDetmUnORgmwImg",
+   "handle": "@yoshinori-yamamoto",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "KEIKO by BEST BODY LIFE",
+   "note": "",
+   "id": "UCFq6-y2AM13SvD-nnaUZ6OA",
+   "handle": "@bestbodylife2413",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "家トレダイエット-のりfitness",
+   "note": "",
+   "id": "UCID4r258VmBcppjglAy8nVQ",
+   "handle": "@norifitness",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ]
 }
