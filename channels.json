@@ -2363,26 +2363,26 @@
    "added": "2026-12-19"
   },
   {
-   "name": "めじの【Vtuber応援隊】",
-   "note": "",
-   "id": "UCeK22JmzkTMa69kZU9NEqsA",
-   "handle": "@mejinovtuberouentai",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "よきch.",
-   "note": "",
-   "id": "UCu98K-jP-psZ7QgsHjkBJuA",
-   "handle": "@yoki_ch_",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "【公式】遊戯王OCGチャンネル",
    "note": "",
    "id": "UCvP9G8Z5ndG4-GX81vhgmDg",
    "handle": "@yugiohocgch",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Towa Ch. 常闇トワ",
+   "note": "",
+   "id": "UC1uv2Oq6kNxgATlCiez59hw",
+   "handle": "@tokoyamitowa",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2026-12-19"
   }
@@ -6807,6 +6807,14 @@
    "note": "",
    "id": "UCGZK4lLrDYcOKxmWJIERmjQ",
    "handle": "@2-lk2wn",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Towa Ch. 常闇トワ",
+   "note": "",
+   "id": "UC1uv2Oq6kNxgATlCiez59hw",
+   "handle": "@tokoyamitowa",
    "auto": true,
    "added": "2026-12-19"
   }
