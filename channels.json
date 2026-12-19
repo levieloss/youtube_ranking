@@ -2291,26 +2291,10 @@
    "added": "2026-12-20"
   },
   {
-   "name": "SHIZUKU GAMES",
-   "note": "",
-   "id": "UChLgL9wdkFz_uP5HMdTLB6g",
-   "handle": "@shizuku-ichu",
-   "auto": true,
-   "added": "2026-12-20"
-  },
-  {
    "name": "マインクラフト荒らしたったww",
    "note": "",
    "id": "UCXofX1K0I8UbC19TZ_0Hw3A",
    "handle": "@arashitattaww",
-   "auto": true,
-   "added": "2026-12-20"
-  },
-  {
-   "name": "ヤタロ / MattariCraft",
-   "note": "",
-   "id": "UCNcLjDfbHFHpv-ZUODUlt6g",
-   "handle": "@yataro016",
    "auto": true,
    "added": "2026-12-20"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
    "handle": "@mizumiyasu",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "AZKi Channel",
+   "note": "",
+   "id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+   "handle": "@azki",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -7111,6 +7111,14 @@
    "note": "",
    "id": "UCjk2nKmHzgH5Xy-C5qYRd5A",
    "handle": "@mizumiyasu",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "AZKi Channel",
+   "note": "",
+   "id": "UC0TXe_LYZ4scaW2XMyi5_kw",
+   "handle": "@azki",
    "auto": true,
    "added": "2026-12-20"
   }
