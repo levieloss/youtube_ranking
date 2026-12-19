@@ -2299,14 +2299,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "あしずり【ゲーム実況】",
-   "note": "",
-   "id": "UC1_ATVzX3tdOCxCrvtGfo2Q",
-   "handle": "@ashizurijo",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "abeのレトロゲーゆっくり実況",
    "note": "",
    "id": "UCEc44E8oJtUcPfrWkiYl-XA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "つばさチャンネル【雑談系ゲーム配信者】",
+   "note": "",
+   "id": "UCZe0FTUbrKInwTWD8UNzkQg",
+   "handle": "@tsubasach",
    "auto": true,
    "added": "2026-12-19"
   }
@@ -4441,6 +4441,14 @@
    "note": "",
    "id": "UCI_Uuz_7rXWP8rQJHteSx8Q",
    "handle": "@geinou-daimaou",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "スリースター",
+   "note": "",
+   "id": "UCuifKdNNjn5y8izBR2pmd-A",
+   "handle": "@3スターjp",
    "auto": true,
    "added": "2026-12-19"
   }
