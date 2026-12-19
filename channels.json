@@ -2195,14 +2195,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "はるれんボブのゲーム実況ちゃんねる",
-   "note": "",
-   "id": "UChMkT0e1H9yhyXL32xCEzNA",
-   "handle": "@はるれんボブのゲーム実況ちゃんねる",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "まーぼー【モンハン実況】",
    "note": "",
    "id": "UCVB6ZFTljTkS_wWoI3MeRyA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCu98K-jP-psZ7QgsHjkBJuA",
    "handle": "@yoki_ch_",
+   "auto": true,
+   "added": "2026-12-19"
+  },
+  {
+   "name": "【公式】遊戯王OCGチャンネル",
+   "note": "",
+   "id": "UCvP9G8Z5ndG4-GX81vhgmDg",
+   "handle": "@yugiohocgch",
    "auto": true,
    "added": "2026-12-19"
   }
