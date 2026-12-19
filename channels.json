@@ -2163,22 +2163,6 @@
    "added": "2026-12-19"
   },
   {
-   "name": "hosi game実況チャンネル",
-   "note": "",
-   "id": "UCSo66GTrdxRrESLBzYDrGyw",
-   "handle": "@hosi_game",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "Yukkuri Miko",
-   "note": "",
-   "id": "UCrVzMe16mnCWZB8dWqFf9Iw",
-   "handle": "@yukkurimiko469",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "【公式】モンスターハンターアウトランダーズ",
    "note": "",
    "id": "UCsZ7fNODOp5ZtO3ymb9UV0A",
@@ -2199,14 +2183,6 @@
    "note": "",
    "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
    "handle": "@kiriyagames",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "妖怪ウォッチシリーズ 実況・プレイチャンネル",
-   "note": "",
-   "id": "UCNJxHroe0KuK1ebaDzjY0tw",
-   "handle": "@youkaiwatch2",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -2371,18 +2347,42 @@
    "added": "2026-12-20"
   },
   {
-   "name": "よきch.",
-   "note": "",
-   "id": "UCu98K-jP-psZ7QgsHjkBJuA",
-   "handle": "@yoki_ch_",
-   "auto": true,
-   "added": "2026-12-20"
-  },
-  {
    "name": "ZETA DIVISION",
    "note": "",
    "id": "UCnt5hmHu3kLN-LLOuCgAQ2g",
    "handle": "@zetadivision",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "コムゲーム",
+   "note": "",
+   "id": "UCdE0ouuqUapN-SD8HddssRg",
+   "handle": "@comgamech",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "アットおどろく:マルベロス",
+   "note": "",
+   "id": "UC--oTE32O37NvGS_4rS2cRg",
+   "handle": "@odoroku_o_o",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "GameKnack【QuizKnockゲームチャンネル】",
+   "note": "",
+   "id": "UCqfyBJL2SvZ_QqqrpCjcwSA",
+   "handle": "@qkgameknack",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -4699,6 +4699,14 @@
    "handle": "@akiramenai-akira",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "あやしいでっかいじゃがいも",
+   "note": "",
+   "id": "UCpOZm0-hxj55ySU4jKCpxXQ",
+   "handle": "@あやしいでっかいじゃがいも",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "comedy": [
@@ -6199,6 +6207,14 @@
    "handle": "@tykawa",
    "auto": true,
    "added": "2026-12-19"
+  },
+  {
+   "name": "アニメ君",
+   "note": "",
+   "id": "UCxsgirYY9_i-28GoFGg_ltg",
+   "handle": "@アニメ君",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "vtuber": [
