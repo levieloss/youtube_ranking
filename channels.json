@@ -2107,14 +2107,6 @@
    "added": "2026-12-18"
   },
   {
-   "name": "だるま　スプラトゥーン3　トライストリンガー",
-   "note": "",
-   "id": "UCiVqNEARiZ7WLAtrqk8lkfg",
-   "handle": "@daruma_splatoon",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "【ツムギ】ゆっくりスプラ教室",
    "note": "",
    "id": "UCvWHVC3lTlnjYhLynd_t3Lg",
@@ -2379,10 +2371,18 @@
    "added": "2026-12-20"
   },
   {
-   "name": "Vで生きる猫【Vtuber小ネタ・雑学】",
+   "name": "布団ちゃん【魔神の戯れ】",
    "note": "",
-   "id": "UC7TgomjTg0YnXXokfRwccBA",
-   "handle": "@v_cat_esports",
+   "id": "UC1xFkkJgjzVUm9oZIHQ10yQ",
+   "handle": "@futonchanch_",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "にじかな【にじさんじ叶】",
+   "note": "",
+   "id": "UCHlf34CK1hP_OmwL5VIzopg",
+   "handle": "@kanaeclip",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -4755,6 +4755,14 @@
    "handle": "@事件のみぞおち",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "ベベムービー映画レビュー",
+   "note": "",
+   "id": "UCXjQZnKRnj56WTzsm8eTgrQ",
+   "handle": "@ベベムービー映画レビュー",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "comedy": [
@@ -6271,6 +6279,14 @@
    "handle": "@mofumofutv",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "夜の獣医師ゆってぃー",
+   "note": "",
+   "id": "UCUlp4wvAlhVWrdppiNZuTXg",
+   "handle": "@vetsyutty",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "vtuber": [
@@ -7199,6 +7215,14 @@
    "note": "",
    "id": "UC7TgomjTg0YnXXokfRwccBA",
    "handle": "@v_cat_esports",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "にじかな【にじさんじ叶】",
+   "note": "",
+   "id": "UCHlf34CK1hP_OmwL5VIzopg",
+   "handle": "@kanaeclip",
    "auto": true,
    "added": "2026-12-20"
   }
