@@ -5389,6 +5389,54 @@
    "handle": "@pana_torikansai",
    "auto": true,
    "added": "2026-12-19"
+  },
+  {
+   "name": "クレしんライフ",
+   "note": "",
+   "id": "UC7VE0HueDBTmusR_ljg-rWQ",
+   "handle": "@kureshin_life",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "旨いニュース",
+   "note": "",
+   "id": "UCzoXQir4eXzCwqTIfq6dCTA",
+   "handle": "@umainews",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "爆笑げきじょう",
+   "note": "",
+   "id": "UCQxeNDFEB9Koq5hPDVDCZHA",
+   "handle": "@爆笑げきじょう",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ペンギンランカー",
+   "note": "",
+   "id": "UCSQ-nMQMG3PwPYdDXy4RDpA",
+   "handle": "@ペンギンランカー",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ラバモスch",
+   "note": "",
+   "id": "UCMIgEtLLWD7xaLPzNmdVjLw",
+   "handle": "@lavamosch",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ただいま上映中",
+   "note": "",
+   "id": "UCbszGgBrmMlhUnvDU1Fetyg",
+   "handle": "@ただいま上映中",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "pet": [
@@ -6285,6 +6333,14 @@
    "note": "",
    "id": "UCUlp4wvAlhVWrdppiNZuTXg",
    "handle": "@vetsyutty",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "ノミバース",
+   "note": "",
+   "id": "UCNcPw8cuOcJWvEG6gV0eobQ",
+   "handle": "@ノミバース",
    "auto": true,
    "added": "2026-12-20"
   }
