@@ -2379,10 +2379,10 @@
    "added": "2026-12-20"
   },
   {
-   "name": "にじかな【にじさんじ叶】",
+   "name": "崩壊：スターレイル",
    "note": "",
-   "id": "UCHlf34CK1hP_OmwL5VIzopg",
-   "handle": "@kanaeclip",
+   "id": "UCrzCIt5o0X88G9bCdrdbv6g",
+   "handle": "@houkaistarrail_jp",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -4763,6 +4763,14 @@
    "handle": "@ベベムービー映画レビュー",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "ネオチューバー",
+   "note": "",
+   "id": "UCf1IoY5TXMHe6uhjgLKOC2w",
+   "handle": "@neotuber",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "comedy": [
@@ -5435,6 +5443,22 @@
    "note": "",
    "id": "UCbszGgBrmMlhUnvDU1Fetyg",
    "handle": "@ただいま上映中",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "笑ンク",
+   "note": "",
+   "id": "UCrcD_-sIYpq60I5f6GxeOPw",
+   "handle": "@笑ンク",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "バズみっけ。",
+   "note": "",
+   "id": "UC125gaHS4WK6nOJP7H7AfCA",
+   "handle": "@バズみっけ",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -6341,6 +6365,22 @@
    "note": "",
    "id": "UCNcPw8cuOcJWvEG6gV0eobQ",
    "handle": "@ノミバース",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "いきもの秘密基地",
+   "note": "",
+   "id": "UCSSMu1m43H-w7IliwwIzFdw",
+   "handle": "@ikimonoclub",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "コッペパンはな",
+   "note": "",
+   "id": "UCPEtnDR1FQfYQcVcaPh2_Kg",
+   "handle": "@hachu_coppepan",
    "auto": true,
    "added": "2026-12-20"
   }
