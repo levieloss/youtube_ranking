@@ -2379,10 +2379,10 @@
    "added": "2026-12-20"
   },
   {
-   "name": "つばさチャンネル【雑談系ゲーム配信者】",
+   "name": "Vで生きる猫【Vtuber小ネタ・雑学】",
    "note": "",
-   "id": "UCZe0FTUbrKInwTWD8UNzkQg",
-   "handle": "@tsubasach",
+   "id": "UC7TgomjTg0YnXXokfRwccBA",
+   "handle": "@v_cat_esports",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -4739,6 +4739,22 @@
    "handle": "@convenico",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "葉陰ちゃんねる",
+   "note": "",
+   "id": "UCFzdseHULjkViKLdAEnuPnQ",
+   "handle": "@hakage_sin",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "事件のみぞおち",
+   "note": "",
+   "id": "UCzDaffLLer6AEZRHKdI2Crg",
+   "handle": "@事件のみぞおち",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "comedy": [
@@ -6247,6 +6263,14 @@
    "handle": "@アニメ君",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "MOFUMOFU TV（もふもふテレビ）",
+   "note": "",
+   "id": "UCI7c6VsWWudslGsrVuyepFg",
+   "handle": "@mofumofutv",
+   "auto": true,
+   "added": "2026-12-20"
   }
  ],
  "vtuber": [
@@ -7167,6 +7191,14 @@
    "note": "",
    "id": "UCPkKpOHxEDcwmUAnRpIu-Ng",
    "handle": "@aizawaema",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "Vで生きる猫【Vtuber小ネタ・雑学】",
+   "note": "",
+   "id": "UC7TgomjTg0YnXXokfRwccBA",
+   "handle": "@v_cat_esports",
    "auto": true,
    "added": "2026-12-20"
   }
