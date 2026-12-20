@@ -4795,6 +4795,22 @@
    "handle": "@ここタップで金運爆伸び",
    "auto": true,
    "added": "2026-12-20"
+  },
+  {
+   "name": "スピードジャパン【ishowspeed日本語】",
+   "note": "",
+   "id": "UCB26wyn7px72r4Ppvb_eJZg",
+   "handle": "@スピードjapan",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "きんぐのタメニナルハナシ",
+   "note": "",
+   "id": "UCFaXANsrrumV-r7tjqZjbzg",
+   "handle": "@タメニナルハナシ",
+   "auto": true,
+   "added": "2026-12-21"
   }
  ],
  "comedy": [
@@ -5499,6 +5515,22 @@
    "note": "",
    "id": "UCpCesuCH4UxIcy65gSrC0Pw",
    "handle": "@chocoplach",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "バレバレの内緒話",
+   "note": "",
+   "id": "UCzzVnzWLDwfjGttPG33TJyw",
+   "handle": "@barebare_no_naisyo",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "ニヤけ順",
+   "note": "",
+   "id": "UCS8ulivYh6tzicLwR6VGbyg",
+   "handle": "@niyakejun",
    "auto": true,
    "added": "2026-12-21"
   }
