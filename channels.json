@@ -2371,18 +2371,18 @@
    "added": "2026-12-20"
   },
   {
-   "name": "げロりン",
-   "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
-   "auto": true,
-   "added": "2026-12-20"
-  },
-  {
    "name": "AZKi Channel",
    "note": "",
    "id": "UC0TXe_LYZ4scaW2XMyi5_kw",
    "handle": "@azki",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "つばさチャンネル【雑談系ゲーム配信者】",
+   "note": "",
+   "id": "UCZe0FTUbrKInwTWD8UNzkQg",
+   "handle": "@tsubasach",
    "auto": true,
    "added": "2026-12-20"
   }
@@ -4721,6 +4721,14 @@
    "note": "",
    "id": "UCJbOlA-95qLPx_ac--pO53Q",
    "handle": "@ひとくちシアター",
+   "auto": true,
+   "added": "2026-12-20"
+  },
+  {
+   "name": "スキマシネマ",
+   "note": "",
+   "id": "UCWjwu58y0MMymtfpEE-A-Lg",
+   "handle": "@スキマシネマ",
    "auto": true,
    "added": "2026-12-20"
   }
