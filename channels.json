@@ -2323,14 +2323,6 @@
    "added": "2026-12-21"
   },
   {
-   "name": "ぽこぱらわかめのゲーム実況",
-   "note": "",
-   "id": "UCjamixIt77WmccHi8sdqo_A",
-   "handle": "@ぽこぱらわかめ",
-   "auto": true,
-   "added": "2026-12-21"
-  },
-  {
    "name": "マサの『変な縛りゲーム実況ch』",
    "note": "",
    "id": "UCZpP0UTNYyY7Swh7klqBohg",
@@ -2355,14 +2347,6 @@
    "added": "2026-12-21"
   },
   {
-   "name": "なおななおのゆっくり実況",
-   "note": "",
-   "id": "UCKgInpQ201qEnr8OJPv0Usw",
-   "handle": "@nao.jk_poke",
-   "auto": true,
-   "added": "2026-12-21"
-  },
-  {
    "name": "ギダモチの実況",
    "note": "",
    "id": "UC4SF5g13GelXS9QzqAKAUNA",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCy9mgxB8pn2C4aNK_MPthDQ",
    "handle": "@suzunatsuzuri",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "花芽なずな / Nazuna Kaga",
+   "note": "",
+   "id": "UCiMG6VdScBabPhJ1ZtaVmbw",
+   "handle": "@nazunakaga",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "樋口楓【にじさんじ所属】",
+   "note": "",
+   "id": "UCsg-YqdqQ-KFF0LNk23BY4A",
+   "handle": "@higuchikaede",
    "auto": true,
    "added": "2026-12-21"
   }
@@ -5533,6 +5533,14 @@
    "handle": "@niyakejun",
    "auto": true,
    "added": "2026-12-21"
+  },
+  {
+   "name": "バイトな日常",
+   "note": "",
+   "id": "UCGyYMpm46O_rr2V_oVkPRAg",
+   "handle": "@baitonanitijyo",
+   "auto": true,
+   "added": "2026-12-21"
   }
  ],
  "pet": [
@@ -7431,6 +7439,22 @@
    "note": "",
    "id": "UCy9mgxB8pn2C4aNK_MPthDQ",
    "handle": "@suzunatsuzuri",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "花芽なずな / Nazuna Kaga",
+   "note": "",
+   "id": "UCiMG6VdScBabPhJ1ZtaVmbw",
+   "handle": "@nazunakaga",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "樋口楓【にじさんじ所属】",
+   "note": "",
+   "id": "UCsg-YqdqQ-KFF0LNk23BY4A",
+   "handle": "@higuchikaede",
    "auto": true,
    "added": "2026-12-21"
   }
