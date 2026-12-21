@@ -2219,14 +2219,6 @@
    "added": "2026-12-22"
   },
   {
-   "name": "マコトのゲーム実況",
-   "note": "",
-   "id": "UC1g_8yTfazs79cussWc6b8g",
-   "handle": "@makoto-games",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "まったりの間　京【モンハンワイルズ】【モンハンサンブレイク】",
    "note": "",
    "id": "UC5C1xm0fDEYGgk14_lk3Z_Q",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCqMr7Nl9bqZOTaLAvcItD_w",
    "handle": "@wakiwo_",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "アイドルマスターチャンネル",
+   "note": "",
+   "id": "UCe3uJZIjfYwNNR0S6W3GvEA",
+   "handle": "@imas-official",
    "auto": true,
    "added": "2026-12-22"
   }
@@ -4859,6 +4859,14 @@
    "handle": "@2ch-tl8fe",
    "auto": true,
    "added": "2026-12-21"
+  },
+  {
+   "name": "しんちゃんねる",
+   "note": "",
+   "id": "UC5i60S-Tva5VQO8kLxsGOMQ",
+   "handle": "@sshiro-t4k",
+   "auto": true,
+   "added": "2026-12-22"
   }
  ],
  "comedy": [
