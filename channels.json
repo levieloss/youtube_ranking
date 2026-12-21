@@ -2283,14 +2283,6 @@
    "added": "2026-12-21"
   },
   {
-   "name": "冒険の熊吉【ポケモン実況者】🐻🎁",
-   "note": "",
-   "id": "UC4FBnrBIfjIfJR0HfDpUwsg",
-   "handle": "@9ma3com",
-   "auto": true,
-   "added": "2026-12-21"
-  },
-  {
    "name": "わがしch【ポケモン実況】",
    "note": "",
    "id": "UChSd1EzqX6tq4kuzyppnsTg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
    "handle": "@k33333ch",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "立川ちゃんねる",
+   "note": "",
+   "id": "UCRDJ3DN-6ND_a4LSJ35L91A",
+   "handle": "@tachikawabr",
    "auto": true,
    "added": "2026-12-21"
   }
@@ -6493,6 +6493,14 @@
    "note": "",
    "id": "UCIhbmM7UK9huD1fbKcGQKPw",
    "handle": "@daifukuchannel0917",
+   "auto": true,
+   "added": "2026-12-21"
+  },
+  {
+   "name": "毎日わんちゃん動画🐶",
+   "note": "",
+   "id": "UCkAhwU1U-lityMJmQBSjexA",
+   "handle": "@dogs_puppies_petlovers",
    "auto": true,
    "added": "2026-12-21"
   }
