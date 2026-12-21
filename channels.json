@@ -2243,14 +2243,6 @@
    "added": "2026-12-22"
   },
   {
-   "name": "あしずり【ゲーム実況】",
-   "note": "",
-   "id": "UC1_ATVzX3tdOCxCrvtGfo2Q",
-   "handle": "@ashizurijo",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "いわしのゲーム実況チャンネル",
    "note": "",
    "id": "UCcLWyYVS3ysazvYjN7pKXuw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCe3uJZIjfYwNNR0S6W3GvEA",
    "handle": "@imas-official",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "Shadowverse Channel",
+   "note": "",
+   "id": "UCvCnMeBahhM8wfADjUhNBvQ",
+   "handle": "@shadowverse_jp",
    "auto": true,
    "added": "2026-12-22"
   }
@@ -5605,6 +5605,14 @@
    "handle": "@fantasistaungro",
    "auto": true,
    "added": "2026-12-21"
+  },
+  {
+   "name": "毎日ショート",
+   "note": "",
+   "id": "UC6tmzme2dups77WeCdBHZcg",
+   "handle": "@ドラレコ瞬間-i7p",
+   "auto": true,
+   "added": "2026-12-22"
   }
  ],
  "pet": [
