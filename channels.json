@@ -4899,6 +4899,22 @@
    "handle": "@shownan3",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "家で見る世界",
+   "note": "",
+   "id": "UC3WTuaUDRkdj7-TFoGZYq5A",
+   "handle": "@iesekai",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "読み上げくん",
+   "note": "",
+   "id": "UCJVghEBvV0-_xgAVTF9ujCQ",
+   "handle": "@読み上げくん",
+   "auto": true,
+   "added": "2026-12-22"
   }
  ],
  "comedy": [
@@ -8729,6 +8745,22 @@
    "note": "",
    "id": "UCol9gH-UQ9DVnEIHKkxB_IA",
    "handle": "@tomikyowakoku",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "オマツ・コデラックス",
+   "note": "",
+   "id": "UCG5_iDgog8IIy-9if_9s7JQ",
+   "handle": "@オマツ-コデラックス",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "くらっし社長-株式会社MIRACALE",
+   "note": "",
+   "id": "UCFGbDVRF-uj65PuJV0dKyvg",
+   "handle": "@miracale",
    "auto": true,
    "added": "2026-12-22"
   }
