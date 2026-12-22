@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:44:06.338Z",
+ "updated": "2026-12-22T19:46:47.842Z",
  "missing": [
   "楽しいショート"
  ],
@@ -1877,14 +1877,14 @@
      "note": "",
      "id": "UCIYaPLvP0y2LbSYk7QbRSmQ",
      "link": "@vodkachaso",
-     "subs": 986000,
+     "subs": 987000,
      "views": 1051203433,
      "videos": 3915,
      "published": "2014-01-14T09:55:41Z",
      "thumb": "https://yt3.ggpht.com/ytc/AIdro_lY36cG-gSWvMVLXDnhPbYPoBrIqekhI8aAXT-wxfUGxWY=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-14",
-     "day": 0,
-     "week": 1000
+     "day": 1000,
+     "week": 2000
     },
     {
      "name": "SHAKAch",
@@ -2971,7 +2971,7 @@
      "link": "@queueytch",
      "subs": 173000,
      "views": 49573460,
-     "videos": 1672,
+     "videos": 1673,
      "published": "2011-02-03T16:52:55Z",
      "thumb": "https://yt3.ggpht.com/YqEuuXdugD1VHornGbmvCz4WxDW6ApNBQEi3KwO6v32LFUIHV65HYIFwfr05WyW6z6tca9BUGAI=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-17",
@@ -4155,34 +4155,6 @@
      "week": null
     },
     {
-     "name": "げロりン",
-     "note": "",
-     "id": "UC2dFb45xH-00kvSHggAWtDQ",
-     "link": "@5689-ud2yu",
-     "subs": 13200,
-     "views": 73529901,
-     "videos": 537,
-     "published": "2023-03-16T07:18:21.372712Z",
-     "thumb": "https://yt3.ggpht.com/wikEdr49FOqoMV1BuxkAtCHS5ycDbONryWgaR3T4_hqFRlIxix61Z0a5g41B9L_b4PHyTuVTgA=s88-c-k-c0x00ffffff-no-rj",
-     "added": "2026-12-23",
-     "day": null,
-     "week": null
-    },
-    {
-     "name": "ウラロジゲームカンパニー【公式】",
-     "note": "",
-     "id": "UCKx9GVaFv7z2bEYbQU76hFg",
-     "link": "@urarojigame_official",
-     "subs": 10900,
-     "views": 5593282,
-     "videos": 44,
-     "published": "2025-11-21T10:52:49.637432Z",
-     "thumb": "https://yt3.ggpht.com/dxMQEMB62ckocL0m8hmYg32hQDC03r4GSxt1Rfn-LaTeKPrOWYx3h1FSpPNFKwhI14LfYAj_lw=s88-c-k-c0x00ffffff-no-rj",
-     "added": "2026-12-23",
-     "day": null,
-     "week": null
-    },
-    {
      "name": "机上論者かねこ",
      "note": "",
      "id": "UCN23GrkNinNMul8a-GcFxWg",
@@ -4206,6 +4178,34 @@
      "videos": 2134,
      "published": "2021-01-08T10:44:48.49045Z",
      "thumb": "https://yt3.ggpht.com/iU-UGcTcYeDWV1U7Mxek3wveeZe6Unr4nxjj4N3KDzsYo8zdm55dICsTXnVC7deWURv1vZi4yg=s88-c-k-c0x00ffffff-no-rj",
+     "added": "2026-12-23",
+     "day": null,
+     "week": null
+    },
+    {
+     "name": "ななし",
+     "note": "",
+     "id": "UC_VJhHxt8iovidemoPdozfQ",
+     "link": "@ななし_ch",
+     "subs": 41500,
+     "views": 55409408,
+     "videos": 937,
+     "published": "2022-08-20T09:23:06.649606Z",
+     "thumb": "https://yt3.ggpht.com/dBNxW29l4jltpSuek3FsscnvrK75tmIFyRVrfYwr_ajAyCJ9hwKzWMTpzdjQ3OAeLI8bdw4VRBc=s88-c-k-c0x00ffffff-no-rj",
+     "added": "2026-12-23",
+     "day": null,
+     "week": null
+    },
+    {
+     "name": "ブロスタ公式",
+     "note": "",
+     "id": "UCExpnkjd7hxZKOfiB2XbAJw",
+     "link": "@brawlstarsjapan",
+     "subs": 414000,
+     "views": 181523384,
+     "videos": 681,
+     "published": "2017-05-08T13:13:50Z",
+     "thumb": "https://yt3.ggpht.com/G5C8GdOGb_Wy_L6y3WKl_oye5y2BPjTN9UBoR3pXXTamtx4qH5F7waVoz_2i_9Rsned9G6I1DQ=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-23",
      "day": null,
      "week": null
@@ -5527,7 +5527,7 @@
      "link": "@sasaking0501",
      "subs": 30900,
      "views": 7086647,
-     "videos": 590,
+     "videos": 591,
      "published": "2011-10-09T19:58:22Z",
      "thumb": "https://yt3.ggpht.com/glgEHAc60vsF_IgEtm-BbaHzWeNeI1k3kExnkjTcqPdk3ik4Unvi2AcQ7T-e4IZygh0eFYgS=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-16",
@@ -5751,7 +5751,7 @@
      "link": "@karateyuwakai287",
      "subs": 1230000,
      "views": 812223142,
-     "videos": 4312,
+     "videos": 4314,
      "published": "2017-05-13T09:26:23Z",
      "thumb": "https://yt3.ggpht.com/XLEQ97O4n7N2Cqns_-xuKzji7Xx4D5saiCjWbD6c1L6pXBjxKjoU5orHC-3bLT5FcV4_zvfd6yo=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-19",
@@ -6331,14 +6331,14 @@
      "note": "",
      "id": "UCi3q_5ZCXzdIPc2ZCjZPAtA",
      "link": "@アイドル_観測所",
-     "subs": 27500,
+     "subs": 27600,
      "views": 280348056,
      "videos": 235,
      "published": "2026-06-16T08:47:44.840259Z",
      "thumb": "https://yt3.ggpht.com/Zv1DsRxdGnWIMFiq-WwI5vcqRY2u-cy4Rv2bX40HPeiJx2zjw5EyPBkwDVXR3svxwpHEwpLRWw=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
-     "day": 0,
-     "week": 2200
+     "day": 100,
+     "week": 2300
     },
     {
      "name": "PECOチャンネルさん【癒やしのペット動画】",
@@ -6569,14 +6569,14 @@
      "note": "",
      "id": "UC0EaClSN_agIIW6A8M9581w",
      "link": "@2chほろり横丁",
-     "subs": 34400,
+     "subs": 34500,
      "views": 76389787,
      "videos": 129,
      "published": "2026-09-28T09:55:07.649966Z",
      "thumb": "https://yt3.ggpht.com/fYE5CcTUP_SDKBoEHIwVqGf4n4QZkChUaouovWflKNPyycfLUBftUd8bDkJRm3XCl1vcwwGB=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-13",
-     "day": 100,
-     "week": 5300
+     "day": 200,
+     "week": 5400
     },
     {
      "name": "ココロノカケラ",
@@ -7255,14 +7255,14 @@
      "note": "",
      "id": "UC9qbjcabjhVlnyfkM2aKryw",
      "link": "@いいね幸運充電",
-     "subs": 218000,
+     "subs": 219000,
      "views": 2011856803,
      "videos": 1575,
      "published": "2023-12-25T05:44:02.401992Z",
      "thumb": "https://yt3.ggpht.com/f26Ge2VP3xLZDyv7Nd0NyfBT6okUgzAXgjfn1BgFMtucDyk_PYOsyvqp0b7_YjazHKgb8osQ=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-15",
-     "day": 0,
-     "week": 1000
+     "day": 1000,
+     "week": 2000
     },
     {
      "name": "ニート医師「井たくま」チャンネル",
@@ -7438,7 +7438,7 @@
      "id": "UCsbIJKJ35PRZdfgIaj4OGKQ",
      "link": "@gekiwaraidokkiri",
      "subs": 19500,
-     "views": 10561356,
+     "views": 10561327,
      "videos": 390,
      "published": "2025-10-23T06:18:57.751977Z",
      "thumb": "https://yt3.ggpht.com/FRehdIveWecn7bhcSMlL1BJTz7h3_g5bQ5SN7UwPgbpdJY5_6no6jgeb5NqvX8C-5Cg_4Yo-Jw=s88-c-k-c0x00ffffff-no-rj",
@@ -7747,7 +7747,7 @@
      "link": "@mynavinews-entame",
      "subs": 472000,
      "views": 1205741134,
-     "videos": 28021,
+     "videos": 28023,
      "published": "2014-11-04T11:43:29Z",
      "thumb": "https://yt3.ggpht.com/ytc/AIdro_k-V2PYMszgKvIZFdW2CN1SSs2v5yVo8WZn74VVJU3Lgg=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-18",
@@ -7773,13 +7773,13 @@
      "note": "",
      "id": "UCbIKMFvlFX2UA8fP9mbD4YA",
      "link": "@sekaihiroi-j1l",
-     "subs": 35900,
+     "subs": 36000,
      "views": 180146859,
      "videos": 119,
      "published": "2026-08-15T13:57:45.103051Z",
      "thumb": "https://yt3.ggpht.com/Bwcx6E6sIe6CJ8uH7d-5HhCGYCm4AkwcDdpD2FKgqpMRFEPSj6yNn8yVf_7QaM1ixsDXlmW2=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-18",
-     "day": 0,
+     "day": 100,
      "week": null
     },
     {
@@ -8375,13 +8375,13 @@
      "note": "",
      "id": "UCWjwu58y0MMymtfpEE-A-Lg",
      "link": "@スキマシネマ",
-     "subs": 67700,
+     "subs": 67800,
      "views": 339047811,
      "videos": 257,
      "published": "2025-10-25T11:33:07.002441Z",
      "thumb": "https://yt3.ggpht.com/D_ELCdsiNQlqzbiAkB98e_ubovJmU7wkqLYNajBgTnN6AZFlh6_kYHp2nk3uYJSOdUMyvxo-LQ=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-20",
-     "day": 0,
+     "day": 100,
      "week": null
     },
     {
@@ -9279,14 +9279,14 @@
      "note": "",
      "id": "UCrkrV8Wps44DJzHc11ilv5g",
      "link": "@comedian-carnival",
-     "subs": 29900,
+     "subs": 30000,
      "views": 74498288,
      "videos": 145,
      "published": "2026-05-16T07:34:27.777732Z",
      "thumb": "https://yt3.ggpht.com/B0B0FQL5Dq_wzVm0vbFGiAg8qyqscdtJ30rTkzR4nJEVbIjWR1k5KRC8U4lP74NhLjzEQPsUKQ=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-14",
-     "day": 0,
-     "week": 600
+     "day": 100,
+     "week": 700
     },
     {
      "name": "コットンシアター",
@@ -11737,13 +11737,13 @@
      "note": "",
      "id": "UCI7c6VsWWudslGsrVuyepFg",
      "link": "@mofumofutv",
-     "subs": 84400,
+     "subs": 84500,
      "views": 76408404,
      "videos": 818,
      "published": "2019-09-25T07:49:52Z",
      "thumb": "https://yt3.ggpht.com/sUc-m6tGuvmyBMHlotLWP-xm96s9R11nXfDWCTyIN8beVQNArJkFGNyOWUdSVcljosx3fl-wHw=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-20",
-     "day": 500,
+     "day": 600,
      "week": null
     },
     {
@@ -11793,13 +11793,13 @@
      "note": "",
      "id": "UCPEtnDR1FQfYQcVcaPh2_Kg",
      "link": "@hachu_coppepan",
-     "subs": 117000,
+     "subs": 118000,
      "views": 283747565,
      "videos": 544,
      "published": "2020-07-01T02:45:34.142337Z",
      "thumb": "https://yt3.ggpht.com/KWABpdmmXBCLNPsxTsVad8_025HVC6oKEX3vanKIMeSOgYG_P0XfjjdGeQ_Hs9uYo495LrSV=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-20",
-     "day": 0,
+     "day": 1000,
      "week": null
     },
     {
@@ -11906,7 +11906,7 @@
    "id": "vtuber",
    "name": "VTuber",
    "limit": 50,
-   "total": 131,
+   "total": 132,
    "rows": [
     {
      "name": "フブキCh。白上フブキ",
@@ -13061,14 +13061,14 @@
      "note": "",
      "id": "UCUP8TmlO7NNra88AMqGU_vQ",
      "link": "@koshimizutoru",
-     "subs": 396000,
+     "subs": 397000,
      "views": 122699592,
      "videos": 1170,
      "published": "2022-10-24T10:41:22.326124Z",
      "thumb": "https://yt3.ggpht.com/_NbxY0LXXt_9V71OMoUPaAOSWa9vrdXhxGlLewxfHh8sHTVN84me6ZKDql1CewrQR-vM1-WngEo=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-16",
-     "day": 0,
-     "week": 0
+     "day": 1000,
+     "week": 1000
     },
     {
      "name": "葉山舞鈴 / Ohayama Ch.",
@@ -13738,6 +13738,20 @@
      "videos": 44,
      "published": "2025-11-21T10:52:49.637432Z",
      "thumb": "https://yt3.ggpht.com/dxMQEMB62ckocL0m8hmYg32hQDC03r4GSxt1Rfn-LaTeKPrOWYx3h1FSpPNFKwhI14LfYAj_lw=s88-c-k-c0x00ffffff-no-rj",
+     "added": "2026-12-23",
+     "day": null,
+     "week": null
+    },
+    {
+     "name": "紡木こかげ",
+     "note": "",
+     "id": "UC-WX1CXssCtCtc2TNIRnJzg",
+     "link": "@kokage_tsumugi",
+     "subs": 465000,
+     "views": 113733359,
+     "videos": 1023,
+     "published": "2024-02-26T09:43:51.36885Z",
+     "thumb": "https://yt3.ggpht.com/k5cVF6C4_wfjYaf3iNU9ZfqTUZp6nwk_f4_Jid3VPIMJcjQj4Zll31sdE0J3yP1HEJoNtl0gyho=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-23",
      "day": null,
      "week": null
@@ -15226,7 +15240,7 @@
      "id": "UC3466FB7UUgbuKqi4Xq1rxg",
      "link": "@mamarin-rin",
      "subs": 14700,
-     "views": 4829739,
+     "views": 4829761,
      "videos": 602,
      "published": "2017-01-29T13:12:14Z",
      "thumb": "https://yt3.ggpht.com/ytc/AIdro_kg28EjZtRw-p12A7O3DtjIU13tFiFccCIO3pbxtna2Kw=s88-c-k-c0x00ffffff-no-rj",
@@ -15254,7 +15268,7 @@
      "id": "UCn1IswXiZ--Mi4Q38iIW5Ug",
      "link": "@622きなこ",
      "subs": 24300,
-     "views": 6977041,
+     "views": 6977120,
      "videos": 152,
      "published": "2013-03-06T18:41:09Z",
      "thumb": "https://yt3.ggpht.com/ytc/AIdro_mjE9TndqN6kLoIHXQDUYBQKm5HVDnzZmPr_uoaxQvEmA=s88-c-k-c0x00ffffff-no-rj",
@@ -15533,13 +15547,13 @@
      "note": "",
      "id": "UCIhRqPLErjm8gko1uj41DBw",
      "link": "@w-bt5uu-gyoutennohondana",
-     "subs": 30100,
+     "subs": 30200,
      "views": 185083965,
      "videos": 285,
      "published": "2023-12-14T02:11:21.245108Z",
      "thumb": "https://yt3.ggpht.com/ZvCtp-4IbYbYW9SI-Ts_miJVPqQbVCxjMNOQBTWgZt94dgg38U6HFdRsh9OyMF_aPH8BySZ65zk=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-18",
-     "day": 0,
+     "day": 100,
      "week": null
     },
     {
@@ -15673,13 +15687,13 @@
      "note": "",
      "id": "UCbIKMFvlFX2UA8fP9mbD4YA",
      "link": "@sekaihiroi-j1l",
-     "subs": 35900,
+     "subs": 36000,
      "views": 180146859,
      "videos": 119,
      "published": "2026-08-15T13:57:45.103051Z",
      "thumb": "https://yt3.ggpht.com/Bwcx6E6sIe6CJ8uH7d-5HhCGYCm4AkwcDdpD2FKgqpMRFEPSj6yNn8yVf_7QaM1ixsDXlmW2=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-21",
-     "day": 0,
+     "day": 100,
      "week": null
     },
     {
@@ -15807,14 +15821,14 @@
      "note": "",
      "id": "UC1QghEBeg9_UuwqhslMzaRw",
      "link": "@riiinodesu",
-     "subs": 80500,
+     "subs": 80600,
      "views": 51415699,
      "videos": 207,
      "published": "2021-09-30T08:47:54.105248Z",
      "thumb": "https://yt3.ggpht.com/iukCKIcggfoDeftzC4rH3Nx3VDd82d9IVcyflsbCqKCRgwq0obVCC1DP39shAJjlFUa3pm5oRA=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-14",
-     "day": 0,
-     "week": 300
+     "day": 100,
+     "week": 400
     },
     {
      "name": "nanakoななこ",
@@ -15891,14 +15905,14 @@
      "note": "",
      "id": "UCoWHZ2xLGTK0_5d077d6ePQ",
      "link": "@rorudoll",
-     "subs": 87300,
+     "subs": 87400,
      "views": 91069086,
      "videos": 350,
      "published": "2024-01-18T08:29:26.779321Z",
      "thumb": "https://yt3.ggpht.com/_n0OSNqIU95QvbWCb6m1yqycuYfWX7wzTWb9TEzQYb-exxOb7LSyu0eY3OEBCncFqbcWVGPV=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-14",
-     "day": 0,
-     "week": 10500
+     "day": 100,
+     "week": 10600
     },
     {
      "name": "鹿の間",
@@ -16003,14 +16017,14 @@
      "note": "",
      "id": "UCHCyUqlkueQY5E7AuGEC2Zg",
      "link": "@mystyle_beauty",
-     "subs": 154000,
+     "subs": 155000,
      "views": 378349121,
      "videos": 436,
      "published": "2026-01-23T08:58:53.510611Z",
      "thumb": "https://yt3.ggpht.com/Vx0O5HPlwbR7dF_SNAw2EYQ3J1IPhrATg-fYLbOASMtGLoa-zHkhenja0DD9CPN6V1GA8k_h12A=s88-c-k-c0x00ffffff-no-rj",
      "added": "2026-12-14",
-     "day": 0,
-     "week": 2000
+     "day": 1000,
+     "week": 3000
     },
     {
      "name": "うゆ໒꒱",
@@ -28559,7 +28573,7 @@
    ],
    [
     "2026-12-23",
-    27500
+    27600
    ]
   ],
   "UCdU0lALBi35E1vqwpbZrzSw": [
@@ -32239,7 +32253,7 @@
    ],
    [
     "2026-12-23",
-    34400
+    34500
    ]
   ],
   "UCTiSbJKFOofl7HmtruT-tOQ": [
@@ -37677,7 +37691,7 @@
    ],
    [
     "2026-12-23",
-    29900
+    30000
    ]
   ],
   "UCyOJdwv5CrDMTSzGC71DaVA": [
@@ -39903,7 +39917,7 @@
    ],
    [
     "2026-12-23",
-    80500
+    80600
    ]
   ],
   "UC3swo6utVXOSYwxazwoKWBQ": [
@@ -40155,7 +40169,7 @@
    ],
    [
     "2026-12-23",
-    87300
+    87400
    ]
   ],
   "UCtsQTNOGOGGTmsa5Mc-9evA": [
@@ -40491,7 +40505,7 @@
    ],
    [
     "2026-12-23",
-    154000
+    155000
    ]
   ],
   "UCt3vgXzzVsF3H4D3VWKtDOg": [
@@ -45741,7 +45755,7 @@
    ],
    [
     "2026-12-23",
-    986000
+    987000
    ]
   ],
   "UCy5A4S8tY0pxvzRhYrxodwg": [
@@ -50965,7 +50979,7 @@
    ],
    [
     "2026-12-23",
-    218000
+    219000
    ]
   ],
   "UCNwYXdErcxDUZtMxe6e9iNg": [
@@ -54307,7 +54321,7 @@
    ],
    [
     "2026-12-23",
-    396000
+    397000
    ]
   ],
   "UCuEzOCYFJrPpef8OM_UWeXg": [
@@ -59679,7 +59693,7 @@
    ],
    [
     "2026-12-23",
-    35900
+    36000
    ]
   ],
   "UCeygsHtuIIszVDGAJCNKwbQ": [
@@ -59731,7 +59745,7 @@
    ],
    [
     "2026-12-23",
-    30100
+    30200
    ]
   ],
   "UC5CwaMl1eIgY8h02uZw7u8A": [
@@ -61989,7 +62003,7 @@
    ],
    [
     "2026-12-23",
-    67700
+    67800
    ]
   ],
   "UCjW3bz1LXwlIiEVf04339YQ": [
@@ -62115,7 +62129,7 @@
    ],
    [
     "2026-12-23",
-    84400
+    84500
    ]
   ],
   "UC1xFkkJgjzVUm9oZIHQ10yQ": [
@@ -62313,7 +62327,7 @@
    ],
    [
     "2026-12-23",
-    117000
+    118000
    ]
   ],
   "UCR2242gJ23KCtXU3yEZeh2A": [
@@ -63696,12 +63710,6 @@
     54500
    ]
   ],
-  "UC2dFb45xH-00kvSHggAWtDQ": [
-   [
-    "2026-12-23",
-    13200
-   ]
-  ],
   "UCKx9GVaFv7z2bEYbQU76hFg": [
    [
     "2026-12-23",
@@ -63718,6 +63726,24 @@
    [
     "2026-12-23",
     195000
+   ]
+  ],
+  "UC_VJhHxt8iovidemoPdozfQ": [
+   [
+    "2026-12-23",
+    41500
+   ]
+  ],
+  "UCExpnkjd7hxZKOfiB2XbAJw": [
+   [
+    "2026-12-23",
+    414000
+   ]
+  ],
+  "UC-WX1CXssCtCtc2TNIRnJzg": [
+   [
+    "2026-12-23",
+    465000
    ]
   ]
  }

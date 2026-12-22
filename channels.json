@@ -2355,22 +2355,6 @@
    "added": "2026-12-23"
   },
   {
-   "name": "げロりン",
-   "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
-   "auto": true,
-   "added": "2026-12-23"
-  },
-  {
-   "name": "ウラロジゲームカンパニー【公式】",
-   "note": "",
-   "id": "UCKx9GVaFv7z2bEYbQU76hFg",
-   "handle": "@urarojigame_official",
-   "auto": true,
-   "added": "2026-12-23"
-  },
-  {
    "name": "机上論者かねこ",
    "note": "",
    "id": "UCN23GrkNinNMul8a-GcFxWg",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC79849JZ6Up4hMgQbZnU3nA",
    "handle": "@sasatikk",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ななし",
+   "note": "",
+   "id": "UC_VJhHxt8iovidemoPdozfQ",
+   "handle": "@ななし_ch",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ブロスタ公式",
+   "note": "",
+   "id": "UCExpnkjd7hxZKOfiB2XbAJw",
+   "handle": "@brawlstarsjapan",
    "auto": true,
    "added": "2026-12-23"
   }
@@ -7799,6 +7799,14 @@
    "note": "",
    "id": "UCKx9GVaFv7z2bEYbQU76hFg",
    "handle": "@urarojigame_official",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "紡木こかげ",
+   "note": "",
+   "id": "UC-WX1CXssCtCtc2TNIRnJzg",
+   "handle": "@kokage_tsumugi",
    "auto": true,
    "added": "2026-12-23"
   }
