@@ -2155,26 +2155,10 @@
    "added": "2026-12-22"
   },
   {
-   "name": "栗御飯の森 -ゲーム実況ちゃんねる-",
-   "note": "",
-   "id": "UCq8vL9OwIjXGbKsvSeJFwuw",
-   "handle": "@kurigohangar1005",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "とある@ポケモン実況",
    "note": "",
    "id": "UCcjGc2OWHahO-oovwrPgKxw",
    "handle": "@toaruyukkuri",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "永久師範代しんすけのゲーム実況塾。（しんすけのゲーム実況。）",
-   "note": "",
-   "id": "UC0S0AcruZBevw_vwSQklkGw",
-   "handle": "@eikyu-shihandai",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2207,14 +2191,6 @@
    "note": "",
    "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
    "handle": "@kiriyagames",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "K3.",
-   "note": "",
-   "id": "UCbYfRwFlqe3WAyZsA57MFOg",
-   "handle": "@k33333ch",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2347,14 +2323,6 @@
    "added": "2026-12-23"
   },
   {
-   "name": "サボテンゆっくり実況",
-   "note": "",
-   "id": "UCXx6HPR0bB6cRFwcDmOkUBg",
-   "handle": "@サボテンゆっくり実況",
-   "auto": true,
-   "added": "2026-12-23"
-  },
-  {
    "name": "まいゆず。ゲームズ",
    "note": "",
    "id": "UCR0gZttAIJIV_KkpiSeidGw",
@@ -2371,18 +2339,50 @@
    "added": "2026-12-23"
   },
   {
-   "name": "SHIZUKU GAMES",
-   "note": "",
-   "id": "UChLgL9wdkFz_uP5HMdTLB6g",
-   "handle": "@shizuku-ichu",
-   "auto": true,
-   "added": "2026-12-23"
-  },
-  {
    "name": "七つの大罪 光と闇の交戦 : グラクロ",
    "note": "",
    "id": "UColPXjQjjdrTUXSizIDwcrA",
    "handle": "@七つの大罪光と闇の交戦グラ",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "みるとん",
+   "note": "",
+   "id": "UCphtG5pSC98I03d4fC1KT0A",
+   "handle": "@miruton213",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ウラロジゲームカンパニー【公式】",
+   "note": "",
+   "id": "UCKx9GVaFv7z2bEYbQU76hFg",
+   "handle": "@urarojigame_official",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "机上論者かねこ",
+   "note": "",
+   "id": "UCN23GrkNinNMul8a-GcFxWg",
+   "handle": "@kijoron_kaneko",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "sasatikk",
+   "note": "",
+   "id": "UC79849JZ6Up4hMgQbZnU3nA",
+   "handle": "@sasatikk",
    "auto": true,
    "added": "2026-12-23"
   }
@@ -7791,6 +7791,14 @@
    "note": "",
    "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
    "handle": "@hakosbaelz",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ウラロジゲームカンパニー【公式】",
+   "note": "",
+   "id": "UCKx9GVaFv7z2bEYbQU76hFg",
+   "handle": "@urarojigame_official",
    "auto": true,
    "added": "2026-12-23"
   }
