@@ -4939,6 +4939,14 @@
    "handle": "@シネマこばこ",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "ウジュアンドルーム",
+   "note": "",
+   "id": "UCAr8SMbgpRTK2fsRPmtCwOg",
+   "handle": "@space_n_room",
+   "auto": true,
+   "added": "2026-12-22"
   }
  ],
  "comedy": [
@@ -5691,6 +5699,14 @@
    "note": "",
    "id": "UCQeAiNSyvhKGlADqDyE3rVA",
    "handle": "@ブーブーカー",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "タクマノコメディ(仮)",
+   "note": "",
+   "id": "UCjA-zQMGl5U4c54k_YNcI1g",
+   "handle": "@takuma_comedy",
    "auto": true,
    "added": "2026-12-22"
   }
