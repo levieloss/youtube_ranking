@@ -2043,26 +2043,10 @@
    "added": "2026-12-22"
   },
   {
-   "name": "ぷーの実況がむしゃらスプラトゥーン",
-   "note": "",
-   "id": "UCDi4920WpT0_RS_ytw5neqA",
-   "handle": "@pooohsplatoon",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "最高のスプラクリップス",
    "note": "",
    "id": "UCYG5lZItXGbqg678bXeupEQ",
    "handle": "@3150splaclips",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "だるま　スプラトゥーン3　トライストリンガー",
-   "note": "",
-   "id": "UCiVqNEARiZ7WLAtrqk8lkfg",
-   "handle": "@daruma_splatoon",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2099,26 +2083,10 @@
    "added": "2026-12-22"
   },
   {
-   "name": "タクトの進化するゲーム実況",
-   "note": "",
-   "id": "UCwXbSqjcjxhW-qDZL5H0pJg",
-   "handle": "@takutosinka",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "Tatu#",
    "note": "",
    "id": "UCim5InJaSd4Rve5nRRVFFcw",
    "handle": "@tatu777",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "まんじゅうもみじ【フォートナイト】",
-   "note": "",
-   "id": "UCKpK5Bvlu1t_OL_TB1B2kcg",
-   "handle": "@まんじゅうもみじ-mjmj",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2163,42 +2131,10 @@
    "added": "2026-12-22"
   },
   {
-   "name": "hosi game実況チャンネル",
-   "note": "",
-   "id": "UCSo66GTrdxRrESLBzYDrGyw",
-   "handle": "@hosi_game",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "まーぼー【モンハン実況】",
-   "note": "",
-   "id": "UCVB6ZFTljTkS_wWoI3MeRyA",
-   "handle": "@marboodesu",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "Yukkuri Miko",
-   "note": "",
-   "id": "UCrVzMe16mnCWZB8dWqFf9Iw",
-   "handle": "@yukkurimiko469",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "【公式】モンスターハンターアウトランダーズ",
    "note": "",
    "id": "UCsZ7fNODOp5ZtO3ymb9UV0A",
    "handle": "@mho_japan",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "あずりて",
-   "note": "",
-   "id": "UCNn-E4lxYNhONXrr6Ab3NlQ",
-   "handle": "@azurite_sns",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2227,26 +2163,10 @@
    "added": "2026-12-22"
   },
   {
-   "name": "ハイサイのゲーム実況",
-   "note": "",
-   "id": "UCrq5Hcn6IiKqvyb8vTr0sbA",
-   "handle": "@ハイサイのゲーム実況",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "とある@ポケモン実況",
    "note": "",
    "id": "UCcjGc2OWHahO-oovwrPgKxw",
    "handle": "@toaruyukkuri",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "妖怪ウォッチシリーズ 実況・プレイチャンネル",
-   "note": "",
-   "id": "UCNJxHroe0KuK1ebaDzjY0tw",
-   "handle": "@youkaiwatch2",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2287,14 +2207,6 @@
    "note": "",
    "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
    "handle": "@kiriyagames",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "ノノムラ猫の考えるゲーム配信",
-   "note": "",
-   "id": "UC4KXxp8JMm-NtfMXG-wbvdw",
-   "handle": "@nonomura_neko",
    "auto": true,
    "added": "2026-12-22"
   },
@@ -2385,6 +2297,94 @@
    "handle": "@shade_dorediadot",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "マキマキゲームズ【マイクラ実況】",
+   "note": "",
+   "id": "UC5KEIOh1rlmVnVJBUW_u3Xw",
+   "handle": "@makimaki_games",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "せぶーん/dgsseven",
+   "note": "",
+   "id": "UC7NmQtOSKrHvthC3fRKw0hg",
+   "handle": "@dgsseven",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "True【マイクラ】",
+   "note": "",
+   "id": "UCT4UYgOwt5zfqE1UO3nTxAA",
+   "handle": "@true_043",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "はるとさん",
+   "note": "",
+   "id": "UCvshrgHIXPXZj_teLOf3uOQ",
+   "handle": "@はるとさん",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "カスタードゲーム実況　Custard Games",
+   "note": "",
+   "id": "UCKBMaN38UeqTP30qnOnX_Wg",
+   "handle": "@custardgames",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "らんちゃんねる",
+   "note": "",
+   "id": "UCeBBZ6p7owpOoDhdLpnoXmQ",
+   "handle": "@ranchan-ranchannel",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ドライトのゲーム実況ちゃんねるン.",
+   "note": "",
+   "id": "UCxqhKDaN7o1-Tm2_iDeYpFQ",
+   "handle": "@dolightmishiyugames",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "サボテンゆっくり実況",
+   "note": "",
+   "id": "UCXx6HPR0bB6cRFwcDmOkUBg",
+   "handle": "@サボテンゆっくり実況",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "まいゆず。ゲームズ",
+   "note": "",
+   "id": "UCR0gZttAIJIV_KkpiSeidGw",
+   "handle": "@maiyuzugames",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "にと",
+   "note": "",
+   "id": "UCFxo023wmsr4Jp43YihCoRQ",
+   "handle": "@nito_279",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "SHIZUKU GAMES",
+   "note": "",
+   "id": "UChLgL9wdkFz_uP5HMdTLB6g",
+   "handle": "@shizuku-ichu",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "fight": [
@@ -4947,6 +4947,14 @@
    "handle": "@space_n_room",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "ドッキリ姉妹",
+   "note": "",
+   "id": "UCMJE1C6puqbK6EFBYL5mGFQ",
+   "handle": "@dokkirisisters",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "comedy": [
@@ -5709,6 +5717,62 @@
    "handle": "@takuma_comedy",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "私立パラの丸高校",
+   "note": "",
+   "id": "UC438NzuH3byhVc9KSXKc8ZA",
+   "handle": "@parako",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "エレガント人生チャンネル",
+   "note": "",
+   "id": "UCrBouOg0-MrisG69ew1Lt7g",
+   "handle": "@elegantjinsei",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "かが屋のオフィシャルコントch  かが屋文庫",
+   "note": "",
+   "id": "UCbJFVj5Zp7NVzOxAj75F7GQ",
+   "handle": "@kagayabunko",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "【公式】渋谷よしもと漫才劇場・神保町よしもと漫才劇場YouTubeチャンネル",
+   "note": "",
+   "id": "UCB1hPXm83fHgwZuZiRSNDDw",
+   "handle": "@jimbocho_mngk",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ネクストサウナ",
+   "note": "",
+   "id": "UCJPpXYcqgcuzbd9AsWSeXbA",
+   "handle": "@nextsauna",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "むにょるのアニメ【コントアニメ】",
+   "note": "",
+   "id": "UCTiNFobxfeirMGivJ9pXh-g",
+   "handle": "@munyorunoanime",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "サバねこまん_声真似コント",
+   "note": "",
+   "id": "UCItrFVO-gFWbppS6DcdV5cg",
+   "handle": "@sabanekoman",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "pet": [
@@ -6679,6 +6743,14 @@
    "handle": "@1minmiracle",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "犬と猫の親バカ日記　ハスキー&トイプー&スコティッシュ",
+   "note": "",
+   "id": "UCDrLRJgdu05HtV8JLQVhx3w",
+   "handle": "@oyabaka",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "vtuber": [
@@ -7673,6 +7745,54 @@
    "handle": "@vfilm_youtube",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "Kobo Kanaeru Ch. hololive",
+   "note": "",
+   "id": "UCjLEmnpCNeisMxy134KPwWw",
+   "handle": "@kobokanaeru",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ホロライブshorts速報",
+   "note": "",
+   "id": "UCgbG_H5XCCX_cmXpVhAi-IA",
+   "handle": "@ホロライブshorts速報",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Luna Ch. 姫森ルーナ",
+   "note": "",
+   "id": "UCa9Y57gfeY0Zro_noHRVrnw",
+   "handle": "@himemoriluna",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "アキロゼCh。Vtuber/ホロライブ所属",
+   "note": "",
+   "id": "UCFTLzh12_nrtzqBPsTCqenA",
+   "handle": "@akirosenthal",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ホロライブの雑学",
+   "note": "",
+   "id": "UCENKi7kXbWH5bAJqecOEIYw",
+   "handle": "@holo_0_0",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Hakos Baelz Ch. hololive",
+   "note": "",
+   "id": "UCgmPnx-EEeOrZSg5Tiw7ZRQ",
+   "handle": "@hakosbaelz",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "cook": [
@@ -8811,6 +8931,14 @@
    "handle": "@susurutv",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "KaoruTV",
+   "note": "",
+   "id": "UCRrXCfxt0PnTm8xhMRUH1fA",
+   "handle": "@kaorutv819",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "beauty": [
@@ -9397,6 +9525,14 @@
    "handle": "@millemillechannel",
    "auto": true,
    "added": "2026-12-21"
+  },
+  {
+   "name": "あいす🍨🎀プチプラガーリーメイク",
+   "note": "",
+   "id": "UCOX3Sixjf-WlCZqtZhLcxMw",
+   "handle": "@o_bury",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "fashion": [
@@ -10151,6 +10287,22 @@
    "handle": "@オドロキノセカイ",
    "auto": true,
    "added": "2026-12-21"
+  },
+  {
+   "name": "una",
+   "note": "",
+   "id": "UCU6yrTAEW-GPv7VsK6MvCcw",
+   "handle": "@ufnqa",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ももち Momochi / 牛江桃子",
+   "note": "",
+   "id": "UCWsQgHwnTXEzHRlPsQcvaYg",
+   "handle": "@momochi661",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ],
  "fitness": [
@@ -10681,6 +10833,86 @@
    "handle": "@pilatesk",
    "auto": true,
    "added": "2026-12-21"
+  },
+  {
+   "name": "Miyako's Channel",
+   "note": "",
+   "id": "UCoRqzoPae4aTFFF-eZwFbSg",
+   "handle": "@miyakoschannel",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "まーちん | 10kg痩せて10年リバウンドなし",
+   "note": "",
+   "id": "UCPxB545TApCw2bLUq0r1F7A",
+   "handle": "@marchin_diet",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "はにぃ🫧簡単だけどめっちゃ効く宅トレ",
+   "note": "",
+   "id": "UCTsRVfWFaOtZl4V_FFH3BaQ",
+   "handle": "@hanii_diet",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "MUCCI - ゆる家トレ女子",
+   "note": "",
+   "id": "UC9qJrSiPIHFxQNgvKF_eXTQ",
+   "handle": "@mucci7828",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ダン | 働く男の家トレコーチ",
+   "note": "",
+   "id": "UCn5syObw1Z0o2ukWtcY9PPA",
+   "handle": "@dan_home_training",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "SHOTA元消防士が教える宅トレ術",
+   "note": "",
+   "id": "UCE4LDYJiDoHNd2A3lAdxC3w",
+   "handle": "@時短トレダイエット",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "林慧亮 / uFit代表",
+   "note": "",
+   "id": "UCk769Z_Mwz_TYiHLmgA247g",
+   "handle": "@hayashikeisuke",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "トレぴな【脱ムチコ】",
+   "note": "",
+   "id": "UCSZZl1jaQ3Z3Or2yzohWKoA",
+   "handle": "@トレぴな脱ムチコ",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ボス1日1分トレーニング",
+   "note": "",
+   "id": "UC5T5_XRCx8OFSPGu4s54szA",
+   "handle": "@boss.tadashi",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "みおGYM",
+   "note": "",
+   "id": "UC2GD7Ahc2jQn4GBaOUYrdhg",
+   "handle": "@miogym5552",
+   "auto": true,
+   "added": "2026-12-23"
   }
  ]
 }
