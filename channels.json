@@ -2075,14 +2075,6 @@
    "added": "2026-12-22"
   },
   {
-   "name": "あうあう【スプラ解説・あるある】",
-   "note": "",
-   "id": "UCaRXNAXc7glMYj6K9ma_8nA",
-   "handle": "@splkaiwai",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "あふろ / ゲーム実況",
    "note": "",
    "id": "UCFyTRFEClzu_VQkdd5wP0Ew",
@@ -2267,22 +2259,6 @@
    "added": "2026-12-22"
   },
   {
-   "name": "【NGS公認】吾輩さんのゲーム実況",
-   "note": "",
-   "id": "UC3ibFaWPUIs7gqtOIO_EI-g",
-   "handle": "@wagahai_ngs",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
-   "name": "ウマヅラのゲーム実況",
-   "note": "",
-   "id": "UC7gXbKUVrJtu-WmzX-oFHDQ",
-   "handle": "@umaduragame",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "なみすけ / ただのゲーム実況者",
    "note": "",
    "id": "UCRffgiL5hnMIFMtbTUn_2dg",
@@ -2383,6 +2359,30 @@
    "note": "",
    "id": "UCr2gqVat8J-h9_nALvR4r-w",
    "handle": "@line4768",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "ギルくん",
+   "note": "",
+   "id": "UCw_5JxFEeih3-pEzcE86dRQ",
+   "handle": "@giruru",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "ピンポイント団",
+   "note": "",
+   "id": "UC_hsphnT_QAt5V2tnKFTk1w",
+   "handle": "@pinpointdan",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "しぇいどch",
+   "note": "",
+   "id": "UC9SNhQ9dCGvs3QCtxp_pHpg",
+   "handle": "@shade_dorediadot",
    "auto": true,
    "added": "2026-12-22"
   }
@@ -4929,6 +4929,14 @@
    "note": "",
    "id": "UCHKQgD-p374eXdPqLrWrAmA",
    "handle": "@kドルキャッチ",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "シネマこばこ",
+   "note": "",
+   "id": "UCVWoeWU-YDWFGJD3u7Ef3zg",
+   "handle": "@シネマこばこ",
    "auto": true,
    "added": "2026-12-22"
   }
