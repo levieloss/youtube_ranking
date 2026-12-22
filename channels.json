@@ -4923,6 +4923,14 @@
    "handle": "@ただいま上映中",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "Kドルキャッチ",
+   "note": "",
+   "id": "UCHKQgD-p374eXdPqLrWrAmA",
+   "handle": "@kドルキャッチ",
+   "auto": true,
+   "added": "2026-12-22"
   }
  ],
  "comedy": [
@@ -8769,6 +8777,14 @@
    "note": "",
    "id": "UCFGbDVRF-uj65PuJV0dKyvg",
    "handle": "@miracale",
+   "auto": true,
+   "added": "2026-12-22"
+  },
+  {
+   "name": "SUSURU TV.",
+   "note": "",
+   "id": "UCXcjvt8cOfwtcqaMeE7-hqA",
+   "handle": "@susurutv",
    "auto": true,
    "added": "2026-12-22"
   }
