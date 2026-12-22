@@ -4915,6 +4915,14 @@
    "handle": "@読み上げくん",
    "auto": true,
    "added": "2026-12-22"
+  },
+  {
+   "name": "ただいま上映中",
+   "note": "",
+   "id": "UCbszGgBrmMlhUnvDU1Fetyg",
+   "handle": "@ただいま上映中",
+   "auto": true,
+   "added": "2026-12-22"
   }
  ],
  "comedy": [
