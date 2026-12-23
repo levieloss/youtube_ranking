@@ -2299,22 +2299,6 @@
    "added": "2026-12-24"
   },
   {
-   "name": "なおななおのゆっくり実況",
-   "note": "",
-   "id": "UCKgInpQ201qEnr8OJPv0Usw",
-   "handle": "@nao.jk_poke",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
-   "name": "トシユキとミオリンのポケモン実況",
-   "note": "",
-   "id": "UCso4meN8X7AEuzxSjxcVy-w",
-   "handle": "@tosiyukimiorin",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
    "name": "みるく",
    "note": "",
    "id": "UCZigSTgoZL52vS_aOcYvBTQ",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC4P4JT4hzMJkqMdEV0ZB8Tw",
    "handle": "@moco_chan",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "hololive Dreams ホロライブドリームス",
+   "note": "",
+   "id": "UCawGfU44CZxd2ZVf_VGijbA",
+   "handle": "@hololivedreams",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "たのさばさん【ゲーム解説】",
+   "note": "",
+   "id": "UCnEzslBi-tJAtqSakZpNKOA",
+   "handle": "@tnsva_game",
    "auto": true,
    "added": "2026-12-24"
   }
@@ -5019,6 +5019,14 @@
    "handle": "@tv-anta",
    "auto": true,
    "added": "2026-12-24"
+  },
+  {
+   "name": "ホラーショート",
+   "note": "",
+   "id": "UCoF6jB7Wfu7GvMrqPTptZ-Q",
+   "handle": "@ten______say",
+   "auto": true,
+   "added": "2026-12-24"
   }
  ],
  "comedy": [
@@ -5867,6 +5875,14 @@
    "note": "",
    "id": "UCPOuz5bBM6Ho6iFRDTRiVDQ",
    "handle": "@バレーボールと芸人さとゆり",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "すずしょうと",
+   "note": "",
+   "id": "UCQl75_ZOEV_pu6kzspZ-Bug",
+   "handle": "@suzushoto",
    "auto": true,
    "added": "2026-12-24"
   }
