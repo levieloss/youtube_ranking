@@ -2315,14 +2315,6 @@
    "added": "2026-12-23"
   },
   {
-   "name": "にと",
-   "note": "",
-   "id": "UCFxo023wmsr4Jp43YihCoRQ",
-   "handle": "@nito_279",
-   "auto": true,
-   "added": "2026-12-23"
-  },
-  {
    "name": "七つの大罪 光と闇の交戦 : グラクロ",
    "note": "",
    "id": "UColPXjQjjdrTUXSizIDwcrA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCpiTZN46NnQ772HCR8Q0rDA",
    "handle": "@ikaboze",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "長田ザク",
+   "note": "",
+   "id": "UCaO1sV1AnFTW6CGxvU0gefw",
+   "handle": "@ngt_zaku",
    "auto": true,
    "added": "2026-12-23"
   }
