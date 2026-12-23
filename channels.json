@@ -2259,14 +2259,6 @@
    "added": "2026-12-24"
   },
   {
-   "name": "ギダモチの実況",
-   "note": "",
-   "id": "UC4SF5g13GelXS9QzqAKAUNA",
-   "handle": "@gidamochi",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
    "name": "rasia(スピアーの人)",
    "note": "",
    "id": "UCYwip-nrQLJvauKgh6nEaHA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCdMGYXL38w6htx6Yf9YJa-w",
    "handle": "@pj_sekai_colorfulstage",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "リグゼ",
+   "note": "",
+   "id": "UCMy0TMPtsFW4gbnQrfQ76Tw",
+   "handle": "@rigze0925",
    "auto": true,
    "added": "2026-12-24"
   }
@@ -9123,6 +9123,14 @@
    "handle": "@妻の爪楊枝",
    "auto": true,
    "added": "2026-12-23"
+  },
+  {
+   "name": "ミギハナニコガネムシ",
+   "note": "",
+   "id": "UCLVD7WqiL9goY4PlD_ryaRg",
+   "handle": "@migi-koga",
+   "auto": true,
+   "added": "2026-12-24"
   }
  ],
  "beauty": [
