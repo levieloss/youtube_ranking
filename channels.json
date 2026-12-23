@@ -2163,14 +2163,6 @@
    "added": "2026-12-22"
   },
   {
-   "name": "キリヤのゲーム実況ch",
-   "note": "",
-   "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
-   "handle": "@kiriyagames",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "KAMIto神クリップ【公認】",
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCmGy9sXv0bVtzqFh9Zjtmqw",
    "handle": "@92dbl",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Meiy",
+   "note": "",
+   "id": "UChCNhElsbiR2rIydrvSP-sw",
+   "handle": "@meiyzz",
    "auto": true,
    "added": "2026-12-23"
   }
