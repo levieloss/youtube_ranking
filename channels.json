@@ -2379,10 +2379,10 @@
    "added": "2026-12-23"
   },
   {
-   "name": "岩下ヨウスケドチコーン",
+   "name": "92",
    "note": "",
-   "id": "UC6dtMIRnUZDioDrTtEku9CQ",
-   "handle": "@yosuke_iwashita",
+   "id": "UCmGy9sXv0bVtzqFh9Zjtmqw",
+   "handle": "@92dbl",
    "auto": true,
    "added": "2026-12-23"
   }
@@ -5795,6 +5795,14 @@
    "note": "",
    "id": "UChbCIpjv_QIjo7nOISE1g4g",
    "handle": "@kacho_dao",
+   "auto": true,
+   "added": "2026-12-23"
+  },
+  {
+   "name": "ニュースタジオ",
+   "note": "",
+   "id": "UCywN7MOnzj-86mjwMX0VHKw",
+   "handle": "@nwstdo",
    "auto": true,
    "added": "2026-12-23"
   }
