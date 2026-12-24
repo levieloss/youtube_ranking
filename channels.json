@@ -3345,6 +3345,14 @@
    "handle": "@yusaku_sports",
    "auto": true,
    "added": "2026-12-24"
+  },
+  {
+   "name": "Fight Lab",
+   "note": "",
+   "id": "UCiO8RGdLG31EmTJVbIH2LPg",
+   "handle": "@fightlab-w5f",
+   "auto": true,
+   "added": "2026-12-24"
   }
  ],
  "ent": [
@@ -5931,6 +5939,14 @@
    "note": "",
    "id": "UCQl75_ZOEV_pu6kzspZ-Bug",
    "handle": "@suzushoto",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "あやしいでっかいじゃがいも",
+   "note": "",
+   "id": "UCpOZm0-hxj55ySU4jKCpxXQ",
+   "handle": "@あやしいでっかいじゃがいも",
    "auto": true,
    "added": "2026-12-24"
   }
