@@ -2323,22 +2323,6 @@
    "added": "2026-12-24"
   },
   {
-   "name": "マサの『変な縛りゲーム実況ch』",
-   "note": "",
-   "id": "UCZpP0UTNYyY7Swh7klqBohg",
-   "handle": "@masa1225kami",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
-   "name": "もこちゃんのゲーム実況ちゃんねる",
-   "note": "",
-   "id": "UC4P4JT4hzMJkqMdEV0ZB8Tw",
-   "handle": "@moco_chan",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
    "name": "hololive Dreams ホロライブドリームス",
    "note": "",
    "id": "UCawGfU44CZxd2ZVf_VGijbA",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCbYfRwFlqe3WAyZsA57MFOg",
    "handle": "@k33333ch",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "賑やかしく",
+   "note": "",
+   "id": "UClLauCVnBzIv2oqItc5NZeA",
+   "handle": "@nigiyak44q",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2026-12-24"
   }
@@ -8039,6 +8039,14 @@
    "note": "",
    "id": "UC_G6WXPqyBQ3xRiR3YLUZng",
    "handle": "@pandakurippu",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "賑やかしく",
+   "note": "",
+   "id": "UClLauCVnBzIv2oqItc5NZeA",
+   "handle": "@nigiyak44q",
    "auto": true,
    "added": "2026-12-24"
   }
