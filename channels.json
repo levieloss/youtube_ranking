@@ -5083,6 +5083,38 @@
    "handle": "@iroirona_jinsei",
    "auto": true,
    "added": "2026-12-24"
+  },
+  {
+   "name": "昭和ノスタルジックch",
+   "note": "",
+   "id": "UCp87JepyumtBmUhfC8q2Cxw",
+   "handle": "@ノスタルジックch-t2r",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "世界をのぞき見!",
+   "note": "",
+   "id": "UCbP08HY2gO6vx9-DmLtIXWQ",
+   "handle": "@world_nozokimi",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "日刊泥ママストーリーランド",
+   "note": "",
+   "id": "UCcbQSyMS7YvkYBw5oqWxWgg",
+   "handle": "@ch-ux1jn",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "1分話",
+   "note": "",
+   "id": "UCyl18fx4S3CAC-ZOsO3xNBA",
+   "handle": "@1分話",
+   "auto": true,
+   "added": "2026-12-25"
   }
  ],
  "comedy": [
@@ -6967,6 +6999,22 @@
    "handle": "@やけっぱちcomedy",
    "auto": true,
    "added": "2026-12-24"
+  },
+  {
+   "name": "ショットワンコ",
+   "note": "",
+   "id": "UCyDcFLQ3qM8VzbLXrcbNwcQ",
+   "handle": "@ショットワンコ",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "HONOKA channel",
+   "note": "",
+   "id": "UCJ8EUD-Hf7UzatA4cE93r8Q",
+   "handle": "@honokachannel-d4f",
+   "auto": true,
+   "added": "2026-12-25"
   }
  ],
  "vtuber": [
@@ -9211,6 +9259,14 @@
    "handle": "@migi-koga",
    "auto": true,
    "added": "2026-12-24"
+  },
+  {
+   "name": "月夜の世界史",
+   "note": "",
+   "id": "UC2MqxhxsI5HGBu_NvztIpAA",
+   "handle": "@月夜の世界史",
+   "auto": true,
+   "added": "2026-12-25"
   }
  ],
  "beauty": [
