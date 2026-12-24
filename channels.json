@@ -2291,14 +2291,6 @@
    "added": "2026-12-24"
   },
   {
-   "name": "みるく",
-   "note": "",
-   "id": "UCZigSTgoZL52vS_aOcYvBTQ",
-   "handle": "@milk_eevee",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
    "name": "ケビンのポケモン部屋",
    "note": "",
    "id": "UCR5z7d1GPTbWo2StWXiu8qA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-24"
+  },
+  {
+   "name": "K3.",
+   "note": "",
+   "id": "UCbYfRwFlqe3WAyZsA57MFOg",
+   "handle": "@k33333ch",
    "auto": true,
    "added": "2026-12-24"
   }
@@ -7985,6 +7985,14 @@
    "handle": "@asumi_sena",
    "auto": true,
    "added": "2026-12-23"
+  },
+  {
+   "name": "ぱんだくりっぷ",
+   "note": "",
+   "id": "UC_G6WXPqyBQ3xRiR3YLUZng",
+   "handle": "@pandakurippu",
+   "auto": true,
+   "added": "2026-12-24"
   }
  ],
  "cook": [
