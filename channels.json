@@ -1931,14 +1931,6 @@
    "added": "2026-12-25"
   },
   {
-   "name": "緑のずんだもch-スプラきほんの「き」-",
-   "note": "",
-   "id": "UCyY_L3ZItXIGIfcZ8TG-XeQ",
-   "handle": "@ch--7046",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
    "name": "最高のスプラクリップス",
    "note": "",
    "id": "UCYG5lZItXGbqg678bXeupEQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC9-yZkJfxtg6WNCX5mUQb0w",
    "handle": "@nogoro_dq",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "ホロライブ日記",
+   "note": "",
+   "id": "UCb0ihakUzdX9YgjVeVmlU5A",
+   "handle": "@ホロライブ日記",
    "auto": true,
    "added": "2026-12-25"
   }
@@ -8111,6 +8111,14 @@
    "note": "",
    "id": "UCD-miitqNY3nyukJ4Fnf4_A",
    "handle": "@tsukinomito",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "ホロライブ日記",
+   "note": "",
+   "id": "UCb0ihakUzdX9YgjVeVmlU5A",
+   "handle": "@ホロライブ日記",
    "auto": true,
    "added": "2026-12-25"
   }
