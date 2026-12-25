@@ -5179,6 +5179,14 @@
    "handle": "@dokkirikazoku",
    "auto": true,
    "added": "2026-12-26"
+  },
+  {
+   "name": "【翻訳】世界の視点から",
+   "note": "",
+   "id": "UC45DbzPhUKlwbhtcUpra0yA",
+   "handle": "@global_honyaku",
+   "auto": true,
+   "added": "2026-12-26"
   }
  ],
  "comedy": [
@@ -6053,6 +6061,14 @@
    "handle": "@ここタッチ運気爆伸び",
    "auto": true,
    "added": "2026-12-25"
+  },
+  {
+   "name": "バズるワールド",
+   "note": "",
+   "id": "UC2TQFI_BmNtVBNRkZWlG-KQ",
+   "handle": "@buzzworld_jp",
+   "auto": true,
+   "added": "2026-12-26"
   }
  ],
  "pet": [
@@ -7093,6 +7109,14 @@
    "note": "",
    "id": "UC_xEwzkC8VcJ0V7BwFo1FYg",
    "handle": "@hakonori_inu",
+   "auto": true,
+   "added": "2026-12-26"
+  },
+  {
+   "name": "ワラモン",
+   "note": "",
+   "id": "UClFPdCYn_9nC5x6MpAw3BlQ",
+   "handle": "@waramon_jp",
    "auto": true,
    "added": "2026-12-26"
   }
