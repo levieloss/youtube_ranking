@@ -1891,14 +1891,6 @@
    "added": "2026-12-24"
   },
   {
-   "name": "いかすみ【スプラ系ゆっくり実況者】",
-   "note": "",
-   "id": "UCaYPdL3tcoez453zpd-pxtA",
-   "handle": "@kasumi_yuk1120",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
    "name": "P-Pチャンネル",
    "note": "",
    "id": "UCl3YbIGrWGUFoyx50-AFYig",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCb0ihakUzdX9YgjVeVmlU5A",
    "handle": "@ホロライブ日記",
+   "auto": true,
+   "added": "2026-12-25"
+  },
+  {
+   "name": "わきを",
+   "note": "",
+   "id": "UCqMr7Nl9bqZOTaLAvcItD_w",
+   "handle": "@wakiwo_",
    "auto": true,
    "added": "2026-12-25"
   }
@@ -5997,6 +5997,14 @@
    "handle": "@あやしいでっかいじゃがいも",
    "auto": true,
    "added": "2026-12-24"
+  },
+  {
+   "name": "バズ神殿",
+   "note": "",
+   "id": "UCoetNNFhE9N8Rge_j18l6iw",
+   "handle": "@ここタッチ運気爆伸び",
+   "auto": true,
+   "added": "2026-12-25"
   }
  ],
  "pet": [
