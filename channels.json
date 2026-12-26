@@ -2315,14 +2315,6 @@
    "added": "2026-12-26"
   },
   {
-   "name": "全く怖くないホラゲー実況ch",
-   "note": "",
-   "id": "UCydqe-BlnxkwfcBxHYnICfw",
-   "handle": "@yukiru_sub",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
    "name": "いぬけん",
    "note": "",
    "id": "UCIqRMfawqRmxP2orT62Zlkw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCRDJ3DN-6ND_a4LSJ35L91A",
    "handle": "@tachikawabr",
+   "auto": true,
+   "added": "2026-12-26"
+  },
+  {
+   "name": "ピンポイント団",
+   "note": "",
+   "id": "UC_hsphnT_QAt5V2tnKFTk1w",
+   "handle": "@pinpointdan",
    "auto": true,
    "added": "2026-12-26"
   }
@@ -6091,6 +6091,14 @@
    "note": "",
    "id": "UCE_bUaiM42eN5dcJJgVI6yw",
    "handle": "@sukinatokini",
+   "auto": true,
+   "added": "2026-12-26"
+  },
+  {
+   "name": "ボチリスト",
+   "note": "",
+   "id": "UCB2I462xfqMZYF5thdNUFUg",
+   "handle": "@botirist_",
    "auto": true,
    "added": "2026-12-26"
   }
