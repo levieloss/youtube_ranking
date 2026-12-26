@@ -2307,14 +2307,6 @@
    "added": "2026-12-27"
   },
   {
-   "name": "ぽこぱらわかめのゲーム実況",
-   "note": "",
-   "id": "UCjamixIt77WmccHi8sdqo_A",
-   "handle": "@ぽこぱらわかめ",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
    "name": "わふ【ポケモン】",
    "note": "",
    "id": "UCfC7sSNMPOqE57q9_0Z1EmQ",
@@ -2347,14 +2339,6 @@
    "added": "2026-12-27"
   },
   {
-   "name": "なおななおのゆっくり実況",
-   "note": "",
-   "id": "UCKgInpQ201qEnr8OJPv0Usw",
-   "handle": "@nao.jk_poke",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
    "name": "みるく",
    "note": "",
    "id": "UCZigSTgoZL52vS_aOcYvBTQ",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "『呪術廻戦 ファントムパレード』公式チャンネル＜ファンパレ＞",
+   "note": "",
+   "id": "UCO94ejXzeIySeu3gje0ioVQ",
+   "handle": "@user-uq8uo5kg7s",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "ピアソン 唯のん",
+   "note": "",
+   "id": "UCeHMI9HfINaDivZWhxodMeA",
+   "handle": "@piasonyn",
    "auto": true,
    "added": "2026-12-27"
   }
@@ -5227,6 +5227,14 @@
    "handle": "@seijiwoentame",
    "auto": true,
    "added": "2026-12-27"
+  },
+  {
+   "name": "ふわふわタイム",
+   "note": "",
+   "id": "UCoFTdHQT1vXorCpGe3wpG_w",
+   "handle": "@ふわふわ_タイム",
+   "auto": true,
+   "added": "2026-12-27"
   }
  ],
  "comedy": [
@@ -6133,6 +6141,14 @@
    "handle": "@botirist_",
    "auto": true,
    "added": "2026-12-26"
+  },
+  {
+   "name": "一分ミステリー",
+   "note": "",
+   "id": "UCaQ6EqUfgrxfbVPxEB1uoaA",
+   "handle": "@一分ミステリー",
+   "auto": true,
+   "added": "2026-12-27"
   }
  ],
  "pet": [
@@ -11061,6 +11077,14 @@
    "note": "",
    "id": "UC0sKRWLg-w8bpP7knY8-Bmw",
    "handle": "@mens_non-no",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "さやっきーのあそびアトリエ",
+   "note": "",
+   "id": "UCr9_SnNJsZpcSRXbyt98IZQ",
+   "handle": "@be.child_sayacky",
    "auto": true,
    "added": "2026-12-27"
   }
