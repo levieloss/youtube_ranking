@@ -2283,14 +2283,6 @@
    "added": "2026-12-27"
   },
   {
-   "name": "ギダモチの実況",
-   "note": "",
-   "id": "UC4SF5g13GelXS9QzqAKAUNA",
-   "handle": "@gidamochi",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
    "name": "Kトのポケモン廃人ロード",
    "note": "",
    "id": "UCNJb1eaB1C7oVlKfDT0LgwQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCeHMI9HfINaDivZWhxodMeA",
    "handle": "@piasonyn",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "あんスタチャンネル",
+   "note": "",
+   "id": "UCuxfK38dUXj6oY_L4JjTCkA",
+   "handle": "@ensemble_stars",
    "auto": true,
    "added": "2026-12-27"
   }
@@ -7253,6 +7253,14 @@
    "note": "",
    "id": "UCzCuTBGCmSX9miO5O4WURRw",
    "handle": "@shibamichy",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "きんぐのタメニナルハナシ",
+   "note": "",
+   "id": "UCFaXANsrrumV-r7tjqZjbzg",
+   "handle": "@タメニナルハナシ",
    "auto": true,
    "added": "2026-12-27"
   }
