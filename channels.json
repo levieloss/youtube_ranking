@@ -2147,14 +2147,6 @@
    "added": "2026-12-26"
   },
   {
-   "name": "鬼滅のマイクラ",
-   "note": "",
-   "id": "UCXX_j0MfI1TlDRVDT835Yyg",
-   "handle": "@鬼滅のマイクラ",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
    "name": "カスタードゲーム実況　Custard Games",
    "note": "",
    "id": "UCKBMaN38UeqTP30qnOnX_Wg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC_hsphnT_QAt5V2tnKFTk1w",
    "handle": "@pinpointdan",
+   "auto": true,
+   "added": "2026-12-26"
+  },
+  {
+   "name": "いんく",
+   "note": "",
+   "id": "UCe_h1ez2EFYYpCi011nxt1w",
+   "handle": "@_incofficial",
    "auto": true,
    "added": "2026-12-26"
   }
