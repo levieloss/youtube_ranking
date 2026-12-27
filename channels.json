@@ -2211,14 +2211,6 @@
    "added": "2026-12-26"
   },
   {
-   "name": "わがしch【ポケモン実況】",
-   "note": "",
-   "id": "UChSd1EzqX6tq4kuzyppnsTg",
-   "handle": "@wagashi_donut",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
    "name": "ガレンのツボツボGames",
    "note": "",
    "id": "UC83y_CRsedP3AnmSu8Npz0Q",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCWOq5RaQZG-W6_Bp7oZ5dHQ",
    "handle": "@moriso59",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "ゆうくん",
+   "note": "",
+   "id": "UC6I8o7quuSfV3-gFFY0_UpA",
+   "handle": "@yuukun7x",
    "auto": true,
    "added": "2026-12-27"
   }
@@ -6181,6 +6181,14 @@
    "handle": "@バズ動画-w5p",
    "auto": true,
    "added": "2026-12-27"
+  },
+  {
+   "name": "ももとゆなの日常",
+   "note": "",
+   "id": "UCqzYAzHX77BYPE501-5A-UA",
+   "handle": "@ももとゆなの日常",
+   "auto": true,
+   "added": "2026-12-27"
   }
  ],
  "pet": [
@@ -7301,6 +7309,14 @@
    "note": "",
    "id": "UCLZaB5r5MtntfXu_no1dCOQ",
    "handle": "@ドレミの歌グレートピレニーズ",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "どうぶつタイムズ",
+   "note": "",
+   "id": "UCf-WH4Lz92cLpCZIOGJU4aQ",
+   "handle": "@どうぶつタイムズ",
    "auto": true,
    "added": "2026-12-27"
   }
