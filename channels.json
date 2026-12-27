@@ -259,14 +259,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "村上チハヤのゲーム実況",
-   "note": "",
-   "id": "UCtA7aeO-JJ-bZfregAOpGpA",
-   "handle": "@mrkmchihaya_game",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "凪/Nagi-ゲーム実況",
    "note": "",
    "id": "UCTcnJXO452QM1Bzg0qVtSmA",
@@ -291,14 +283,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "レトロゲーゆっくり実況チャンネル",
-   "note": "",
-   "id": "UCorertTw5mbspvF0VL1BQ6Q",
-   "handle": "@レトロゲーゆっくり実況チャンネル",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "まぐにぃゲーム実況本館",
    "note": "",
    "id": "UCMP7QuS4suoONg47Nbi-wrg",
@@ -319,14 +303,6 @@
    "note": "",
    "id": "UCTA_YZYIN6XJHY860Esn8Fg",
    "handle": "@kojisetogames",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "Bell's Workshop ２号店",
-   "note": "",
-   "id": "UCpjv8V_jiIO9SdXfqp3lUDA",
-   "handle": "@bellsworkshop2",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -483,14 +459,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "たくたく/takutaku",
-   "note": "",
-   "id": "UCgDGIBoSIYpzT3wVcJYDZxg",
-   "handle": "@takutaku93",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "YY channel",
    "note": "",
    "id": "UCSkLRGGIGKOtinamhcy_42g",
@@ -595,14 +563,6 @@
    "added": "2026-12-13"
   },
   {
-   "name": "スナザメ実況",
-   "note": "",
-   "id": "UCmE8sLhT9d2XScGkwojX30Q",
-   "handle": "@sunazame",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
    "name": "TIE Ru",
    "note": "",
    "id": "UCY_qQE1SSMciTm6qG4pgkfg",
@@ -671,14 +631,6 @@
    "note": "",
    "id": "UCY2z9GiSbQl26PBFZl56nsQ",
    "handle": "@zellfyzaka",
-   "auto": true,
-   "added": "2026-12-13"
-  },
-  {
-   "name": "#コンパス 戦闘摂理解析システム 公式チャンネル",
-   "note": "",
-   "id": "UCvEYHPhKDyYUTCOKFJhnnJQ",
-   "handle": "@cps_niconico",
    "auto": true,
    "added": "2026-12-13"
   },
@@ -935,14 +887,6 @@
    "note": "",
    "id": "UC16bljMGmi9JYoyL5x9jLGg",
    "handle": "@kenasoyu",
-   "auto": true,
-   "added": "2026-12-14"
-  },
-  {
-   "name": "ハイタニ TV",
-   "note": "",
-   "id": "UCxn5UDn9U-Km4Ug_bChuG6Q",
-   "handle": "@haitanitv",
    "auto": true,
    "added": "2026-12-14"
   },
@@ -1275,14 +1219,6 @@
    "added": "2026-12-16"
   },
   {
-   "name": "あおいみおゆっくり実況",
-   "note": "",
-   "id": "UC8tgvRRvfPzY3ckgBhYBC8A",
-   "handle": "@あおいみお",
-   "auto": true,
-   "added": "2026-12-16"
-  },
-  {
    "name": "実況局だいだら",
    "note": "",
    "id": "UCKMsGoPhjXJyBXcVhLd2rbg",
@@ -1395,22 +1331,6 @@
    "added": "2026-12-17"
   },
   {
-   "name": "クーYouTubeちゃんねる",
-   "note": "",
-   "id": "UCk538Ux0EALmU4SOZmVfNRA",
-   "handle": "@queueytch",
-   "auto": true,
-   "added": "2026-12-17"
-  },
-  {
-   "name": "ゆっくり工魔クラフト",
-   "note": "",
-   "id": "UCA0-7IPDr4mSF1KlC9aEC_A",
-   "handle": "@koumacraft",
-   "auto": true,
-   "added": "2026-12-17"
-  },
-  {
    "name": "Fischer's-ゲームズ-",
    "note": "",
    "id": "UC3TCIVs1OBZt2KyG8o0CM6Q",
@@ -1515,26 +1435,10 @@
    "added": "2026-12-18"
   },
   {
-   "name": "パンミミちゃんねるん",
-   "note": "",
-   "id": "UCZ5yaAP0B-tBKl63ABFmqVQ",
-   "handle": "@pannmi2",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
    "name": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
    "note": "",
    "id": "UCKMWFR6lAstLa7Vbf5dH7ig",
    "handle": "@rindochihaya",
-   "auto": true,
-   "added": "2026-12-19"
-  },
-  {
-   "name": "パデック",
-   "note": "",
-   "id": "UC4G6pPuFGGK0qf6c6RrSBTA",
-   "handle": "@padeck81",
    "auto": true,
    "added": "2026-12-19"
   },
@@ -1715,14 +1619,6 @@
    "added": "2026-12-22"
   },
   {
-   "name": "こよた",
-   "note": "",
-   "id": "UCJ5e3yAt_Wg9tJGjFO0S-xQ",
-   "handle": "@koyota0",
-   "auto": true,
-   "added": "2026-12-22"
-  },
-  {
    "name": "Tatu#",
    "note": "",
    "id": "UCim5InJaSd4Rve5nRRVFFcw",
@@ -1875,14 +1771,6 @@
    "added": "2026-12-24"
   },
   {
-   "name": "リグゼ",
-   "note": "",
-   "id": "UCMy0TMPtsFW4gbnQrfQ76Tw",
-   "handle": "@rigze0925",
-   "auto": true,
-   "added": "2026-12-24"
-  },
-  {
    "name": "天色鮫",
    "note": "",
    "id": "UC8rk-fIWJXYlSF8tkfG9wWg",
@@ -1907,122 +1795,10 @@
    "added": "2026-12-25"
   },
   {
-   "name": "剣zo【けんぞ〜】",
-   "note": "",
-   "id": "UCM468PieEltjqo3BtxhQ5MA",
-   "handle": "@kenzo0030",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "おさる🐒🍌",
-   "note": "",
-   "id": "UCGivWUFeSTd7hq7ldcBqr_g",
-   "handle": "@osarufn",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "シプル / SHIPUL",
-   "note": "",
-   "id": "UC6JV241w3jY5s0478MYtJDQ",
-   "handle": "@shipul",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "のいずの狩場",
-   "note": "",
-   "id": "UCv5FYa8jyXTx8PzeiKFuAlA",
-   "handle": "@noise-hunting",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "ひなあられ【大剣大好き】",
-   "note": "",
-   "id": "UCAWUOo4vuRPG1CZOk2esePg",
-   "handle": "@hina-arare",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "わらしか【ゲーム実況】",
-   "note": "",
-   "id": "UCzpM-Kyll7UnhJ2C4oYD2Wg",
-   "handle": "@wrskjp",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "すぴかのアトリエ",
-   "note": "",
-   "id": "UCgnz3Ucfs745LpTZdtBcRpQ",
-   "handle": "@spica_1438",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "くるみパンのモンハンちゃんねる",
-   "note": "",
-   "id": "UCv__qC860CPRffUe0S1h-fQ",
-   "handle": "@くるみパンのモンハンチャンネル",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "トラがごとく！ 実況ｃｈ",
-   "note": "",
-   "id": "UCAQ2eyr05zoTI-F7kqSCewg",
-   "handle": "@toragoto",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
    "name": "ころん / Colon【すとぷり】",
    "note": "",
    "id": "UCJtMfSSPKuW22GXfkaN7DOA",
    "handle": "@colon56n_stpr",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "しまねげーむず / ホラーゲーム実況ch",
-   "note": "",
-   "id": "UCIr_W70tfZB8_Qca6F-gVSQ",
-   "handle": "@shimane_horrorgame",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "【訛り実況】キリン",
-   "note": "",
-   "id": "UCZ_AhGfYNG1aCIkeg601zoA",
-   "handle": "@namarikirin",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "コメ付きをゆっくり実況 【RTA】",
-   "note": "",
-   "id": "UCGuRE402TwsDnyGWBiFEdNQ",
-   "handle": "@biimrta",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "のかすのFPSゲーム実況部屋",
-   "note": "",
-   "id": "UCkYy31GUikC4wtCOuvR32QQ",
-   "handle": "@n0kas-games",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "レトロゲームTV【ゆっくり実況】",
-   "note": "",
-   "id": "UCrhHdxT-kPVVbVnH7W3daRg",
-   "handle": "@retrogametvyukkuri",
    "auto": true,
    "added": "2026-12-25"
   },
@@ -2051,276 +1827,12 @@
    "added": "2026-12-25"
   },
   {
-   "name": "ノゴローチャンネル",
-   "note": "",
-   "id": "UC9-yZkJfxtg6WNCX5mUQb0w",
-   "handle": "@nogoro_dq",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "ホロライブ日記",
-   "note": "",
-   "id": "UCb0ihakUzdX9YgjVeVmlU5A",
-   "handle": "@ホロライブ日記",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "わきを",
-   "note": "",
-   "id": "UCqMr7Nl9bqZOTaLAvcItD_w",
-   "handle": "@wakiwo_",
-   "auto": true,
-   "added": "2026-12-25"
-  },
-  {
-   "name": "きさらぎのゆっくり",
-   "note": "",
-   "id": "UCipwx0IXov1mJQcUbrEV3OA",
-   "handle": "@kisaragich",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "はるとさん",
-   "note": "",
-   "id": "UCvshrgHIXPXZj_teLOf3uOQ",
-   "handle": "@はるとさん",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "実況者くろすけ",
-   "note": "",
-   "id": "UCyBYWOSDm_U1IUeC58J4biQ",
-   "handle": "@kurosuke_",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "らんちゃんねる",
-   "note": "",
-   "id": "UCeBBZ6p7owpOoDhdLpnoXmQ",
-   "handle": "@ranchan-ranchannel",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "たいさ / taisa",
-   "note": "",
-   "id": "UCfinanJHgu7a__WILI0JL3w",
-   "handle": "@ta_isa",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "大人のマイクラ企画室 / 大人企画",
-   "note": "",
-   "id": "UCzjIkg9DUi9XugOrVxmXkwQ",
-   "handle": "@otona",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "まいゆず。ゲームズ",
-   "note": "",
-   "id": "UCR0gZttAIJIV_KkpiSeidGw",
-   "handle": "@maiyuzugames",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "噛村は滑舌が悪い",
-   "note": "",
-   "id": "UCElNcdmWeNATqkLgIcXLUkA",
-   "handle": "@kamimura_nx5",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "GLMゲーム実況",
-   "note": "",
-   "id": "UCDC9yCfYLe7tKmTkvYQ3sAw",
-   "handle": "@glm.channel",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "いぬけん",
-   "note": "",
-   "id": "UCIqRMfawqRmxP2orT62Zlkw",
-   "handle": "@1nuken",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "人生 つみこ (ホラーゲーム専門Vtuber)",
-   "note": "",
-   "id": "UCZszUCQMhWNVMxp6CSoyWoA",
-   "handle": "@jinseitsumiko",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "鳥の爪団 総統",
-   "note": "",
-   "id": "UCjNghsTl-iolNxJqu0gQFAA",
-   "handle": "@trtm",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "HODORI【ホラーゲーム解説・考察】",
-   "note": "",
-   "id": "UCMpDwlkdv1apBO2YV64tQ5Q",
-   "handle": "@hodori_horror",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "なごまる",
-   "note": "",
-   "id": "UClDFmFQVXYzKZf8SKUwcakQ",
-   "handle": "@nagomarukirenai",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "立川ちゃんねる",
-   "note": "",
-   "id": "UCRDJ3DN-6ND_a4LSJ35L91A",
-   "handle": "@tachikawabr",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
-   "name": "ピンポイント団",
-   "note": "",
-   "id": "UC_hsphnT_QAt5V2tnKFTk1w",
-   "handle": "@pinpointdan",
-   "auto": true,
-   "added": "2026-12-26"
-  },
-  {
    "name": "いんく",
    "note": "",
    "id": "UCe_h1ez2EFYYpCi011nxt1w",
    "handle": "@_incofficial",
    "auto": true,
    "added": "2026-12-26"
-  },
-  {
-   "name": "ガレンのツボツボGames",
-   "note": "",
-   "id": "UC83y_CRsedP3AnmSu8Npz0Q",
-   "handle": "@galen_tubotubo",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "ルナミーのゆっくり実況",
-   "note": "",
-   "id": "UC-RAnOMFNK519cOEwUjGxrA",
-   "handle": "@ルナミーのゆっくり実況",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "リア研:リアのポケモン観察研究所",
-   "note": "",
-   "id": "UCVraREvnoRU60sZduX1YeBw",
-   "handle": "@リア研リアのポケモン観察研究",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "rasia(スピアーの人)",
-   "note": "",
-   "id": "UCYwip-nrQLJvauKgh6nEaHA",
-   "handle": "@rasiadayo",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "ベテランポケモントレーナーの社交場",
-   "note": "",
-   "id": "UCGwN87ruwkd34qzu3KQ91cA",
-   "handle": "@ベテランポケモントレーナーの社交場",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "ラノセン＠ポケモンゆっくり実況",
-   "note": "",
-   "id": "UCF40x0pzBL9mqaeLzLMX3Yw",
-   "handle": "@ラノセンポケモンゆっくり実況",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "sakuraのゲーム実況チャンネル",
-   "note": "",
-   "id": "UCFWRyeYmnJ1kQZI9KrxNf4A",
-   "handle": "@ppsakusaku",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "Kトのポケモン廃人ロード",
-   "note": "",
-   "id": "UCNJb1eaB1C7oVlKfDT0LgwQ",
-   "handle": "@keeeeto33",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "松本梨香のゲーム実況",
-   "note": "",
-   "id": "UCsk_4aUEzDPDPdY4-1KoU1g",
-   "handle": "@松本梨香official",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "わふ【ポケモン】",
-   "note": "",
-   "id": "UCfC7sSNMPOqE57q9_0Z1EmQ",
-   "handle": "@wafuchan_n",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "はこの実況",
-   "note": "",
-   "id": "UCkWLG5nkXCNbFuKoSavM0UQ",
-   "handle": "@hacooon",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "Peace Apex",
-   "note": "",
-   "id": "UCLkiYueB6wk8HPAguH7WUxQ",
-   "handle": "@peace3-yt",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "ゆーまん【APEX解説】",
-   "note": "",
-   "id": "UCsSqmVCXrC7kJU8HLwsan7w",
-   "handle": "@uman9991",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
-   "name": "KAMIto神クリップ【公認】",
-   "note": "",
-   "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
-   "handle": "@kamito3536",
-   "auto": true,
-   "added": "2026-12-27"
   },
   {
    "name": "『呪術廻戦 ファントムパレード』公式チャンネル＜ファンパレ＞",
@@ -2347,44 +1859,532 @@
    "added": "2026-12-27"
   },
   {
-   "name": "たのさばさん【ゲーム解説】",
+   "name": "あまいぬのスプラ劇場",
    "note": "",
-   "id": "UCnEzslBi-tJAtqSakZpNKOA",
-   "handle": "@tnsva_game",
+   "id": "UCaeFQ-Od0NxGdsrMwcWp3nA",
+   "handle": "@あまいぬのスプラ劇場",
    "auto": true,
-   "added": "2026-12-27"
+   "added": "2026-12-28"
   },
   {
-   "name": "K3.",
+   "name": "最高のスプラクリップス",
    "note": "",
-   "id": "UCbYfRwFlqe3WAyZsA57MFOg",
-   "handle": "@k33333ch",
+   "id": "UCYG5lZItXGbqg678bXeupEQ",
+   "handle": "@3150splaclips",
    "auto": true,
-   "added": "2026-12-27"
+   "added": "2026-12-28"
   },
   {
-   "name": "長田ザク",
+   "name": "ぴの｜ゆっくりスプラch",
    "note": "",
-   "id": "UCaO1sV1AnFTW6CGxvU0gefw",
-   "handle": "@ngt_zaku",
+   "id": "UCuM4Bs6sYeJm999NCpQc2Zg",
+   "handle": "@splatoon_pino",
    "auto": true,
-   "added": "2026-12-27"
+   "added": "2026-12-28"
   },
   {
-   "name": "もりそ",
+   "name": "緑のずんだもch-スプラきほんの「き」-",
    "note": "",
-   "id": "UCWOq5RaQZG-W6_Bp7oZ5dHQ",
-   "handle": "@moriso59",
+   "id": "UCyY_L3ZItXIGIfcZ8TG-XeQ",
+   "handle": "@ch--7046",
    "auto": true,
-   "added": "2026-12-27"
+   "added": "2026-12-28"
   },
   {
-   "name": "ゆうくん",
+   "name": "ぷーの実況がむしゃらスプラトゥーン",
    "note": "",
-   "id": "UC6I8o7quuSfV3-gFFY0_UpA",
-   "handle": "@yuukun7x",
+   "id": "UCDi4920WpT0_RS_ytw5neqA",
+   "handle": "@pooohsplatoon",
    "auto": true,
-   "added": "2026-12-27"
+   "added": "2026-12-28"
+  },
+  {
+   "name": "さしぶー【ゲーム解説】",
+   "note": "",
+   "id": "UC9L-QRirPMlQCCxKMlI0tyg",
+   "handle": "@sashibu",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ぐんぐにるチャンネル",
+   "note": "",
+   "id": "UCyTaStlK0neSuKveYOIioaw",
+   "handle": "@ganon_gungnir",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "【ツムギ】ゆっくりスプラ教室",
+   "note": "",
+   "id": "UCvWHVC3lTlnjYhLynd_t3Lg",
+   "handle": "@tsumugiyukkurispla",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "リョミンマトとすぷらのかみ",
+   "note": "",
+   "id": "UCgGCFhEYOTdgfLlmlRo8ruw",
+   "handle": "@リョミンマト",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "しゅーたのスプラトゥーン",
+   "note": "",
+   "id": "UCCqTmnPeAnteZOfLTPW67tA",
+   "handle": "@しゅーた",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "いかすみ【スプラ系ゆっくり実況者】",
+   "note": "",
+   "id": "UCaYPdL3tcoez453zpd-pxtA",
+   "handle": "@kasumi_yuk1120",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ぐにすけちゃんねる",
+   "note": "",
+   "id": "UCg_Wchs_AGoHrlayD_rhO0Q",
+   "handle": "@gunisuke",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "だるま　スプラトゥーン3　トライストリンガー",
+   "note": "",
+   "id": "UCiVqNEARiZ7WLAtrqk8lkfg",
+   "handle": "@daruma_splatoon",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "あうあう【スプラ解説・あるある】",
+   "note": "",
+   "id": "UCaRXNAXc7glMYj6K9ma_8nA",
+   "handle": "@splkaiwai",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "SKJ Village",
+   "note": "",
+   "id": "UC0N2mghwqb4UzPGqE8yIX-Q",
+   "handle": "@skjvillage",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "フグ,",
+   "note": "",
+   "id": "UCBkADUDaMoUhDFA9PPwZRgg",
+   "handle": "@atelier_nia",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "はっきー 【スプラVtuber】",
+   "note": "",
+   "id": "UCw5ltqX4LmiHQ9dcyXxPyAA",
+   "handle": "@はっきースプラvtuber",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "FORESTちゃんねる",
+   "note": "",
+   "id": "UCqvg4TS7m7dgk4WLzAC5qbw",
+   "handle": "@forechan",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "あふろのフォートナイト大学",
+   "note": "",
+   "id": "UCQwY7bupH7yShTIWlDCERbg",
+   "handle": "@afrofnuniv",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ニャジーノ[nyajino]",
+   "note": "",
+   "id": "UCQ3n8KMu2bJkG1lIl2Uh1jA",
+   "handle": "@ニャジーノ",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ろっかさん【フォートナイト解説】",
+   "note": "",
+   "id": "UCC3K7uAD41C8SwOKSD0IxVw",
+   "handle": "@rokkasan",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ジグのフォートナイト先輩",
+   "note": "",
+   "id": "UCki-diEpX8eLHvSAn9C0Eyg",
+   "handle": "@jigudonofortnitesenpai",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "まんじゅうもみじ【フォートナイト】",
+   "note": "",
+   "id": "UCKpK5Bvlu1t_OL_TB1B2kcg",
+   "handle": "@まんじゅうもみじ-mjmj",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "タクトの進化するゲーム実況",
+   "note": "",
+   "id": "UCwXbSqjcjxhW-qDZL5H0pJg",
+   "handle": "@takutosinka",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "メタメタのぶくんのゲーム実況",
+   "note": "",
+   "id": "UCdWZWX_-sFoyGFwe2cB-y4w",
+   "handle": "@メタメタのぶくん",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "しゅが【フォートナイト茶番】",
+   "note": "",
+   "id": "UCNNE_MxHfcoMiKcvtzwXHZw",
+   "handle": "@syuga_fortnite",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "フォートナイトの怖い話 / まぐろん ",
+   "note": "",
+   "id": "UCm0Oxo_18xhRoYj2p--slEA",
+   "handle": "@フォートナイトの怖い話まぐろん",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "はるれんボブのゲーム実況ちゃんねる",
+   "note": "",
+   "id": "UChMkT0e1H9yhyXL32xCEzNA",
+   "handle": "@はるれんボブのゲーム実況ちゃんねる",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "リカルガ",
+   "note": "",
+   "id": "UCgokOIWB73ZUg5NdYU9zIUQ",
+   "handle": "@ricaluga",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "あふろ / ゲーム実況",
+   "note": "",
+   "id": "UCFyTRFEClzu_VQkdd5wP0Ew",
+   "handle": "@afroplays88",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "フォートナイト下手くそおじさん",
+   "note": "",
+   "id": "UCXyDQaRrI9cwgIvNij1L46Q",
+   "handle": "@hime_zoyo",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "マコトのゲーム実況",
+   "note": "",
+   "id": "UC1g_8yTfazs79cussWc6b8g",
+   "handle": "@makoto-games",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "皆で一緒にモンハンライフ",
+   "note": "",
+   "id": "UCawnXB18xMuQXc8b9PIwCPw",
+   "handle": "@皆で一緒にモンハンライフ",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "mimusu1634",
+   "note": "",
+   "id": "UCRprYzp13iewJMSt2mnyacw",
+   "handle": "@mimusu1634",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "まったりの間　京【モンハンワイルズ】【モンハンサンブレイク】",
+   "note": "",
+   "id": "UC5C1xm0fDEYGgk14_lk3Z_Q",
+   "handle": "@kyo_mattari",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "あずりて",
+   "note": "",
+   "id": "UCNn-E4lxYNhONXrr6Ab3NlQ",
+   "handle": "@azurite_sns",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "hosi game実況チャンネル",
+   "note": "",
+   "id": "UCSo66GTrdxRrESLBzYDrGyw",
+   "handle": "@hosi_game",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "sirubamh",
+   "note": "",
+   "id": "UCOV6paIxCZPk8QEmkxOnNzA",
+   "handle": "@sirubamh",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "MHDスタジオ from モンハンどうでしょう",
+   "note": "",
+   "id": "UC0pI84F7P85xPU7msjmjTKg",
+   "handle": "@mhd_studio",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "まーぼー【モンハン実況】",
+   "note": "",
+   "id": "UCVB6ZFTljTkS_wWoI3MeRyA",
+   "handle": "@marboodesu",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "テスタのゆっくり実況",
+   "note": "",
+   "id": "UCu5vQIQxGZ8tJ-2pd3dKEdQ",
+   "handle": "@mh_testa",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "Yukkuri Miko",
+   "note": "",
+   "id": "UCrVzMe16mnCWZB8dWqFf9Iw",
+   "handle": "@yukkurimiko469",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "【公式】モンスターハンターアウトランダーズ",
+   "note": "",
+   "id": "UCsZ7fNODOp5ZtO3ymb9UV0A",
+   "handle": "@mho_japan",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "変な族の封牢 (hatake292)🥦",
+   "note": "",
+   "id": "UCgB_W7rxolmUxr7TtnA64Uw",
+   "handle": "@hatake292",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ヒタラゲーム実況部",
+   "note": "",
+   "id": "UCd_d7YUS0m_kpajM0fVpwKQ",
+   "handle": "@hitaragame",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "うにどん★バカゲー実況チャンネル",
+   "note": "",
+   "id": "UCgoUpYYWxF0vDnaawI99Zxw",
+   "handle": "@unidonbaka",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "島津の鉄砲兵(薩摩のホラーゲーム実況者)",
+   "note": "",
+   "id": "UCDcWYicoMF12hveMJc6ZCOQ",
+   "handle": "@島津の鉄砲兵",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "永久師範代しんすけのゲーム実況塾。（しんすけのゲーム実況。）",
+   "note": "",
+   "id": "UC0S0AcruZBevw_vwSQklkGw",
+   "handle": "@eikyu-shihandai",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "妖怪ウォッチシリーズ 実況・プレイチャンネル",
+   "note": "",
+   "id": "UCNJxHroe0KuK1ebaDzjY0tw",
+   "handle": "@youkaiwatch2",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "abeのレトロゲーゆっくり実況",
+   "note": "",
+   "id": "UCEc44E8oJtUcPfrWkiYl-XA",
+   "handle": "@abe123",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "あしずり【ゲーム実況】",
+   "note": "",
+   "id": "UC1_ATVzX3tdOCxCrvtGfo2Q",
+   "handle": "@ashizurijo",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ゆらんこ @ ボイロゲーム実況",
+   "note": "",
+   "id": "UCguBry0h4-xrRP9FcYeuXHw",
+   "handle": "@yuranko",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ウマヅラのゲーム実況",
+   "note": "",
+   "id": "UC7gXbKUVrJtu-WmzX-oFHDQ",
+   "handle": "@umaduragame",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "あんはるのゲーム実況チャンネル",
+   "note": "",
+   "id": "UCQRvoPTzrDM8WjIE_3WfCRw",
+   "handle": "@anharugames",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "なみすけ / ただのゲーム実況者",
+   "note": "",
+   "id": "UCRffgiL5hnMIFMtbTUn_2dg",
+   "handle": "@h_namisuke",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "みん。【ゆるっとホラゲー実況者】",
+   "note": "",
+   "id": "UCt-PUiIQEvWtfALQrX3AsZw",
+   "handle": "@min_yuruhorror",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "戦闘力5のアラフォーレトロゲーマー【ゆっくり実況】『戦5』",
+   "note": "",
+   "id": "UCvfAxTOyi9d4v31oND5cdVQ",
+   "handle": "@戦5のアラフォーレトロゲームゆっくり",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "【NGS公認】吾輩さんのゲーム実況",
+   "note": "",
+   "id": "UC3ibFaWPUIs7gqtOIO_EI-g",
+   "handle": "@wagahai_ngs",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "けいすけ実況局",
+   "note": "",
+   "id": "UCOzOst0Z9NCo_zTuBE4SXBQ",
+   "handle": "@けいすけ実況局",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "いわしのゲーム実況チャンネル",
+   "note": "",
+   "id": "UCcLWyYVS3ysazvYjN7pKXuw",
+   "handle": "@iwashi_bibili",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "実況したいよまちょすさん!",
+   "note": "",
+   "id": "UCD6HU7lTbEChn8sUF6BRc3Q",
+   "handle": "@machos-games",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ハイサイのゲーム実況",
+   "note": "",
+   "id": "UCrq5Hcn6IiKqvyb8vTr0sbA",
+   "handle": "@ハイサイのゲーム実況",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "栗御飯の森 -ゲーム実況ちゃんねる-",
+   "note": "",
+   "id": "UCq8vL9OwIjXGbKsvSeJFwuw",
+   "handle": "@kurigohangar1005",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "つばさチャンネル【雑談系ゲーム配信者】",
+   "note": "",
+   "id": "UCZe0FTUbrKInwTWD8UNzkQg",
+   "handle": "@tsubasach",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ノノムラ猫の考えるゲーム配信",
+   "note": "",
+   "id": "UC4KXxp8JMm-NtfMXG-wbvdw",
+   "handle": "@nonomura_neko",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "みぃそん【ゲーム配信】",
+   "note": "",
+   "id": "UCBKlxWeqn12GgxcVlW02M2A",
+   "handle": "@mieson_game",
+   "auto": true,
+   "added": "2026-12-28"
   }
  ],
  "fight": [
@@ -3377,6 +3377,14 @@
    "handle": "@yuntap",
    "auto": true,
    "added": "2026-12-27"
+  },
+  {
+   "name": "じゅりあの黒帯天使ちゃんねる",
+   "note": "",
+   "id": "UCTXE_XJi4l_F5fxx_qlD83g",
+   "handle": "@nagano-juria",
+   "auto": true,
+   "added": "2026-12-28"
   }
  ],
  "ent": [
