@@ -2307,14 +2307,6 @@
    "added": "2026-12-27"
   },
   {
-   "name": "もこちゃんのゲーム実況ちゃんねる",
-   "note": "",
-   "id": "UC4P4JT4hzMJkqMdEV0ZB8Tw",
-   "handle": "@moco_chan",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
    "name": "Peace Apex",
    "note": "",
    "id": "UCLkiYueB6wk8HPAguH7WUxQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCaO1sV1AnFTW6CGxvU0gefw",
    "handle": "@ngt_zaku",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "もりそ",
+   "note": "",
+   "id": "UCWOq5RaQZG-W6_Bp7oZ5dHQ",
+   "handle": "@moriso59",
    "auto": true,
    "added": "2026-12-27"
   }
