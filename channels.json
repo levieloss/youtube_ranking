@@ -2107,14 +2107,6 @@
    "added": "2026-12-28"
   },
   {
-   "name": "マコトのゲーム実況",
-   "note": "",
-   "id": "UC1g_8yTfazs79cussWc6b8g",
-   "handle": "@makoto-games",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
    "name": "皆で一緒にモンハンライフ",
    "note": "",
    "id": "UCawnXB18xMuQXc8b9PIwCPw",
@@ -2159,14 +2151,6 @@
    "note": "",
    "id": "UCOV6paIxCZPk8QEmkxOnNzA",
    "handle": "@sirubamh",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
-   "name": "MHDスタジオ from モンハンどうでしょう",
-   "note": "",
-   "id": "UC0pI84F7P85xPU7msjmjTKg",
-   "handle": "@mhd_studio",
    "auto": true,
    "added": "2026-12-28"
   },
@@ -2219,14 +2203,6 @@
    "added": "2026-12-28"
   },
   {
-   "name": "うにどん★バカゲー実況チャンネル",
-   "note": "",
-   "id": "UCgoUpYYWxF0vDnaawI99Zxw",
-   "handle": "@unidonbaka",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
    "name": "島津の鉄砲兵(薩摩のホラーゲーム実況者)",
    "note": "",
    "id": "UCDcWYicoMF12hveMJc6ZCOQ",
@@ -2259,14 +2235,6 @@
    "added": "2026-12-28"
   },
   {
-   "name": "あしずり【ゲーム実況】",
-   "note": "",
-   "id": "UC1_ATVzX3tdOCxCrvtGfo2Q",
-   "handle": "@ashizurijo",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
    "name": "ゆらんこ @ ボイロゲーム実況",
    "note": "",
    "id": "UCguBry0h4-xrRP9FcYeuXHw",
@@ -2295,14 +2263,6 @@
    "note": "",
    "id": "UCRffgiL5hnMIFMtbTUn_2dg",
    "handle": "@h_namisuke",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
-   "name": "みん。【ゆるっとホラゲー実況者】",
-   "note": "",
-   "id": "UCt-PUiIQEvWtfALQrX3AsZw",
-   "handle": "@min_yuruhorror",
    "auto": true,
    "added": "2026-12-28"
   },
@@ -2383,6 +2343,46 @@
    "note": "",
    "id": "UCBKlxWeqn12GgxcVlW02M2A",
    "handle": "@mieson_game",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "KAMIto神クリップ【公認】",
+   "note": "",
+   "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
+   "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "もりそ",
+   "note": "",
+   "id": "UCWOq5RaQZG-W6_Bp7oZ5dHQ",
+   "handle": "@moriso59",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "長田ザク",
+   "note": "",
+   "id": "UCaO1sV1AnFTW6CGxvU0gefw",
+   "handle": "@ngt_zaku",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ピンポイント団",
+   "note": "",
+   "id": "UC_hsphnT_QAt5V2tnKFTk1w",
+   "handle": "@pinpointdan",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "ゆうくん",
+   "note": "",
+   "id": "UC6I8o7quuSfV3-gFFY0_UpA",
+   "handle": "@yuukun7x",
    "auto": true,
    "added": "2026-12-28"
   }
