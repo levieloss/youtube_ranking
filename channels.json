@@ -2275,14 +2275,6 @@
    "added": "2026-12-27"
   },
   {
-   "name": "冒険の熊吉【ポケモン実況者】🐻🎁",
-   "note": "",
-   "id": "UC4FBnrBIfjIfJR0HfDpUwsg",
-   "handle": "@9ma3com",
-   "auto": true,
-   "added": "2026-12-27"
-  },
-  {
    "name": "Kトのポケモン廃人ロード",
    "note": "",
    "id": "UCNJb1eaB1C7oVlKfDT0LgwQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCuxfK38dUXj6oY_L4JjTCkA",
    "handle": "@ensemble_stars",
+   "auto": true,
+   "added": "2026-12-27"
+  },
+  {
+   "name": "たのさばさん【ゲーム解説】",
+   "note": "",
+   "id": "UCnEzslBi-tJAtqSakZpNKOA",
+   "handle": "@tnsva_game",
    "auto": true,
    "added": "2026-12-27"
   }
