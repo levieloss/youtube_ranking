@@ -1883,14 +1883,6 @@
    "added": "2026-12-28"
   },
   {
-   "name": "緑のずんだもch-スプラきほんの「き」-",
-   "note": "",
-   "id": "UCyY_L3ZItXIGIfcZ8TG-XeQ",
-   "handle": "@ch--7046",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
    "name": "ぷーの実況がむしゃらスプラトゥーン",
    "note": "",
    "id": "UCDi4920WpT0_RS_ytw5neqA",
@@ -1935,14 +1927,6 @@
    "note": "",
    "id": "UCCqTmnPeAnteZOfLTPW67tA",
    "handle": "@しゅーた",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
-   "name": "いかすみ【スプラ系ゆっくり実況者】",
-   "note": "",
-   "id": "UCaYPdL3tcoez453zpd-pxtA",
-   "handle": "@kasumi_yuk1120",
    "auto": true,
    "added": "2026-12-28"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC6I8o7quuSfV3-gFFY0_UpA",
    "handle": "@yuukun7x",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "リグゼ",
+   "note": "",
+   "id": "UCMy0TMPtsFW4gbnQrfQ76Tw",
+   "handle": "@rigze0925",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "勝利の女神:NIKKE",
+   "note": "",
+   "id": "UCvi81mltkpbF2UEvC_e864g",
+   "handle": "@nikkejapan",
    "auto": true,
    "added": "2026-12-28"
   }
@@ -5267,6 +5267,14 @@
    "handle": "@バズ動画-w5p",
    "auto": true,
    "added": "2026-12-27"
+  },
+  {
+   "name": "いま知った",
+   "note": "",
+   "id": "UCI9g4EvBNKfDt7JltM5MHmQ",
+   "handle": "@いま知った",
+   "auto": true,
+   "added": "2026-12-28"
   }
  ],
  "comedy": [
@@ -6197,6 +6205,14 @@
    "handle": "@ももとゆなの日常",
    "auto": true,
    "added": "2026-12-27"
+  },
+  {
+   "name": "にちじょう通信",
+   "note": "",
+   "id": "UCpINXzgnom9unyFKq2u7aQg",
+   "handle": "@nichijo_tsushin",
+   "auto": true,
+   "added": "2026-12-28"
   }
  ],
  "pet": [
