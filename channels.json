@@ -2107,14 +2107,6 @@
    "added": "2026-12-28"
   },
   {
-   "name": "まったりの間　京【モンハンワイルズ】【モンハンサンブレイク】",
-   "note": "",
-   "id": "UC5C1xm0fDEYGgk14_lk3Z_Q",
-   "handle": "@kyo_mattari",
-   "auto": true,
-   "added": "2026-12-28"
-  },
-  {
    "name": "あずりて",
    "note": "",
    "id": "UCNn-E4lxYNhONXrr6Ab3NlQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCvi81mltkpbF2UEvC_e864g",
    "handle": "@nikkejapan",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "凡骨突撃部隊",
+   "note": "",
+   "id": "UC9aIWbc7ekcsn6s15qXj-IQ",
+   "handle": "@凡骨突撃部隊",
    "auto": true,
    "added": "2026-12-28"
   }
@@ -7357,6 +7357,14 @@
    "note": "",
    "id": "UC5w3njNqgUlS2phBMB1WR1g",
    "handle": "@shiawasenoshippo",
+   "auto": true,
+   "added": "2026-12-28"
+  },
+  {
+   "name": "小だんご",
+   "note": "",
+   "id": "UCx5qXG72xzOFWhoXULmQblw",
+   "handle": "@kodango.0",
    "auto": true,
    "added": "2026-12-28"
   }
