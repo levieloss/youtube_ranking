@@ -2299,14 +2299,6 @@
    "added": "2026-12-29"
   },
   {
-   "name": "どぉも。主にホラーゲーム実況してます。",
-   "note": "",
-   "id": "UCiUspPejYVe1J_KXiSwzIkQ",
-   "handle": "@do-mogame",
-   "auto": true,
-   "added": "2026-12-29"
-  },
-  {
    "name": "ここる【ゆっくりホラーゲーム実況】",
    "note": "",
    "id": "UC6V7oqkSTkaRWqQvvGVkv8A",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-29"
+  },
+  {
+   "name": "RTA in Japan",
+   "note": "",
+   "id": "UCV8gEA4XEycdFx-myEpokLg",
+   "handle": "@rtainjapan",
    "auto": true,
    "added": "2026-12-29"
   }
@@ -5323,6 +5323,14 @@
    "handle": "@cine_cafe",
    "auto": true,
    "added": "2026-12-28"
+  },
+  {
+   "name": "もふもふ事件簿",
+   "note": "",
+   "id": "UCDjXp2mwq3fvfRIBlvHuOAw",
+   "handle": "@もふもふ事件簿",
+   "auto": true,
+   "added": "2026-12-29"
   }
  ],
  "comedy": [
@@ -7429,6 +7437,14 @@
    "note": "",
    "id": "UCdT2EQ9EsI96JDSJ9TgCLCg",
    "handle": "@cute_animalland",
+   "auto": true,
+   "added": "2026-12-29"
+  },
+  {
+   "name": "モチダック",
+   "note": "",
+   "id": "UC3vPe--_CpIPXiNPYvOkoEg",
+   "handle": "@モチダック",
    "auto": true,
    "added": "2026-12-29"
   }
