@@ -7423,6 +7423,14 @@
    "handle": "@1分バズ",
    "auto": true,
    "added": "2026-12-28"
+  },
+  {
+   "name": "かわいい動物ランド",
+   "note": "",
+   "id": "UCdT2EQ9EsI96JDSJ9TgCLCg",
+   "handle": "@cute_animalland",
+   "auto": true,
+   "added": "2026-12-29"
   }
  ],
  "vtuber": [
@@ -11285,6 +11293,14 @@
    "note": "",
    "id": "UC8CaA8L4LD-1vwmgm5HoDNQ",
    "handle": "@yulano_official",
+   "auto": true,
+   "added": "2026-12-29"
+  },
+  {
+   "name": "1分順位",
+   "note": "",
+   "id": "UCWL6zZRlLnRik2JiylzSQ_g",
+   "handle": "@1分順位",
    "auto": true,
    "added": "2026-12-29"
   }
