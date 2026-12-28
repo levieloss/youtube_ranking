@@ -2299,14 +2299,6 @@
    "added": "2026-12-29"
   },
   {
-   "name": "ここる【ゆっくりホラーゲーム実況】",
-   "note": "",
-   "id": "UC6V7oqkSTkaRWqQvvGVkv8A",
-   "handle": "@ここる_ゆっくりホラーゲーム実況",
-   "auto": true,
-   "added": "2026-12-29"
-  },
-  {
    "name": "ラマチャンネル",
    "note": "",
    "id": "UCEo2s-1WodgIRmNUnvtfIqQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCV8gEA4XEycdFx-myEpokLg",
    "handle": "@rtainjapan",
+   "auto": true,
+   "added": "2026-12-29"
+  },
+  {
+   "name": "リュールとロビュスト -Facteur Twins- 【にじさんじ】",
+   "note": "",
+   "id": "UCOlST3jJKEG3RIf_MYha58Q",
+   "handle": "@fac2rs",
    "auto": true,
    "added": "2026-12-29"
   }
@@ -8559,6 +8559,14 @@
    "note": "",
    "id": "UCMyuwtApj--U6jm-NFzZMOw",
    "handle": "@odeholo",
+   "auto": true,
+   "added": "2026-12-29"
+  },
+  {
+   "name": "リュールとロビュスト -Facteur Twins- 【にじさんじ】",
+   "note": "",
+   "id": "UCOlST3jJKEG3RIf_MYha58Q",
+   "handle": "@fac2rs",
    "auto": true,
    "added": "2026-12-29"
   }
