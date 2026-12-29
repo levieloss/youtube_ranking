@@ -2251,14 +2251,6 @@
    "added": "2026-12-30"
   },
   {
-   "name": "マサの『変な縛りゲーム実況ch』",
-   "note": "",
-   "id": "UCZpP0UTNYyY7Swh7klqBohg",
-   "handle": "@masa1225kami",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
    "name": "ベテランポケモントレーナーの社交場",
    "note": "",
    "id": "UCGwN87ruwkd34qzu3KQ91cA",
@@ -2271,14 +2263,6 @@
    "note": "",
    "id": "UCYwip-nrQLJvauKgh6nEaHA",
    "handle": "@rasiadayo",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
-   "name": "わがしch【ポケモン実況】",
-   "note": "",
-   "id": "UChSd1EzqX6tq4kuzyppnsTg",
-   "handle": "@wagashi_donut",
    "auto": true,
    "added": "2026-12-30"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC0vULUbQx1Vs4bRwcOc8bYQ",
    "handle": "@hololive-playback",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "アークナイツ：エンドフィールド",
+   "note": "",
+   "id": "UCGVCAOZvDH7_fmuRVxkusFQ",
+   "handle": "@arknightsendfieldjp",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "LEOの遊び場【山田涼介】",
+   "note": "",
+   "id": "UCLmqOGpWDsqqoXcww4-Y7dQ",
+   "handle": "@leo_playground",
    "auto": true,
    "added": "2026-12-30"
   }
