@@ -2275,26 +2275,10 @@
    "added": "2026-12-30"
   },
   {
-   "name": "冒険の熊吉【ポケモン実況者】🐻🎁",
-   "note": "",
-   "id": "UC4FBnrBIfjIfJR0HfDpUwsg",
-   "handle": "@9ma3com",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
    "name": "わがしch【ポケモン実況】",
    "note": "",
    "id": "UChSd1EzqX6tq4kuzyppnsTg",
    "handle": "@wagashi_donut",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
-   "name": "みるく",
-   "note": "",
-   "id": "UCZigSTgoZL52vS_aOcYvBTQ",
-   "handle": "@milk_eevee",
    "auto": true,
    "added": "2026-12-30"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": " 魔法少女まどか☆マギカ Magia Exedra【公式】",
+   "note": "",
+   "id": "UCprIf-GE_T1djzPBH00Ka1g",
+   "handle": "@madoka_exedra",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ホロライブ名場面プレイバック",
+   "note": "",
+   "id": "UC0vULUbQx1Vs4bRwcOc8bYQ",
+   "handle": "@hololive-playback",
    "auto": true,
    "added": "2026-12-30"
   }
@@ -5377,6 +5377,14 @@
    "note": "",
    "id": "UCYxPWII5Kj5bCRuQ0whNN-Q",
    "handle": "@ryansuzuki6545",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ホワイトエンジニア",
+   "note": "",
+   "id": "UCN3E1qdm7F2wpwyeDV6wd4Q",
+   "handle": "@whiteengineer",
    "auto": true,
    "added": "2026-12-30"
   }
