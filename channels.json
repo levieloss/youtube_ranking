@@ -2243,14 +2243,6 @@
    "added": "2026-12-29"
   },
   {
-   "name": "ラノセン＠ポケモンゆっくり実況",
-   "note": "",
-   "id": "UCF40x0pzBL9mqaeLzLMX3Yw",
-   "handle": "@ラノセンポケモンゆっくり実況",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
    "name": "ベテランポケモントレーナーの社交場",
    "note": "",
    "id": "UCGwN87ruwkd34qzu3KQ91cA",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCLmqOGpWDsqqoXcww4-Y7dQ",
    "handle": "@leo_playground",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ゆらぎゆら / YuragiYura🌙🫧",
+   "note": "",
+   "id": "UCjKPgy9YPt16z8AFMi-TLeA",
+   "handle": "@_yurayuragi",
    "auto": true,
    "added": "2026-12-30"
   }
@@ -8679,6 +8679,14 @@
    "note": "",
    "id": "UCzrdQFIyzEnBaLHaVIZW13Q",
    "handle": "@mizunoamane",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "ゆらぎゆら / YuragiYura🌙🫧",
+   "note": "",
+   "id": "UCjKPgy9YPt16z8AFMi-TLeA",
+   "handle": "@_yurayuragi",
    "auto": true,
    "added": "2026-12-30"
   }
