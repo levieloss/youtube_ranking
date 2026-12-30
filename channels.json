@@ -2227,14 +2227,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "【NGS公認】吾輩さんのゲーム実況",
-   "note": "",
-   "id": "UC3ibFaWPUIs7gqtOIO_EI-g",
-   "handle": "@wagahai_ngs",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "トラがごとく！ 実況ｃｈ",
    "note": "",
    "id": "UCAQ2eyr05zoTI-F7kqSCewg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC8Wn_3U-fssptm6US_nsoOA",
    "handle": "@mahjongsoul_jp",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "千燈ゆうひ",
+   "note": "",
+   "id": "UCuDY3ibSP2MFRgf7eo3cojg",
+   "handle": "@sendoyuuhi",
    "auto": true,
    "added": "2026-12-31"
   }
@@ -8783,6 +8783,22 @@
    "note": "",
    "id": "UCZszUCQMhWNVMxp6CSoyWoA",
    "handle": "@jinseitsumiko",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "千燈ゆうひ",
+   "note": "",
+   "id": "UCuDY3ibSP2MFRgf7eo3cojg",
+   "handle": "@sendoyuuhi",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "龍巻ちせ / Tatsumaki Chise",
+   "note": "",
+   "id": "UCoW8qQy80mKH0RJTKAK-nNA",
+   "handle": "@chise_tatsumaki",
    "auto": true,
    "added": "2026-12-31"
   }
