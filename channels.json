@@ -1963,14 +1963,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "いかすみ【スプラ系ゆっくり実況者】",
-   "note": "",
-   "id": "UCaYPdL3tcoez453zpd-pxtA",
-   "handle": "@kasumi_yuk1120",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "わらびもちぃ〜〜",
    "note": "",
    "id": "UCHuwUVs5CDr6uFpzE2K84RQ",
@@ -1983,14 +1975,6 @@
    "note": "",
    "id": "UCYG5lZItXGbqg678bXeupEQ",
    "handle": "@3150splaclips",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
-   "name": "緑のずんだもch-スプラきほんの「き」-",
-   "note": "",
-   "id": "UCyY_L3ZItXIGIfcZ8TG-XeQ",
-   "handle": "@ch--7046",
    "auto": true,
    "added": "2026-12-31"
   },
@@ -2299,14 +2283,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "あしずり【ゲーム実況】",
-   "note": "",
-   "id": "UC1_ATVzX3tdOCxCrvtGfo2Q",
-   "handle": "@ashizurijo",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "コメ付きをゆっくり実況 【RTA】",
    "note": "",
    "id": "UCGuRE402TwsDnyGWBiFEdNQ",
@@ -2383,6 +2359,30 @@
    "note": "",
    "id": "UChDD-mCbqd4182eI-T5wGbA",
    "handle": "@latte1729",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "ぜろチュー",
+   "note": "",
+   "id": "UCphW_bq6ZiKrPHQzBzDtJog",
+   "handle": "@ぜろチュー",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "ノゴローチャンネル",
+   "note": "",
+   "id": "UC9-yZkJfxtg6WNCX5mUQb0w",
+   "handle": "@nogoro_dq",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "ゼンレスゾーンゼロ-ZZZ-公式",
+   "note": "",
+   "id": "UCt09C9DPSuOGpHoitbcyCIQ",
+   "handle": "@zzz_jp",
    "auto": true,
    "added": "2026-12-31"
   }
@@ -5427,6 +5427,14 @@
    "handle": "@エルナのアニメ解説",
    "auto": true,
    "added": "2026-12-30"
+  },
+  {
+   "name": "1分映画雑学",
+   "note": "",
+   "id": "UCIJheaMmh-KB_tzOsqkQc-Q",
+   "handle": "@movie_urabana",
+   "auto": true,
+   "added": "2026-12-31"
   }
  ],
  "comedy": [
@@ -10059,6 +10067,14 @@
    "handle": "@oi_ken",
    "auto": true,
    "added": "2026-12-30"
+  },
+  {
+   "name": "ちょこ💡時短家事を追求するワーママ",
+   "note": "",
+   "id": "UCSNgAmDrGQ1BbW3KghuRivQ",
+   "handle": "@choco_lifehack",
+   "auto": true,
+   "added": "2026-12-31"
   }
  ],
  "beauty": [
