@@ -2043,14 +2043,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "マコトのゲーム実況",
-   "note": "",
-   "id": "UC1g_8yTfazs79cussWc6b8g",
-   "handle": "@makoto-games",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "くるみパンのモンハンちゃんねる",
    "note": "",
    "id": "UCv__qC860CPRffUe0S1h-fQ",
@@ -2195,14 +2187,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "うにどん★バカゲー実況チャンネル",
-   "note": "",
-   "id": "UCgoUpYYWxF0vDnaawI99Zxw",
-   "handle": "@unidonbaka",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "キリヤのゲーム実況ch",
    "note": "",
    "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
@@ -2291,14 +2275,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "みん。【ゆるっとホラゲー実況者】",
-   "note": "",
-   "id": "UCt-PUiIQEvWtfALQrX3AsZw",
-   "handle": "@min_yuruhorror",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "義理庵のげぇむ実況ちゃんねのれ。",
    "note": "",
    "id": "UCQ7IK4uMg59p5tzfKWbKM_A",
@@ -2383,6 +2359,30 @@
    "note": "",
    "id": "UCIbd7c_BsR_1axnCW0YISwQ",
    "handle": "@るいの部屋だよ",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "長田ザク",
+   "note": "",
+   "id": "UCaO1sV1AnFTW6CGxvU0gefw",
+   "handle": "@ngt_zaku",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "KAMIto神クリップ【公認】",
+   "note": "",
+   "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
+   "handle": "@kamito3536",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "Latte",
+   "note": "",
+   "id": "UChDD-mCbqd4182eI-T5wGbA",
+   "handle": "@latte1729",
    "auto": true,
    "added": "2026-12-31"
   }
