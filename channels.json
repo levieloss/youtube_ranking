@@ -2331,14 +2331,6 @@
    "added": "2026-12-30"
   },
   {
-   "name": "ゆーまん【APEX解説】",
-   "note": "",
-   "id": "UCsSqmVCXrC7kJU8HLwsan7w",
-   "handle": "@uman9991",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
    "name": "KAMIto神クリップ【公認】",
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
@@ -2351,14 +2343,6 @@
    "note": "",
    "id": "UCprIf-GE_T1djzPBH00Ka1g",
    "handle": "@madoka_exedra",
-   "auto": true,
-   "added": "2026-12-30"
-  },
-  {
-   "name": "ホロライブ名場面プレイバック",
-   "note": "",
-   "id": "UC0vULUbQx1Vs4bRwcOc8bYQ",
-   "handle": "@hololive-playback",
    "auto": true,
    "added": "2026-12-30"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCjKPgy9YPt16z8AFMi-TLeA",
    "handle": "@_yurayuragi",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "しゅうゲームズ",
+   "note": "",
+   "id": "UC1l8jsqYmIj1bjCzN43UPfA",
+   "handle": "@syu_games",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "アガレス F. カルパナンテ ハムスター大好き系Vtuber🐹",
+   "note": "",
+   "id": "UCSNuIl4sSzp3M8RsEBkr7Mw",
+   "handle": "@agares666",
    "auto": true,
    "added": "2026-12-30"
   }
@@ -6389,6 +6389,22 @@
    "handle": "@guts100tv",
    "auto": true,
    "added": "2026-12-30"
+  },
+  {
+   "name": "バズリリカル",
+   "note": "",
+   "id": "UCApRGNkF4R0j3c24fjB3JOw",
+   "handle": "@バズリリカル",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "warainotsubo_JP",
+   "note": "",
+   "id": "UCvEge3AgQ3c0ooa81-HZaZA",
+   "handle": "@warainotsubo_jp",
+   "auto": true,
+   "added": "2026-12-30"
   }
  ],
  "pet": [
@@ -8735,6 +8751,14 @@
    "note": "",
    "id": "UCjKPgy9YPt16z8AFMi-TLeA",
    "handle": "@_yurayuragi",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "アガレス F. カルパナンテ ハムスター大好き系Vtuber🐹",
+   "note": "",
+   "id": "UCSNuIl4sSzp3M8RsEBkr7Mw",
+   "handle": "@agares666",
    "auto": true,
    "added": "2026-12-30"
   }
