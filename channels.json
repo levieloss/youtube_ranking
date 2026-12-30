@@ -5411,6 +5411,14 @@
    "handle": "@kaigai-gochamaze",
    "auto": true,
    "added": "2026-12-30"
+  },
+  {
+   "name": "エルナのアニメ解説",
+   "note": "",
+   "id": "UCtnYtrYNfkCwt27PsFDVm0Q",
+   "handle": "@エルナのアニメ解説",
+   "auto": true,
+   "added": "2026-12-30"
   }
  ],
  "comedy": [
@@ -10003,6 +10011,14 @@
    "handle": "@akabintan",
    "auto": true,
    "added": "2026-12-29"
+  },
+  {
+   "name": "けんた食堂",
+   "note": "",
+   "id": "UCWsAvz-plMpc8dgiaoMb0XQ",
+   "handle": "@oi_ken",
+   "auto": true,
+   "added": "2026-12-30"
   }
  ],
  "beauty": [
@@ -11573,6 +11589,14 @@
    "note": "",
    "id": "UCQjwhxhbU6T1jKTr8TnAZ5g",
    "handle": "@shohei_ippuku",
+   "auto": true,
+   "added": "2026-12-30"
+  },
+  {
+   "name": "けんた食堂",
+   "note": "",
+   "id": "UCWsAvz-plMpc8dgiaoMb0XQ",
+   "handle": "@oi_ken",
    "auto": true,
    "added": "2026-12-30"
   }
