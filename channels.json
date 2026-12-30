@@ -2163,14 +2163,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "ゲーム実況チャンネルC",
-   "note": "",
-   "id": "UCU9U5puHmgHy5t1chgvhdZw",
-   "handle": "@ゲーム実況チャンネルc",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "キリヤのゲーム実況ch",
    "note": "",
    "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
@@ -2263,14 +2255,6 @@
    "note": "",
    "id": "UCQ7IK4uMg59p5tzfKWbKM_A",
    "handle": "@gillianseed2000",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
-   "name": "ウマヅラのゲーム実況",
-   "note": "",
-   "id": "UC7gXbKUVrJtu-WmzX-oFHDQ",
-   "handle": "@umaduragame",
    "auto": true,
    "added": "2026-12-31"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCt09C9DPSuOGpHoitbcyCIQ",
    "handle": "@zzz_jp",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "なおやゲームズ",
+   "note": "",
+   "id": "UC6OSsHLNg5a3oU9QcK94JMQ",
+   "handle": "@なおやゲームズ",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "【公式】雀魂-じゃんたま-",
+   "note": "",
+   "id": "UC8Wn_3U-fssptm6US_nsoOA",
+   "handle": "@mahjongsoul_jp",
    "auto": true,
    "added": "2026-12-31"
   }
