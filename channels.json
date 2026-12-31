@@ -2275,26 +2275,10 @@
    "added": "2027-01-01"
   },
   {
-   "name": "ギン。",
-   "note": "",
-   "id": "UChtMxry_47VmiGlnZewSxRw",
-   "handle": "@gin.",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
    "name": "ラマチャンネル",
    "note": "",
    "id": "UCEo2s-1WodgIRmNUnvtfIqQ",
    "handle": "@user-ramaramahyuman",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
-   "name": "ここる【ゆっくりホラーゲーム実況】",
-   "note": "",
-   "id": "UC6V7oqkSTkaRWqQvvGVkv8A",
-   "handle": "@ここる_ゆっくりホラーゲーム実況",
    "auto": true,
    "added": "2027-01-01"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UC5NPjtHJKtfBz6rkM7_WVrA",
    "handle": "@kamito3536",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "立川ちゃんねる",
+   "note": "",
+   "id": "UCRDJ3DN-6ND_a4LSJ35L91A",
+   "handle": "@tachikawabr",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -3401,6 +3401,14 @@
    "handle": "@superkakutou",
    "auto": true,
    "added": "2026-12-31"
+  },
+  {
+   "name": "フットボールワールド",
+   "note": "",
+   "id": "UCb2Ysrh5kWXpRRXzr1OMc1g",
+   "handle": "@footballworld-jp11",
+   "auto": true,
+   "added": "2027-01-01"
   }
  ],
  "ent": [
