@@ -2259,14 +2259,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "ノノムラ猫の考えるゲーム配信",
-   "note": "",
-   "id": "UC4KXxp8JMm-NtfMXG-wbvdw",
-   "handle": "@nonomura_neko",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "るいの部屋",
    "note": "",
    "id": "UCIbd7c_BsR_1axnCW0YISwQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCyJaawPWoPGyKKyvZ14Ai4w",
    "handle": "@生姜ch",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "そらね",
+   "note": "",
+   "id": "UCws0YXfYESR2gcP8gRWgjiQ",
+   "handle": "@sorane_daa",
    "auto": true,
    "added": "2026-12-31"
   }
