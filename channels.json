@@ -2147,14 +2147,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "ハイサイのゲーム実況",
-   "note": "",
-   "id": "UCrq5Hcn6IiKqvyb8vTr0sbA",
-   "handle": "@ハイサイのゲーム実況",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "キリヤのゲーム実況ch",
    "note": "",
    "id": "UCCrHwc8m3iy4yiW6_UvfZHw",
@@ -2275,14 +2267,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "つばさチャンネル【雑談系ゲーム配信者】",
-   "note": "",
-   "id": "UCZe0FTUbrKInwTWD8UNzkQg",
-   "handle": "@tsubasach",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "みぃそん【ゲーム配信】",
    "note": "",
    "id": "UCBKlxWeqn12GgxcVlW02M2A",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCkn8mSysbHl_-ThRs-1977Q",
    "handle": "@shoki_hk",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "クワトロ【分析・解説】 quwatoro",
+   "note": "",
+   "id": "UCbC7w818ZosPu6OtXsrEnow",
+   "handle": "@gbfquwatoro32",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "みざちゃんねる",
+   "note": "",
+   "id": "UCFBSXqhTCTQp7zfXO-FhA6A",
+   "handle": "@miza324",
    "auto": true,
    "added": "2026-12-31"
   }
