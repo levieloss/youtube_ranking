@@ -1931,14 +1931,6 @@
    "added": "2026-12-31"
   },
   {
-   "name": "ぷーの実況がむしゃらスプラトゥーン",
-   "note": "",
-   "id": "UCDi4920WpT0_RS_ytw5neqA",
-   "handle": "@pooohsplatoon",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
    "name": "だるま　スプラトゥーン3　トライストリンガー",
    "note": "",
    "id": "UCiVqNEARiZ7WLAtrqk8lkfg",
@@ -2079,14 +2071,6 @@
    "note": "",
    "id": "UCOV6paIxCZPk8QEmkxOnNzA",
    "handle": "@sirubamh",
-   "auto": true,
-   "added": "2026-12-31"
-  },
-  {
-   "name": "まーぼー【モンハン実況】",
-   "note": "",
-   "id": "UCVB6ZFTljTkS_wWoI3MeRyA",
-   "handle": "@marboodesu",
    "auto": true,
    "added": "2026-12-31"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCFBSXqhTCTQp7zfXO-FhA6A",
    "handle": "@miza324",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "たけぉ",
+   "note": "",
+   "id": "UCDAv4ccwfW-PEQJsoGdtyHw",
+   "handle": "@takeogspn",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "生姜",
+   "note": "",
+   "id": "UCyJaawPWoPGyKKyvZ14Ai4w",
+   "handle": "@生姜ch",
    "auto": true,
    "added": "2026-12-31"
   }
@@ -5473,6 +5473,14 @@
    "note": "",
    "id": "UCqhLS1cLN-CC4u3F6iqAmiQ",
    "handle": "@ほんの1分",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "悲しい話",
+   "note": "",
+   "id": "UCTzMXSNX2ZcCgSz1dsmDWXQ",
+   "handle": "@悲しい話000",
    "auto": true,
    "added": "2026-12-31"
   }
