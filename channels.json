@@ -5435,6 +5435,22 @@
    "handle": "@movie_urabana",
    "auto": true,
    "added": "2026-12-31"
+  },
+  {
+   "name": "神回スペシャル",
+   "note": "",
+   "id": "UC-jlj3pGh9Xq-2mpN8Gqkqw",
+   "handle": "@みんな大好きおもしろ動画",
+   "auto": true,
+   "added": "2026-12-31"
+  },
+  {
+   "name": "ユッチョ",
+   "note": "",
+   "id": "UChJ_HjZ9ZSWiMXJUaRCWm-w",
+   "handle": "@yu_cho",
+   "auto": true,
+   "added": "2026-12-31"
   }
  ],
  "comedy": [
