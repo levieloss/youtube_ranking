@@ -2315,14 +2315,6 @@
    "added": "2027-01-01"
   },
   {
-   "name": "佐伯ポインティのホラー実況",
-   "note": "",
-   "id": "UCtsH4cP1-3--oHTLHYN6hYg",
-   "handle": "@horrorpointy",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
    "name": "HODORI【ホラーゲーム解説・考察】",
    "note": "",
    "id": "UCMpDwlkdv1apBO2YV64tQ5Q",
@@ -2379,10 +2371,18 @@
    "added": "2027-01-01"
   },
   {
-   "name": "げロりン",
+   "name": "【公式】TYPE-MOON GAMES",
    "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
+   "id": "UC2SPttwqD13PoROoLR_NKUg",
+   "handle": "@type-moon_games",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "石神のぞみ / Ishigami Nozomi【にじさんじ】",
+   "note": "",
+   "id": "UCtLfA_qUqCJtjXJM2ZR_keg",
+   "handle": "@ishigaminozomi",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -8943,6 +8943,14 @@
    "note": "",
    "id": "UC_sFNM0z0MWm9A6WlKPuMMg",
    "handle": "@nerissaravencroft",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "石神のぞみ / Ishigami Nozomi【にじさんじ】",
+   "note": "",
+   "id": "UCtLfA_qUqCJtjXJM2ZR_keg",
+   "handle": "@ishigaminozomi",
    "auto": true,
    "added": "2027-01-01"
   }
