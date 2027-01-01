@@ -2267,14 +2267,6 @@
    "added": "2027-01-01"
   },
   {
-   "name": "ぱと氏のわに散歩🐊🌹『だいたいホラーゲーム実況』",
-   "note": "",
-   "id": "UCWSBBbfHBeAB8nfO4Ik2ciQ",
-   "handle": "@pato_wani",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
    "name": "0m0ti channel",
    "note": "",
    "id": "UC4jVPBw6dP3mXCGJvRi3Xbw",
@@ -2371,18 +2363,26 @@
    "added": "2027-01-01"
   },
   {
-   "name": "ホロ番長",
-   "note": "",
-   "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
-   "handle": "@holo-bannchou",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
    "name": "かえるてんぐ",
    "note": "",
    "id": "UC8BuNS-I10sz3jRG02_j4Vw",
    "handle": "@かえるてんぐ",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "七瀬 すず菜 / Nanase Suzuna【にじさんじ】",
+   "note": "",
+   "id": "UCtC3B1n4XMiJmrDtu1Ni5qw",
+   "handle": "@nanasesuzuna",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "げロりン",
+   "note": "",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -8983,6 +8983,14 @@
    "note": "",
    "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
    "handle": "@holo-bannchou",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "七瀬 すず菜 / Nanase Suzuna【にじさんじ】",
+   "note": "",
+   "id": "UCtC3B1n4XMiJmrDtu1Ni5qw",
+   "handle": "@nanasesuzuna",
    "auto": true,
    "added": "2027-01-01"
   }
