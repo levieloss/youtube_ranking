@@ -2219,14 +2219,6 @@
    "added": "2027-01-01"
   },
   {
-   "name": "SHIZUKU GAMES",
-   "note": "",
-   "id": "UChLgL9wdkFz_uP5HMdTLB6g",
-   "handle": "@shizuku-ichu",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
    "name": "Mさん / MrMsan",
    "note": "",
    "id": "UCGK0iFuXhfA5VnL64xiKEmQ",
@@ -2379,10 +2371,18 @@
    "added": "2027-01-01"
   },
   {
-   "name": "げロりン",
+   "name": "ホロ番長",
    "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
+   "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
+   "handle": "@holo-bannchou",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "かえるてんぐ",
+   "note": "",
+   "id": "UC8BuNS-I10sz3jRG02_j4Vw",
+   "handle": "@かえるてんぐ",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -8975,6 +8975,14 @@
    "note": "",
    "id": "UCtLfA_qUqCJtjXJM2ZR_keg",
    "handle": "@ishigaminozomi",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ホロ番長",
+   "note": "",
+   "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
+   "handle": "@holo-bannchou",
    "auto": true,
    "added": "2027-01-01"
   }
