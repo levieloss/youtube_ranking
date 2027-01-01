@@ -2379,10 +2379,10 @@
    "added": "2027-01-01"
   },
   {
-   "name": "ホロ番長",
+   "name": "げロりン",
    "note": "",
-   "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
-   "handle": "@holo-bannchou",
+   "id": "UC2dFb45xH-00kvSHggAWtDQ",
+   "handle": "@5689-ud2yu",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -5521,6 +5521,22 @@
    "note": "",
    "id": "UCrhQtoy5P94icLskUlAqcaA",
    "handle": "@bazz_taro",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ひだまり開運だより",
+   "note": "",
+   "id": "UCH3XDqKw3Qt_SQZLhT-PZKg",
+   "handle": "@ひだまり開運だより",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "うたのせんせい",
+   "note": "",
+   "id": "UCp1qRt0BSzxkoqG3EhPsbWQ",
+   "handle": "@damemeteacher",
    "auto": true,
    "added": "2027-01-01"
   }
