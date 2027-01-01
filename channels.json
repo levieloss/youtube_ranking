@@ -2187,14 +2187,6 @@
    "added": "2027-01-01"
   },
   {
-   "name": "にと",
-   "note": "",
-   "id": "UCFxo023wmsr4Jp43YihCoRQ",
-   "handle": "@nito_279",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
    "name": "まいゆず。ゲームズ",
    "note": "",
    "id": "UCR0gZttAIJIV_KkpiSeidGw",
@@ -2263,14 +2255,6 @@
    "note": "",
    "id": "UCBDhBRFZ-145rw2VFLMRGUA",
    "handle": "@gunpee_subbou",
-   "auto": true,
-   "added": "2027-01-01"
-  },
-  {
-   "name": "0m0ti channel",
-   "note": "",
-   "id": "UC4jVPBw6dP3mXCGJvRi3Xbw",
-   "handle": "@0m0tichannel71",
    "auto": true,
    "added": "2027-01-01"
   },
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCVHT2xzy2axhiy463O6ZW-Q",
    "handle": "@katapan-kiritan",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "Lui ch. 鷹嶺ルイ - holoX -",
+   "note": "",
+   "id": "UCs9_O1tRPMQTHQ-N_L6FU2g",
+   "handle": "@takanelui",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "たっちアカデミー",
+   "note": "",
+   "id": "UCJXxBR4KOPQwx07CYxT2O5A",
+   "handle": "@たっちアカデミー25",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -10329,6 +10329,14 @@
    "note": "",
    "id": "UCrAIO-dGTta7sxynk3e5Yag",
    "handle": "@hasida",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "世界が惚れた日本",
+   "note": "",
+   "id": "UCRTjmRRySDRW4eMYKnuGs9g",
+   "handle": "@japanfascination",
    "auto": true,
    "added": "2027-01-01"
   }
