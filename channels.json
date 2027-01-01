@@ -5507,6 +5507,14 @@
    "handle": "@ナルホドの森",
    "auto": true,
    "added": "2027-01-01"
+  },
+  {
+   "name": "あにまるバズ天国",
+   "note": "",
+   "id": "UCC6VE4MKQPoQLqAujNeypPg",
+   "handle": "@あにまるバズ天国",
+   "auto": true,
+   "added": "2027-01-01"
   }
  ],
  "comedy": [
@@ -6531,6 +6539,14 @@
    "note": "",
    "id": "UCbx4d64Nb69gyG--u3LhubA",
    "handle": "@茶の間でズコッ",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "ナたんとウたん",
+   "note": "",
+   "id": "UC76jgQBDaZuUFBsjDwgU_aw",
+   "handle": "@nanitozo_",
    "auto": true,
    "added": "2027-01-01"
   }
