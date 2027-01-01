@@ -2251,14 +2251,6 @@
    "added": "2027-01-01"
   },
   {
-   "name": "冒険の熊吉【ポケモン実況者】🐻🎁",
-   "note": "",
-   "id": "UC4FBnrBIfjIfJR0HfDpUwsg",
-   "handle": "@9ma3com",
-   "auto": true,
-   "added": "2027-01-02"
-  },
-  {
    "name": "砂利ボーイ",
    "note": "",
    "id": "UC9gR_ZMYH8KF-m44PlZN1bQ",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
    "handle": "@holo-bannchou",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "たのさばさん【ゲーム解説】",
+   "note": "",
+   "id": "UCnEzslBi-tJAtqSakZpNKOA",
+   "handle": "@tnsva_game",
    "auto": true,
    "added": "2027-01-02"
   }
