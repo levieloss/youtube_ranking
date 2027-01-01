@@ -2379,10 +2379,10 @@
    "added": "2027-01-01"
   },
   {
-   "name": "げロりン",
+   "name": "ホロ番長",
    "note": "",
-   "id": "UC2dFb45xH-00kvSHggAWtDQ",
-   "handle": "@5689-ud2yu",
+   "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
+   "handle": "@holo-bannchou",
    "auto": true,
    "added": "2027-01-01"
   }
@@ -5513,6 +5513,14 @@
    "note": "",
    "id": "UCC6VE4MKQPoQLqAujNeypPg",
    "handle": "@あにまるバズ天国",
+   "auto": true,
+   "added": "2027-01-01"
+  },
+  {
+   "name": "バズり太郎",
+   "note": "",
+   "id": "UCrhQtoy5P94icLskUlAqcaA",
+   "handle": "@bazz_taro",
    "auto": true,
    "added": "2027-01-01"
   }
