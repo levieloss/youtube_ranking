@@ -2275,14 +2275,6 @@
    "added": "2027-01-02"
   },
   {
-   "name": "ラノセン＠ポケモンゆっくり実況",
-   "note": "",
-   "id": "UCF40x0pzBL9mqaeLzLMX3Yw",
-   "handle": "@ラノセンポケモンゆっくり実況",
-   "auto": true,
-   "added": "2027-01-02"
-  },
-  {
    "name": "シンのたわむれるチャンネル",
    "note": "",
    "id": "UCZ3NnnQaSV_nya9aL92FTWg",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCcxj8uiQUeSfMHLy_Sk8FhA",
    "handle": "@newgamer_channel",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "布団ちゃん【魔神の戯れ】",
+   "note": "",
+   "id": "UC1xFkkJgjzVUm9oZIHQ10yQ",
+   "handle": "@futonchanch_",
    "auto": true,
    "added": "2027-01-02"
   }
