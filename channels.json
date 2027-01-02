@@ -2347,14 +2347,6 @@
    "added": "2027-01-02"
   },
   {
-   "name": "マサの『変な縛りゲーム実況ch』",
-   "note": "",
-   "id": "UCZpP0UTNYyY7Swh7klqBohg",
-   "handle": "@masa1225kami",
-   "auto": true,
-   "added": "2027-01-02"
-  },
-  {
    "name": "かえるてんぐ",
    "note": "",
    "id": "UC8BuNS-I10sz3jRG02_j4Vw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UC1VGEq4FYyYNnjUaRI75aFQ",
    "handle": "@kanna0kyun",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "村もんチャンネル",
+   "note": "",
+   "id": "UCIUBk7TYoBosQZ86IpDf6wg",
+   "handle": "@村もんチャンネル",
    "auto": true,
    "added": "2027-01-02"
   }
@@ -5579,6 +5579,14 @@
    "handle": "@kureshinseikatsu",
    "auto": true,
    "added": "2027-01-02"
+  },
+  {
+   "name": "こころ便り",
+   "note": "",
+   "id": "UCtmf3jd-zDUbvqh7ZEha6aA",
+   "handle": "@heartfelt-s2tories",
+   "auto": true,
+   "added": "2027-01-02"
   }
  ],
  "comedy": [
@@ -6627,6 +6635,14 @@
    "note": "",
    "id": "UC33yl-6_UqDftOOubZUYKBA",
    "handle": "@kureshinseikatsu",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "サンキューどっこいしょ",
+   "note": "",
+   "id": "UCzKe7QNBR9Yrmy18CrvXh6g",
+   "handle": "@sandoko_0619",
    "auto": true,
    "added": "2027-01-02"
   }
