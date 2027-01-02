@@ -2275,14 +2275,6 @@
    "added": "2027-01-02"
   },
   {
-   "name": "わがしch【ポケモン実況】",
-   "note": "",
-   "id": "UChSd1EzqX6tq4kuzyppnsTg",
-   "handle": "@wagashi_donut",
-   "auto": true,
-   "added": "2027-01-02"
-  },
-  {
    "name": "ラノセン＠ポケモンゆっくり実況",
    "note": "",
    "id": "UCF40x0pzBL9mqaeLzLMX3Yw",
@@ -2355,14 +2347,6 @@
    "added": "2027-01-02"
   },
   {
-   "name": "ホロ番長",
-   "note": "",
-   "id": "UC5EfiPmKXhJUxxKkAt1Zi1A",
-   "handle": "@holo-bannchou",
-   "auto": true,
-   "added": "2027-01-02"
-  },
-  {
    "name": "たのさばさん【ゲーム解説】",
    "note": "",
    "id": "UCnEzslBi-tJAtqSakZpNKOA",
@@ -2383,6 +2367,22 @@
    "note": "",
    "id": "UCIUBk7TYoBosQZ86IpDf6wg",
    "handle": "@村もんチャンネル",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "Peace Apex",
+   "note": "",
+   "id": "UCLkiYueB6wk8HPAguH7WUxQ",
+   "handle": "@peace3-yt",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "桜井宮坊馬場園のニューゲーマーチャンネル",
+   "note": "",
+   "id": "UCcxj8uiQUeSfMHLy_Sk8FhA",
+   "handle": "@newgamer_channel",
    "auto": true,
    "added": "2027-01-02"
   }
