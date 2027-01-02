@@ -2339,14 +2339,6 @@
    "added": "2027-01-02"
   },
   {
-   "name": "みるく",
-   "note": "",
-   "id": "UCZigSTgoZL52vS_aOcYvBTQ",
-   "handle": "@milk_eevee",
-   "auto": true,
-   "added": "2027-01-02"
-  },
-  {
    "name": "リア研:リアのポケモン観察研究所",
    "note": "",
    "id": "UCVraREvnoRU60sZduX1YeBw",
@@ -2383,6 +2375,14 @@
    "note": "",
    "id": "UCnEzslBi-tJAtqSakZpNKOA",
    "handle": "@tnsva_game",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "かんなちゃろ",
+   "note": "",
+   "id": "UC1VGEq4FYyYNnjUaRI75aFQ",
+   "handle": "@kanna0kyun",
    "auto": true,
    "added": "2027-01-02"
   }
@@ -5571,6 +5571,14 @@
    "handle": "@sorotani",
    "auto": true,
    "added": "2027-01-02"
+  },
+  {
+   "name": "クレしん生活",
+   "note": "",
+   "id": "UC33yl-6_UqDftOOubZUYKBA",
+   "handle": "@kureshinseikatsu",
+   "auto": true,
+   "added": "2027-01-02"
   }
  ],
  "comedy": [
@@ -6611,6 +6619,14 @@
    "note": "",
    "id": "UCt4rGJm9EdRpygGN5mnS1Gw",
    "handle": "@owarai-paradise",
+   "auto": true,
+   "added": "2027-01-02"
+  },
+  {
+   "name": "クレしん生活",
+   "note": "",
+   "id": "UC33yl-6_UqDftOOubZUYKBA",
+   "handle": "@kureshinseikatsu",
    "auto": true,
    "added": "2027-01-02"
   }
